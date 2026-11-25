@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Gestire le notifiche
@@ -32,6 +32,10 @@ Puoi configurare le impostazioni di notifica per abbonarti o annullare l’abbon
   Quando abiliti le notifiche push, vengono visualizzate in base alle convenzioni di notifica del browser.
 
 Puoi visualizzare le notifiche, contrassegnarle come lette o non lette ed eliminare le notifiche.
+
+>[!NOTE]
+>
+>Le notifiche e-mail vengono inviate anche quando il token di autenticazione di un account [!DNL Meta Ads] sta per scadere e l&#39;estensione del token automatico non riesce. Queste notifiche non utilizzano le impostazioni di notifica descritte di seguito. Per informazioni dettagliate, vedere &quot;[Notifiche di scadenza e di estensione del token Meta](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#meta-token-expiration).&quot;
 
 ## Tipi di notifica
 

@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '3141'
+source-wordcount: '3256'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Gestire gli account di rete degli annunci tramite la connessione API
@@ -67,6 +67,22 @@ Le azioni disponibili dipendono dalle autorizzazioni e dal tipo di account.
 * [Visualizzare un grafico delle prestazioni nella visualizzazione [!UICONTROL Accounts]](#account-performance-graph)
 
 * [Gestisci i report di visualizzazione dati dalla visualizzazione [!UICONTROL Accounts]](#account-reports)
+
+## [!DNL Meta Ads] notifiche di estensione token e scadenza {#meta-token-expiration}
+
+Per gli account [!DNL Meta Ads], Search, Social e Commerce tentano automaticamente di estendere il token di autenticazione 14 giorni prima della scadenza. Se l&#39;estensione ha esito positivo, non viene inviato alcun avviso e non è necessaria alcuna azione da parte dell&#39;utente.
+
+Se l&#39;estensione non riesce, nella visualizzazione [!UICONTROL Accounts] viene visualizzato un avviso di scadenza del token e [!UICONTROL Notification Center] invia notifiche e-mail a tutti gli utenti con accesso all&#39;account 7, 5, 2 e 1 giorno prima della scadenza.
+
+Ogni e-mail include:
+
+* Il nome dell’account e il numero di giorni rimanenti alla scadenza del token.
+
+* Il nome e l’indirizzo e-mail dell’utente autenticato, in modo che i destinatari sappiano chi deve agire.
+
+* Un collegamento diretto a [autentica nuovamente l&#39;account](#reauthenticate).
+
+* La funzionalità che smetterà di funzionare se il token scade.
 
 ## Crea dettagli account di rete dell’annuncio {#create-account}
 

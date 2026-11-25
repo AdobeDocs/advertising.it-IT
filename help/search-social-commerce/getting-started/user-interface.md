@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
 workflow-type: tm+mt
-source-wordcount: '1482'
+source-wordcount: '1327'
 ht-degree: 0%
 ---
 # Organizzazione dell’interfaccia utente
@@ -47,77 +47,77 @@ La nuova interfaccia utente presenta un nuovo menu principale a sinistra, che or
 
 * Sottomenu **[!UICONTROL Dashboard]**:
 
-  * **[!UICONTROL Overview]** Apre una visualizzazione [!UICONTROL Dashboard] configurabile con visualizzazioni delle prestazioni per tutti i portfolio.
+  * **[!UICONTROL Overview]** Visualizza le prestazioni di tutti i tuoi portfolio, gruppi di portfolio o obiettivi di ottimizzazione.
 
-  * **[!UICONTROL Recommendations]**: apre una visualizzazione di sola lettura dei consigli dell&#39;editore da [!DNL Google Ads] e [!DNL Microsoft Advertising] e degli approfondimenti dell&#39;editore da [!DNL Microsoft Advertising.] Per visualizzare e rispondere ai consigli e agli approfondimenti, utilizzare la visualizzazione legacy [!UICONTROL Insights & Reports] > [!UICONTROL Recommendations & Publisher Insights]. Tornare all&#39;interfaccia utente legacy facendo clic sul pulsante [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Recommendations]**: Elenca i consigli dell&#39;editore da [!DNL Google Ads] e [!DNL Microsoft Advertising] e approfondimenti dell&#39;editore da [!DNL Microsoft Advertising.] Puoi facoltativamente applicare i consigli.
 
 * Sottomenu **[!UICONTROL Manage]**:
 
-  * **[!UICONTROL Portfolios]:** Apre una nuova visualizzazione [!UICONTROL Portfolios] che elenca tutti i portfolio per l&#39;inserzionista. Da questa vista puoi gestire i portfolio. Puoi aprire un elenco di vincoli assegnati e visualizzare i dettagli sulle prestazioni e sulla composizione per qualsiasi portfolio.
+  * **[!UICONTROL Portfolios]:** Elenca e gestisci tutti i portfolio per l&#39;inserzionista. Puoi aprire un elenco di vincoli assegnati e visualizzare i dettagli sulle prestazioni e sulla composizione per qualsiasi portfolio.
 
     Le impostazioni del portfolio includono schede per assegnare l’obiettivo e le campagne, gestire la spesa, gestire i vincoli e controllare l’ottimizzazione. Solo gli utenti con il profilo di &quot;ottimizzazione avanzata&quot; o superiore possono modificare le impostazioni nella scheda [!UICONTROL Control Optimization].
 
-  * **[!UICONTROL Accounts]**: apre una nuova visualizzazione [!UICONTROL Accounts]. Puoi gestire account di rete di annunci sincronizzati tramite una connessione API o configurati tramite il caricamento di dati. È inoltre possibile gestire gli account [!UICONTROL Naver] esistenti.
+  * **[!UICONTROL Networks]**: (sola lettura) visualizza il costo, i clic, il costo per clic (CPC), le impression e il valore obiettivo per ogni combinazione di rete e valuta di annunci sincronizzata tramite una connessione API o impostata tramite il caricamento dei dati.
 
-  * **[!UICONTROL Campaigns]:** Apre una nuova visualizzazione [!UICONTROL Campaigns], che mostra tutte le campagne per l&#39;inserzionista. Puoi gestire le campagne, assegnare le campagne ai portfolio e gestire le assegnazioni di vincoli per le campagne selezionate. È inoltre possibile scaricare un report del contenuto della tabella dati. Inoltre, è possibile replicare [!DNL Google Ads] campagne in [!DNL Microsoft Advertising], <!-- Was removed: To see the ad groups for a campaign, click the campaign name. -->
+  * **[!UICONTROL Accounts]**: elenca e gestisci gli account di rete degli annunci sincronizzati tramite una connessione API o configurati tramite il caricamento dei dati. È inoltre possibile gestire gli account [!UICONTROL Naver] esistenti.
 
-  * **[!UICONTROL Ad Groups]:** Apre una nuova visualizzazione [!UICONTROL Ad Groups], che mostra tutti i gruppi di annunci per l&#39;inserzionista. Puoi gestire i gruppi di annunci e le assegnazioni di vincoli per i gruppi di annunci selezionati. È inoltre possibile scaricare un report del contenuto della tabella dati.
+  * **[!UICONTROL Campaigns]:** Elenca e gestisci tutte le campagne per l&#39;inserzionista. Puoi assegnare le campagne ai portfolio e gestire le assegnazioni di etichette e vincoli per le campagne selezionate. Inoltre, puoi replicare [!DNL Google Ads] campagne in [!DNL Microsoft Advertising].
 
-  * **[!UICONTROL Ads]** Apre una nuova visualizzazione [!UICONTROL Ads], che mostra tutti gli annunci per l&#39;inserzionista. Puoi gestire gli annunci e vincolare le assegnazioni per gli annunci selezionati.
+  * **[!UICONTROL Ad Groups]:** Elenca e gestisci tutti i gruppi di annunci per l&#39;inserzionista. Puoi gestire le assegnazioni di etichette e vincoli per i gruppi di annunci selezionati.
 
-  * **[!UICONTROL Keywords]** Apre una nuova visualizzazione [!UICONTROL Keywords], che mostra le parole chiave esistenti e le parole chiave negative per l&#39;inserzionista. È possibile gestire le assegnazioni di vincoli per le parole chiave selezionate.
+  * **[!UICONTROL Ads]** Elenca e gestisci tutti gli annunci per l&#39;inserzionista. Puoi gestire le assegnazioni di etichette e vincoli per gli annunci selezionati.
 
-    Per creare, modificare ed eliminare parole chiave e parole chiave negative, utilizzare le viste legacy [!UICONTROL Campaigns] > [!UICONTROL Campaigns]. Tornare all&#39;interfaccia utente legacy facendo clic sul pulsante [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Keywords]** Elenca e gestisci parole chiave esistenti e parole chiave negative per l&#39;inserzionista. È possibile gestire le assegnazioni di etichette e vincoli per le parole chiave selezionate.
 
-  * **[!UICONTROL Product Groups]** Apre una nuova visualizzazione [!UICONTROL Keywords], che mostra i gruppi di prodotti esistenti. Puoi gestire i gruppi di prodotti, incluse le assegnazioni di vincoli ed etichette.
+  * **[!UICONTROL Product Groups]** Elenca e gestisci i gruppi di prodotti per gli acquisti esistenti. Puoi gestire le assegnazioni di etichette e vincoli per i gruppi di prodotti selezionati.
 
 * Sottomenu **[!UICONTROL Reports]**:
 
-  * **[!UICONTROL Insights]**: esce dal nuovo sito e apre la visualizzazione legacy [!UICONTROL Insights & Reports] > [!UICONTROL Insights].
+  * **[!UICONTROL Insights]**: genera di dati visivi e actionable per valutare le prestazioni del portfolio, identificare i problemi di ottimizzazione e confrontare i dati di conversione.
 
-  * **[!UICONTROL Reports]**: apre una nuova visualizzazione [!UICONTROL Reports] che consente di generare e gestire i report pianificati.
+  * **[!UICONTROL Reports]**: generare e gestire report e modelli di report personalizzati.
 
-  * **[!UICONTROL Spreadsheet Feeds]**: apre una nuova visualizzazione [!UICONTROL Spreadsheets Feeds], dalla quale è possibile impostare feed di report da aggiornare quotidianamente.
+  * **[!UICONTROL Spreadsheet Feeds]**: visualizza e imposta i feed del report da aggiornare quotidianamente.
 
-  * **[!UICONTROL History Logs]**: apre una nuova visualizzazione [!UICONTROL History Logs] con dettagli sulle modifiche recenti apportate all&#39;account dell&#39;inserzionista.
+  * **[!UICONTROL History Logs]**: visualizza le modifiche recenti apportate all&#39;account dell&#39;inserzionista.
 
 * Sottomenu **[!UICONTROL Plan]**:
 
-  * **[!UICONTROL Simulations]** Apre una nuova visualizzazione [[!UICONTROL Simulations]](/help/search-social-commerce/plan/simulations/simulation-about.md), da cui è possibile visualizzare tutte le simulazioni personalizzate create dall&#39;utente e le simulazioni settimanali generate automaticamente; genera nuove simulazioni personalizzate ed esegue nuovamente le simulazioni esistenti. Il pulsante [!UICONTROL Spend Planner] apre lo strumento legacy [!UICONTROL Spend Recommendation] in [!UICONTROL Search, Social, & Commerce] > [!UICONTROL Optimization] > [!UICONTROL Spend Recommendation].
+  * **[!UICONTROL Simulations]** Elenca tutte le simulazioni personalizzate create dall&#39;utente e le simulazioni settimanali generate automaticamente, genera nuove simulazioni personalizzate ed esegue nuovamente le simulazioni esistenti.
 
-  * **[!UICONTROL Spend Planner]** Chiude il nuovo sito e apre la visualizzazione legacy [!UICONTROL Optimization] > [!UICONTROL Spend Recommendation].
+  * **[!UICONTROL Spend Planner]** Genera e applica i consigli sul budget di portfolio per una distribuzione ottimale della spesa nei tuoi portfolio.
 
 * Sottomenu **[!UICONTROL Set Up]**:
 
-  * **[!UICONTROL Bulksheets]**: apre una nuova visualizzazione [!UICONTROL Bulksheets].
+  * **[!UICONTROL Bulksheets]**: scarica e carica i file di bulksheet contenenti i dati della campagna nelle reti di annunci.
 
-  * **[!UICONTROL Label Classification]** Apre una nuova visualizzazione per gestire le classificazioni e assegnare/annullare l&#39;assegnazione dei valori di classificazione ai componenti account applicabili disponibili nella nuova interfaccia utente.
+  * **[!UICONTROL Label Classification]** Elenca e gestisci le classificazioni, inclusa l&#39;assegnazione/annullamento dell&#39;assegnazione dei valori di classificazione alle campagne e ai componenti della campagna.
 
-  * **[!UICONTROL Manager Accounts]**: apre una nuova visualizzazione per elencare e gestire gli account manager nelle reti di annunci.
+  * **[!UICONTROL Manager Accounts]**: elenca e gestisci gli account manager nelle reti di annunci.
 
 * Sottomenu **[!UICONTROL Goals]**:
 
-  * **[!UICONTROL Objectives]** Apre una nuova visualizzazione, dalla quale è possibile visualizzare tutti gli obiettivi esistenti e creare, modificare ed eliminare gli obiettivi.
+  * **[!UICONTROL Objectives]** Elenca e gestisci gli obiettivi di ottimizzazione.
 
-  * **[!UICONTROL Conversions]** Apre una nuova visualizzazione, dalla quale è possibile visualizzare le metriche di conversione di un inserzionista e personalizzare le metriche disponibili per le visualizzazioni e i report di gestione.
+  * **[!UICONTROL Conversions]** Elenca le metriche di conversione tracciate dell&#39;inserzionista e personalizza le metriche disponibili per le visualizzazioni e i report di gestione.
 
-  * **[!UICONTROL Conversion Value Rules]** Apre una nuova visualizzazione per elencare e gestire le regole dei valori di conversione a livello di campagna e di account per gli account [!DNL Google Ads].
+  * **[!UICONTROL Conversion Value Rules]** Elenca e gestisci le regole del valore di conversione a livello di campagna e di account per gli account [!DNL Google Ads].
 
-  * **[!UICONTROL Constraints]** Apre una nuova visualizzazione per elencare e gestire i vincoli di offerta.
+  * **[!UICONTROL Constraints]** Elenca e gestisce i vincoli di offerta.
 
 * Sottomenu **[!UICONTROL Targeting]**:
 
-  * **[!UICONTROL Audiences]**: apre una nuova visualizzazione per gestire i tipi di pubblico per l&#39;inserzionista, tutti i destinatari del pubblico e tutte le esclusioni di pubblico.
+  * **[!UICONTROL Audiences]**: elenca e gestisci tipi di pubblico, destinazioni pubblico ed esclusioni di pubblico.
 
-  * **[!UICONTROL Auto Targets]** Apre una nuova visualizzazione, che mostra tutte le destinazioni automatiche esistenti per l&#39;inserzionista. Per gestire le destinazioni automatiche, utilizzare la vista legacy [!UICONTROL Campaigns] > [!UICONTROL Auto Targets]. Tornare all&#39;interfaccia utente legacy facendo clic sul pulsante [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Auto Targets]** Elenca e gestisci destinazioni automatiche. È possibile gestire le assegnazioni di etichette e vincoli per le destinazioni automatiche selezionate.
 
-  * **[!UICONTROL Placements]** Apre una nuova visualizzazione per elencare e gestire i posizionamenti e i posizionamenti negativi per l&#39;inserzionista.
+  * **[!UICONTROL Placements]** Elenca e gestisci i posizionamenti e i posizionamenti negativi. Puoi gestire le assegnazioni di etichette e vincoli per i posizionamenti selezionati.
 
 * Sottomenu **[!UICONTROL Library]**:
 
-  * **[!UICONTROL Assets]** Apre una nuova visualizzazione per elencare e gestire le risorse creative.
+  * **[!UICONTROL Assets]** Elencare e gestire le risorse creative.
 
-  * **[!UICONTROL Extensions]** Apre una nuova visualizzazione con schede per elencare e gestire le estensioni del callout, le estensioni sitelink e le associazioni tra le estensioni dell&#39;annuncio e le entità account.
+  * **[!UICONTROL Extensions]** Elenca e gestisci le estensioni di callout, le estensioni sitelink e le associazioni tra le estensioni degli annunci e le entità account.
 
   * **[!UICONTROL Products]** Apre visualizzazioni di sola lettura degli account e dei prodotti del centro commerciale esistenti. Per aggiungere un account del centro commerciale, utilizzare la visualizzazione legacy [!UICONTROL Campaigns] > [!UICONTROL Products]. Tornare all&#39;interfaccia utente legacy facendo clic sul pulsante [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
 
@@ -179,11 +179,11 @@ Utilizza il campo di ricerca sopra il menu principale per cercare opzioni di men
 
 La parte superiore di ogni pagina include il menu principale e altri menu basati su attività e informazioni.
 
-## Menu principale
+### Menu principale
 
 * **[!UICONTROL Search, Social, & Commerce]** \> - Consente di gestire gli account di rete pubblicitaria in Search, Social e Commerce, inclusi gli account di cui Search, Social e Commerce tiene traccia ma per i quali non vengono presentate offerte.
 
-## [!UICONTROL Search] menu
+### [!UICONTROL Search] menu
 
 L&#39;opzione [!UICONTROL Search] include i sottomenu seguenti. Il tuo ruolo determina le opzioni disponibili:
 
@@ -199,7 +199,7 @@ L&#39;opzione [!UICONTROL Search] include i sottomenu seguenti. Il tuo ruolo det
 
 * **[!UICONTROL Admin]** — Il menu [!UICONTROL Admin] include opzioni per modificare i nomi visualizzati delle metriche di conversione di un inserzionista nelle tabelle dati e nei report, configurare le impostazioni per la sincronizzazione con un account Adobe Audience Manager e sincronizzare le metriche di conversione per una combinazione di account, proprietà e visualizzazione [!DNL Google Analytics] specifica. A seconda del ruolo, può consentire di gestire gli account dell’inserzionista, dell’agenzia, dei ruoli utente e degli account utente.
 
-## Altri menu a destra basati su attività e informazioni
+### Altri menu a destra basati su attività e informazioni
 
 * (Se applicabile) Un elenco selezionabile di inserzionisti che stai gestendo.
 
