@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d7f8cc382d053cc8acc5a81acf01c2058d4b1161
+source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
 workflow-type: tm+mt
 source-wordcount: '1327'
 ht-degree: 0%
@@ -179,11 +179,11 @@ Utilizza il campo di ricerca sopra il menu principale per cercare opzioni di men
 
 La parte superiore di ogni pagina include il menu principale e altri menu basati su attività e informazioni.
 
-## Menu principale
+### Menu principale
 
 * **[!UICONTROL Search, Social, & Commerce]** \> - Consente di gestire gli account di rete pubblicitaria in Search, Social e Commerce, inclusi gli account di cui Search, Social e Commerce tiene traccia ma per i quali non vengono presentate offerte.
 
-## [!UICONTROL Search] menu
+### [!UICONTROL Search] menu
 
 L&#39;opzione [!UICONTROL Search] include i sottomenu seguenti. Il tuo ruolo determina le opzioni disponibili:
 
@@ -199,7 +199,7 @@ L&#39;opzione [!UICONTROL Search] include i sottomenu seguenti. Il tuo ruolo det
 
 * **[!UICONTROL Admin]** — Il menu [!UICONTROL Admin] include opzioni per modificare i nomi visualizzati delle metriche di conversione di un inserzionista nelle tabelle dati e nei report, configurare le impostazioni per la sincronizzazione con un account Adobe Audience Manager e sincronizzare le metriche di conversione per una combinazione di account, proprietà e visualizzazione [!DNL Google Analytics] specifica. A seconda del ruolo, può consentire di gestire gli account dell’inserzionista, dell’agenzia, dei ruoli utente e degli account utente.
 
-## Altri menu a destra basati su attività e informazioni
+### Altri menu a destra basati su attività e informazioni
 
 * (Se applicabile) Un elenco selezionabile di inserzionisti che stai gestendo.
 

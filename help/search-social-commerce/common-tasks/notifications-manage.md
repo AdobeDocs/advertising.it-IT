@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Gestire le notifiche
@@ -33,6 +33,10 @@ Puoi configurare le impostazioni di notifica per abbonarti o annullare l’abbon
 
 Puoi visualizzare le notifiche, contrassegnarle come lette o non lette ed eliminare le notifiche.
 
+>[!NOTE]
+>
+>Le notifiche e-mail vengono inviate anche quando il token di autenticazione di un account [!DNL Meta Ads] sta per scadere e l&#39;estensione del token automatico non riesce. Queste notifiche non utilizzano le impostazioni di notifica descritte di seguito. Per informazioni dettagliate, vedere &quot;[Notifiche di scadenza e di estensione del token Meta](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#meta-token-expiration).&quot;
+
 ## Tipi di notifica
 
 * **[!UICONTROL Notices]**: avvisi sulla versione, sui tempi di inattività e altre informazioni sulla gestione delle modifiche.
@@ -53,7 +57,7 @@ Puoi visualizzare le notifiche, contrassegnarle come lette o non lette ed elimin
 
   * **[!UICONTROL Manager Account Missing]**: notifiche per le quali Search, Social e Commerce non dispongono delle credenziali per un account [ad network manager](/help/search-social-commerce/set-up/manager-account-manage.md), necessarie per la corretta configurazione delle funzioni critiche.<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**: notifica del completamento o dell&#39;errore dei processi eseguiti in background. I tipi di processo includono [processi bulksheet](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, processi di modifica in blocco all&#39;interno della tabella dati o utilizzando la barra degli strumenti, processi di assegnazione di entità o altre azioni all&#39;interno dell&#39;interfaccia utente (ad esempio la sincronizzazione con reti di annunci, l&#39;incollamento di righe o la ridenominazione di entità). Le assegnazioni di entità includono l&#39;assegnazione o l&#39;annullamento dell&#39;assegnazione di un valore di classificazione [etichetta](/help/search-social-commerce/set-up/label-classifications-manage.md) a qualsiasi entità, l&#39;assegnazione di una campagna a un portfolio e l&#39;assegnazione o l&#39;annullamento di un vincolo di offerta a un&#39;entità[&#128279;](/help/search-social-commerce/goals/constraints-manage.md).
+  * **[!UICONTROL UI Actions]**: notifica del completamento o dell&#39;errore dei processi eseguiti in background. I tipi di processo includono [processi bulksheet](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, processi di modifica in blocco all&#39;interno della tabella dati o utilizzando la barra degli strumenti, processi di assegnazione di entità o altre azioni all&#39;interno dell&#39;interfaccia utente (ad esempio la sincronizzazione con reti di annunci, l&#39;incollamento di righe o la ridenominazione di entità). Le assegnazioni di entità includono l&#39;assegnazione o l&#39;annullamento dell&#39;assegnazione di un valore di classificazione [etichetta](/help/search-social-commerce/set-up/label-classifications-manage.md) a qualsiasi entità, l&#39;assegnazione di una campagna a un portfolio e l&#39;assegnazione o l&#39;annullamento di un vincolo di offerta a un&#39;entità](/help/search-social-commerce/goals/constraints-manage.md).[
 
   * [!UICONTROL Data Upload]
 
