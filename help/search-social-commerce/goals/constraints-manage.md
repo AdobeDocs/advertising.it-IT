@@ -71,7 +71,7 @@ Alcuni motivi per limitare le unità di offerta sono i seguenti:
 
 Oltre ad aprire la visualizzazione [[!UICONTROL Constraints]](#constraints-view), è possibile visualizzare le informazioni relative ai vincoli nei modi seguenti:
 
-* Tutti i vincoli sono valori di etichetta per una singola [classificazione di etichetta](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/label-classifications/classification-about.html) denominata &quot;[!UICONTROL Constraints]&quot;.
+* Tutti i vincoli sono valori di etichetta per una singola [classificazione di etichetta](https://experienceleague.adobe.com/docs/advertising/search-social-commerce/legacy-ui/campaign-management/label-classifications/classification-about.html?lang=it) denominata &quot;[!UICONTROL Constraints]&quot;.
 
   * &quot;[!UICONTROL Constraints]&quot; è incluso nell&#39;elenco &quot;[!UICONTROL Classifications]&quot; nelle impostazioni di visualizzazione predefinite e personalizzate e nei report pianificati. È possibile aggiungere la colonna in qualsiasi punto si desideri visualizzare i vincoli assegnati alle entità rilevanti.
 
