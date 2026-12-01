@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # Partner SSP
@@ -44,7 +44,7 @@ Una piattaforma lato offerta (SSP, supply-side platform) è una piattaforma tecn
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul] o Adobe Advertising | Supporto PG | Globale | USD, EUR, AUD, GBP | Desktop video, dispositivi mobili e TVCC |
 | [!DNL Google Authorized Buyers] (precedentemente [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC e EU - 89185975 | Supporto PG | Globale | USD, BRL | Desktop e dispositivo mobile<br><br>Desktop e dispositivo mobile<br><br>Desktop video, dispositivo mobile e CTV |
 | [!DNL GumGum] |  | Adobe Advertising | — | Globale | USD | Visualizza desktop e dispositivi mobili<br><br>Desktop video e dispositivi mobili |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | Globale | USD | Visualizza desktop e dispositivi mobili<br><br>Desktop video, dispositivi mobili e CTV |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | Globale | USD | Visualizza desktop e dispositivi mobili<br><br>Desktop video, dispositivi mobili e CTV |
 | [!DNL Magnite DV+] | [!DNL Magnite] (precedentemente [!DNL Rubicon]) | [!DNL TubeMogul] o Adobe Advertising | Supporto PG | Globale | USD | Desktop e dispositivo mobile<br><br>Desktop e dispositivo mobile<br><br>Desktop video, dispositivo mobile e CTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] (in precedenza [!DNL Telaria] e [!DNL Tremor]) | [!DNL TubeMogul] o Adobe Advertising | Supporto PG | Globale | AUD, USD | Desktop video, dispositivi mobili e TVCC |
 | [!DNL Microsoft Monetize] | [!DNL Microsoft] (in precedenza [!DNL Xandr], [!DNL AppNexus]) | ID postazione video: 9094<br>ID postazione di visualizzazione: 3939 | — | Globale | USD | Visualizza desktop e dispositivi mobili<br><br>Desktop video, dispositivi mobili e CTV |
