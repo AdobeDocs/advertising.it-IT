@@ -1,6 +1,6 @@
 ---
 title: Gestire i tipi di pubblico
-description: Scopri la libreria dei tipi di pubblico e come gestire i tipi di pubblico supportati per Google Ads e Microsoft Advertising.
+description: Scopri la libreria del pubblico e come gestire i tipi di pubblico supportati per [!DNL Google Ads], [!DNL Microsoft Advertising] e [!DNL ChatGPT Ads].
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # Gestire i tipi di pubblico
 
-Solo *[!DNL Google Ads]e [!DNL Microsoft Advertising] account*
+Solo account *[!DNL Google Ads], [!DNL Microsoft Advertising] e [!DNL ChatGPT Ads]*
 
 Un pubblico è un gruppo di utenti che puoi utilizzare come [target](audience-targets-manage.md) o [esclusione](audience-exclusions.md) per campagne e gruppi di annunci supportati nella stessa rete di annunci. La rete di annunci determina la dimensione del pubblico che deve essere targetizzabile.
 
+Per [!DNL ChatGPT Ads], seleziona i tipi di pubblico da includere o escludere nelle [impostazioni della campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), anziché nelle visualizzazioni [!UICONTROL Targets] e [!UICONTROL Exclusions].
+
 ## Informazioni sulla visualizzazione [!UICONTROL Library] {#audience-view-about}
 
-Nella visualizzazione [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] sono elencati i tipi di pubblico per l&#39;inserzionista selezionato. Per visualizzare i tipi di pubblico [!DNL Google Ads] e [!DNL Microsoft Advertising], selezionare **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
+Nella visualizzazione [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] sono elencati i tipi di pubblico per l&#39;inserzionista selezionato.
 
-La libreria include [!DNL Google Ads] tipi di pubblico basati su dati cliente, di mercato e simili e [!DNL Microsoft Advertising] tipi di pubblico di remarketing, remarketing dinamico, personalizzato, customer match, in-market e simili.
+### Tipi di pubblico per rete
 
-La visualizzazione dei dati richiede l&#39;autorizzazione [!UICONTROL View Audiences]. La selezione delle righe e l&#39;eliminazione dei tipi di pubblico supportati richiede l&#39;autorizzazione [!UICONTROL Edit Audience Library].
+Utilizza il menu **[!UICONTROL Network]** per scegliere quali tipi di pubblico visualizzare:
+
+* **[!UICONTROL All Other Network]:** tipi di pubblico [!DNL Google Ads] e [!DNL Microsoft Advertising], inclusi:
+
+  * **[!DNL Google Ads]:** tipi di pubblico basati su dati del cliente, di mercato e simili.
+
+  * **[!DNL Microsoft Advertising]:** remarketing, remarketing dinamico, personalizzato, corrispondenza cliente, sul mercato e tipi di pubblico simili.
+
+* **[!UICONTROL ChatGPT Ads]:** tipi di pubblico nell&#39;elenco clienti che appartengono a singoli account [!DNL ChatGPT Ads].
+
+### Autorizzazioni richieste
+
+* **[!UICONTROL View Audiences]:** Visualizzare i dati sul pubblico.
+
+* **[!UICONTROL Edit Audience Library]:** Crea tipi di pubblico, seleziona le righe e elimina i tipi di pubblico supportati.
 
 ### Azioni disponibili
+
+* [Crea un pubblico personalizzato  [!DNL ChatGPT Ads]  da un elenco di clienti](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Puoi utilizzare i tipi di pubblico in base alle seguenti origini dati:
 
 * **Elenchi e-mail di Adobe Campaign:** Il team dell&#39;account di Adobe può aiutarti a configurare un flusso di lavoro per creare e aggiornare un pubblico con corrispondenza cliente [!DNL Google Ads] da un elenco e-mail in [!DNL Campaign]. Il flusso di lavoro è configurato in [!DNL Campaign], non nella libreria del pubblico. Consulta &quot;[Creare un pubblico di corrispondenza cliente da un elenco e-mail di Adobe Campaign](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md).&quot;
 
-* **Elenchi dati cliente:** Gli inserzionisti con account idonei [!DNL Google Ads] o [!DNL Microsoft Advertising] possono utilizzare i tipi di pubblico di corrispondenza cliente basati su file CSV contenenti identificatori primari dai sistemi CRM (Customer Relationship Management).
+* **Elenchi dati cliente:** Gli inserzionisti con account idonei [!DNL Google Ads] o [!DNL Microsoft Advertising] possono utilizzare i tipi di pubblico di corrispondenza cliente basati su file CSV contenenti identificatori primari dai sistemi CRM (Customer Relationship Management). Gli account di [!DNL ChatGPT Ads] supportano [tipi di pubblico personalizzati creati da elenchi di clienti CSV o TXT](#audience-chatgpt-create).
 
 * **Elenchi di remarketing dinamico:** gli inserzionisti con [!DNL Microsoft Advertising] account possono utilizzare tipi di pubblico in base agli utenti che hanno recentemente interagito con i loro prodotti, ad esempio i visualizzatori di prodotti o gli acquirenti precedenti. Questi tipi di pubblico richiedono il tag di conversione JavaScript e di tracciamento del pubblico della rete di annunci sulle relative pagine web.
 
@@ -86,7 +104,53 @@ Puoi utilizzare i tipi di pubblico in base alle seguenti origini dati:
 
 >[!NOTE]
 >
->Search, Social e Commerce non memorizzano i dati dei clienti caricati o i dati dei clienti dai segmenti [!DNL Adobe] utilizzati per creare o modificare un pubblico.
+>Per i tipi di pubblico [!DNL Google Ads] e [!DNL Microsoft Advertising], Search, Social e Commerce non memorizzano i dati dei clienti caricati o i dati dei clienti dai segmenti [!DNL Adobe] utilizzati per creare o modificare un pubblico.
+
+## Crea un pubblico personalizzato [!DNL ChatGPT Ads] da un elenco di clienti {#audience-chatgpt-create}
+
+*Gli annunci in [!DNL ChatGPT] sono una funzionalità pilota di[!DNL OpenAI]*
+
+Crea un pubblico personalizzato da un elenco di clienti per includere o escludere persone nelle campagne [!DNL ChatGPT Ads]. La creazione di un pubblico richiede l&#39;autorizzazione [!UICONTROL Edit Audience Library].
+
+Non puoi modificare un pubblico [!DNL ChatGPT Ads] dopo averlo creato. Per utilizzare un elenco clienti diverso, crea un nuovo pubblico e aggiorna le [impostazioni della campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+### Preparare il file del pubblico
+
+Utilizza un file CSV o TXT fino a 500 MB. Gli identificatori supportati includono indirizzi e-mail e numeri di telefono non elaborati o con hash SHA-256 e GAID (Android advertising ID) non elaborati.
+
+* **CSV:** Includi intestazioni che identificano i dati in ogni colonna. Le intestazioni supportate sono `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256` e `gaid`.
+
+* **TXT:** Includere un identificatore per riga, senza riga di intestazione. Al momento del caricamento del file, seleziona il tipo di identificatore.
+
+### Carica l’elenco e crea il pubblico
+
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
+
+1. Select **[!UICONTROL ChatGPT Ads]** dal menu **[!UICONTROL Network]**.
+
+1. Fare clic su **[!UICONTROL Create Audience]**.
+
+1. In **[!UICONTROL Basic Settings]**, selezionare [!DNL ChatGPT Ads] e l&#39;account.
+
+1. In **[!UICONTROL Audience Details]**, immettere un **[!UICONTROL Audience Name]** e un **[!UICONTROL Description]** facoltativo.
+
+1. Leggere le policy sulla privacy [!DNL Adobe] e [!DNL ChatGPT] collegate e selezionare la casella di controllo per indicare che si accettano le relative condizioni.
+
+1. Per **[!UICONTROL Audience file]**, selezionare il file dal dispositivo o dalla rete.
+
+1. (Solo file TXT) Select **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]* o *[!UICONTROL Hashed Phone (SHA-256)]*.
+
+1. Fare clic su **[!UICONTROL Upload File]** e attendere il completamento del caricamento.
+
+1. Fare clic su **[!UICONTROL Review and Save]**.
+
+1. Controlla le impostazioni. Per modificare un&#39;impostazione, fare clic su **[!UICONTROL Edit]** nella sezione applicabile.
+
+1. Fare clic su **[!UICONTROL Create]**.
+
+L’elaborazione potrebbe richiedere del tempo. Nella visualizzazione [!UICONTROL Library], fai clic su **[!UICONTROL Refresh]** per aggiornare i dati sul pubblico.
+
+Dopo l&#39;elaborazione, selezionare il pubblico in **[!UICONTROL Include audience]** o **[!UICONTROL Exclude audience]** nelle [impostazioni campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). Il pubblico deve appartenere allo stesso account della campagna e soddisfare i requisiti di idoneità per l’inclusione o l’esclusione.
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -270,9 +334,9 @@ Puoi eliminare [!DNL Microsoft Advertising] tipi di pubblico di remarketing dina
 
 1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
 
-1. Selezionare **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
 
-1. Seleziona la casella di controllo accanto a un pubblico di remarketing dinamico.
+1. Select: seleziona la casella di controllo accanto a un pubblico di remarketing dinamico.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Delete]**.
 
@@ -282,11 +346,11 @@ Puoi eliminare [!DNL Microsoft Advertising] tipi di pubblico di remarketing dina
 
 Copiare le informazioni visibili nelle righe selezionate, in base ai filtri applicati e alle colonne visibili nella vista. Le informazioni vengono salvate come valori separati da tabulazioni (TSV).
 
-1. Selezionare la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
+1. Select la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
->* [Gestione dei target del pubblico per campagne e gruppi di annunci](audience-targets-manage.md)
->* [Gestire le esclusioni di pubblico per campagne e gruppi di annunci](audience-exclusions.md)
+>* [Gestisci destinazioni pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [Gestire le esclusioni di pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-exclusions.md)

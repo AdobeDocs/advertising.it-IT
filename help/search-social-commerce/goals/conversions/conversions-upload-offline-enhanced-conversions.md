@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # Carica dati di conversione offline per conversioni avanzate
@@ -30,15 +30,17 @@ Puoi caricare i dati di conversione offline di prime parti, inclusi indirizzi e-
 
 1. Nel menu principale, fare clic su **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Fare clic sulla scheda **[!UICONTROL Other Networks]**.
+
 1. Sopra la tabella dati, fare clic su **[!UICONTROL Set up Conversion]**.
 
 1. Specifica le impostazioni di caricamento dati:
 
    1. Nella scheda [!UICONTROL Basic Details]:
 
-      1. Selezionare [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
+      1. Select [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
 
-      1. Selezionare [!UICONTROL Platform]: *[!UICONTROL Google]* o *[!UICONTROL Microsoft]*.
+      1. Select [!UICONTROL Platform]: *[!UICONTROL Google]* o *[!UICONTROL Microsoft]*.
 
       1. Fare clic su **[!UICONTROL Next]**.
 
@@ -48,7 +50,7 @@ Puoi caricare i dati di conversione offline di prime parti, inclusi indirizzi e-
 
          È possibile modificare il file in modo da includere i dati e salvare le modifiche, quindi caricare il file nell&#39;account di rete specificato.
 
-      1. Seleziona l’account di rete dell’annuncio su cui verranno caricati i dati.
+      1. Select l’account di rete dell’annuncio su cui verranno caricati i dati.
 
       1. Nella casella [!UICONTROL Upload Conversion File] eseguire una delle operazioni seguenti:
 
@@ -64,7 +66,7 @@ Puoi caricare i dati di conversione offline di prime parti, inclusi indirizzi e-
 
 1. Nel menu principale fare clic su **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** e quindi sulla scheda **[!UICONTROL Upload]**.
 
-1. Seleziona la rete di annunci e quindi l’account.
+1. Select la rete di annunci e quindi l’account.
 
 1. (Facoltativo) Per scaricare un modello con tutti i [campi dati obbligatori](#enhanced-conversions-leads-data) in formato [!DNL Microsoft Excel], fare clic su **[!UICONTROL View Template]**, quindi scaricare il file in base alla normale procedura del browser.
 

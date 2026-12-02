@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Gestire gli account di rete degli annunci tramite la connessione API
@@ -122,9 +122,9 @@ Per abilitare o disabilitare l&#39;attività su un account, modificare i paramet
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**.
 
-1. Selezionare l&#39;account in uno dei modi seguenti:
+1. Select l’account in uno dei seguenti modi:
 
-   * Selezionare la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
+   * Select la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
 
    * Posizionare il cursore sul nome dell&#39;account, fare clic su **...** e quindi su **[!UICONTROL Edit]**.
 
@@ -154,7 +154,7 @@ Per aggiornare la connessione di rete dell’annuncio o le autorizzazioni di agg
 
    * (Se mancano le autorizzazioni) Fare clic sull&#39;icona di avviso nella colonna **[!UICONTROL Access Level]**, quindi fare clic su **[!UICONTROL Update Access]**.
 
-   * (Dalle impostazioni dell&#39;account) Selezionare la casella di controllo accanto al nome dell&#39;account e fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni in blocco oppure posizionare il cursore sul nome dell&#39;account, fare clic su **...** e quindi su **[!UICONTROL Edit]**. Nella scheda **[!UICONTROL Account Details]** in **[!UICONTROL Account Authentication]** fare clic su **[!UICONTROL Re authenticate]**.
+   * (Dalle impostazioni dell&#39;account) Select la casella di controllo accanto al nome dell&#39;account e fare clic su **[!UICONTROL Edit]** nella barra delle azioni in blocco oppure posizionare il cursore sul nome dell&#39;account, fare clic su **...** e quindi su **[!UICONTROL Edit]**. Nella scheda **[!UICONTROL Account Details]** in **[!UICONTROL Account Authentication]** fare clic su **[!UICONTROL Re authenticate]**.
 
 1. Completa l’accesso nella finestra a comparsa utilizzando le credenziali dell’inserzionista e concedi l’accesso all’account richiesto.
 
@@ -172,17 +172,17 @@ Quando abiliti un account di ad network, Search, Social e Commerce sincronizzano
 
    * (Dalla visualizzazione [!UICONTROL Accounts]):
 
-     * (Per abilitare l&#39;account) Selezionare la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Enable]** nella barra degli strumenti Azioni collettive.
+     * (Per abilitare l&#39;account) Select la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Enable]** nella barra degli strumenti Azioni in blocco.
 
-     * (Per disabilitare l&#39;account) Selezionare la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Disable]** nella barra degli strumenti Azioni collettive.
+     * (Per disabilitare l&#39;account) Select la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Disable]** nella barra degli strumenti Azioni in blocco.
 
    * (dalle impostazioni account):
 
-     1. Selezionare l&#39;account in uno dei modi seguenti:
+     1. Select l’account in uno dei seguenti modi:
 
         * Posizionare il cursore sul nome dell&#39;account, fare clic su **...** e quindi su **[!UICONTROL Edit]**.
 
-        * Selezionare la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
+        * Select la casella di controllo accanto al nome dell&#39;account, quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
 
      1. Nella scheda **[!UICONTROL Account Details]**, attivare **[!UICONTROL Account Enabled]** per abilitare l&#39;account o disattivarlo per disabilitarlo.
 
@@ -262,7 +262,9 @@ Le impostazioni dell’account variano a seconda della rete di annunci. Potresti
 
 (Visibile durante la creazione di un account che utilizza l’autenticazione a comparsa) Connettiti alla rete di annunci utilizzando le credenziali dell’inserzionista. La scheda visualizza lo stato della connessione e include **[!UICONTROL Open login again]** per riaprire il popup di accesso.
 
-### Scheda [!UICONTROL Select Accounts]/[!UICONTROL Account Details]
+### Scheda [!UICONTROL Select Accounts]/[!UICONTROL Account Details] {#account-details}
+
+Per gli account [!DNL ChatGPT Ads], la scheda è denominata **[!UICONTROL Enter Account Details]**.
 
 **[!UICONTROL Account Name]:** nome da visualizzare per l&#39;account in Search, Social e Commerce.
 
@@ -271,6 +273,16 @@ Le impostazioni dell’account variano a seconda della rete di annunci. Potresti
 >Se hai un’integrazione Search, Social e Commerce-Adobe Analytics e modifichi il nome dell’account di ricerca, chiedi al team del tuo account Adobe di aggiornare la mappatura.
 
 **[!UICONTROL Linked Ad Accounts]:** (visibile durante la creazione di un account che utilizza l&#39;autenticazione popup) L&#39;account di rete dell&#39;annuncio da sincronizzare. Scegli tra gli account annuncio collegati all’accesso alla rete.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] account; obbligatorio) Chiave di accesso utilizzata per connettersi all&#39;account dell&#39;annuncio. Gli account [!DNL ChatGPT Ads] non utilizzano l&#39;autenticazione popup.
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]:** (solo account [!DNL ChatGPT Ads]) Se abilitare il tracciamento basato sul suffisso della pagina di destinazione. Il tracciamento è disattivato per impostazione predefinita per i nuovi account. Puoi anche configurare il tracciamento per le singole campagne nella scheda [!UICONTROL Campaign Tracking] della [campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+Per specificare parametri URL aggiuntivi per la pagina di destinazione, utilizza [il livello di campagna [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) o [il livello di gruppo di annunci [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
+
+>[!NOTE]
+>
+>Per [!DNL ChatGPT Ads], questa configurazione di tracciamento è separata dalla creazione di [pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) e [eventi di conversione](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). Per inviare i dati della campagna a [!DNL Adobe Analytics], selezionare anche le suite di rapporti nella scheda [[!UICONTROL Set up Adobe Analytics]](#adobe-analytics).
 
 **[Dettagli di accesso]:** ([!DNL Yandex] account) Le credenziali dell&#39;account da utilizzare:
 
@@ -297,6 +309,8 @@ Le impostazioni dell’account variano a seconda della rete di annunci. Potresti
 **[!UICONTROL Account Authentication]> [!UICONTROL Re authenticate]:** (visibile durante la modifica di un account che utilizza l&#39;autenticazione popup) Aggiorna le autorizzazioni della connessione o dell&#39;account. Il nuovo token di accesso viene salvato automaticamente al completamento della nuova autenticazione.
 
 ## Scheda [!UICONTROL Setup Tracking]
+
+*Non disponibile per gli account [!DNL ChatGPT Ads]. Configura il tracciamento nella scheda [[!UICONTROL Enter Account Details]](#account-details).*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -365,11 +379,13 @@ Gli account che utilizzano il tracciamento dei clic di Adobe Advertising devono 
 >* Il modello di tracciamento al livello più granulare sostituisce i valori a tutti i livelli superiori. Ad esempio, se entrambe le impostazioni account e parola chiave includono un valore, tale valore viene applicato.
 >* Se aggiorni un modello di tracciamento a livello di annuncio, sitelink o parola chiave, gli annunci pertinenti vengono nuovamente inviati per la revisione. Puoi aggiornare i modelli di tracciamento a livello di account, campagna o gruppo di annunci senza inviare nuovamente gli annunci per l’approvazione.
 
-## Scheda [!UICONTROL Set up Adobe Analytics]
+## Scheda [!UICONTROL Set up Adobe Analytics] {#adobe-analytics}
 
 Queste impostazioni sono disponibili per gli inserzionisti con un&#39;integrazione [[!DNL Adobe Analytics for Advertising] 1&rbrace;.](/help/integrations/analytics/overview.md)
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (Facoltativo) Una o più suite di rapporti di Analytics a cui Search, Social e Commerce invia i dati che raccoglie dalla rete di annunci, incluse le classificazioni delle entità e i dati di clic per l&#39;account. Questa funzionalità è disponibile solo per le reti di annunci supportate.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+Per gli account [!DNL ChatGPT Ads], seleziona le suite di rapporti per ricevere i dati della campagna e attiva **[!UICONTROL Enable Tracking]** nella scheda [[!UICONTROL Enter Account Details]](#account-details).
 
 Affinché i dati vengano visualizzati nelle suite di rapporti, (a) la funzione AMO ID lato server deve essere configurata per l’account oppure (b) l’impostazione a livello di inserzionista su &quot;[!UICONTROL Enable Advertising reporting in Analytics]&quot; deve essere abilitata. Inoltre, l&#39;account [!DNL Analytics] dell&#39;inserzionista deve essere configurato per ricevere dati da Search, Social e Commerce. Per ulteriori informazioni, contatta il team del tuo account Adobe.
 

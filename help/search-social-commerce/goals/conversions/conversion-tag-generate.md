@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Genera e implementa un tag di tracciamento delle conversioni di Adobe Advertising
@@ -28,6 +28,8 @@ Crea un tag di conversione separato per ogni set di metriche di cui desideri ten
 >Questa funzionalità non aggiunge tag immagine o tag [!DNL JavaScript] alle pagine Web dell&#39;inserzionista. Fornisci i tag all’inserzionista o all’agenzia con un elenco di pagine web in cui inserirle. I tag devono essere aggiunti in base alla normale procedura dell’inserzionista per l’aggiornamento delle pagine web.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Fare clic sulla scheda **[!UICONTROL Other Networks]**.
 
 1. Nella barra degli strumenti principale, fare clic su **[!UICONTROL Conversion Tag]**.
 
@@ -99,7 +101,7 @@ Per configurare i tag di tracciamento della conversione per Search, Social e Com
 
    1. Nella sezione Configurazione evento:
 
-      1. Selezionare i valori seguenti:
+      1. Select i seguenti valori:
 
          **Estensione:** `Core`
 

@@ -1,5 +1,5 @@
 ---
-title: Gestire i target di pubblico per campagne e gruppi di annunci
+title: Gestisci destinazioni pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]
 description: Scopri come gestire i target di pubblico e le relative regolazioni delle offerte per Google Ads e Microsoft Advertising.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# Gestire i target di pubblico per campagne e gruppi di annunci
+# Gestisci destinazioni pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]
 
 Solo *[!DNL Google Ads]e [!DNL Microsoft Advertising] account*
+
+>[!NOTE]
+>
+>Le procedure in questa pagina non si applicano a [!DNL ChatGPT Ads]. Per eseguire il targeting dei tipi di pubblico personalizzati in una campagna [!DNL ChatGPT Ads], selezionarli nell&#39;impostazione &quot;[!UICONTROL Include audience]&quot; nelle [impostazioni campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), anziché nella visualizzazione [!UICONTROL Targets].
 
 [!DNL Google Ads] campagne e gruppi di annunci e [!DNL Microsoft Advertising] gruppi di annunci possono eseguire il targeting di [tipi di pubblico](audience-manage.md) specifici dalla stessa rete di annunci. La rete di annunci determina la dimensione del pubblico che deve essere targetizzabile.
 
@@ -99,9 +103,9 @@ Puoi modificare uno o più target di pubblico alla volta. Le modifiche vengono a
 
 1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Targets]**.
 
-1. Selezionare la casella di controllo accanto a ogni destinazione da modificare.
+1. Select la casella di controllo accanto a ogni destinazione da modificare.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Edit]**.
 
@@ -123,7 +127,7 @@ Puoi mettere in pausa un target di pubblico attivo per disabilitare l’offerta 
 
 1. (Facoltativo) Filtra l’elenco per includere target di pubblico specifici.
 
-1. Selezionare la casella di controllo accanto a ogni oggetto di cui si desidera modificare lo stato.
+1. Select la casella di controllo accanto a ogni oggetto di cui si desidera modificare lo stato.
 
 1. Nella barra degli strumenti Azioni in blocco, fare clic su una delle opzioni seguenti:
 
@@ -139,7 +143,7 @@ Puoi mettere in pausa un target di pubblico attivo per disabilitare l’offerta 
 
 Copiare le informazioni visibili nelle righe selezionate, in base ai filtri applicati e alle colonne visibili nella vista. Le informazioni vengono salvate come valori separati da tabulazioni (TSV).
 
-1. Selezionare la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
+1. Select la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Copy]**.
 
@@ -157,9 +161,9 @@ Per [!UICONTROL Increase] e [!UICONTROL Decrease], immettere un valore non negat
 
 Per un valore impostato, 0% non regola l&#39;offerta. Gli altri valori supportati sono compresi tra -90% e 900%. Ad esempio, se l’offerta a livello di parola chiave è 1 USD e la regolazione dell’offerta del pubblico è del 50%, l’offerta per quel pubblico aumenta a 1,50 USD.
 
-**[!UICONTROL Status]:** Seleziona **[!UICONTROL Active]** per abilitare l&#39;offerta o **[!UICONTROL Paused]** per disabilitare l&#39;offerta per la destinazione.
+**[!UICONTROL Status]:** Select **[!UICONTROL Active]** per abilitare l&#39;offerta o **[!UICONTROL Paused]** per disabilitare l&#39;offerta per la destinazione.
 
 >[!MORELIKETHIS]
 >
 >* [Gestione tipi di pubblico](audience-manage.md)
->* [Gestire le esclusioni di pubblico per campagne e gruppi di annunci](audience-exclusions.md)
+>* [Gestire le esclusioni di pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-exclusions.md)

@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '1062'
 ht-degree: 0%
 ---
 # Gestisci [!DNL ChatGPT Ads] account di annunci conversazionali
@@ -23,13 +23,15 @@ Tramite l&#39;integrazione di Adobe DSP con [!DNL OpenAI Ads], puoi eseguire [!D
 
 Gli account degli annunci conversazionali di [!DNL ChatGPT Ads], inclusi campagne, gruppi di annunci e annunci, verranno gestiti separatamente dalle normali campagne DSP, strutturate in modo diverso. [visualizzerai inoltre i dati sulle prestazioni per  [!DNL ChatGPT Ads] campagne, gruppi di annunci e annunci](campaign-manage.md#campaign-views-about) separatamente dalle campagne DSP.
 
+In [!UICONTROL Conversational Ads], puoi anche [creare pixel di tracciamento](conversion-pixel-create.md) e [eventi di conversione](conversion-event-create.md), [gestire tipi di pubblico personalizzati](audience-manage.md) e [visualizzare la cronologia modifiche](change-history-view.md) per i tuoi account.
+
 ## Idoneità
 
 Di seguito è riportata l&#39;idoneità per questa funzione:
 
 * **Clienti [!DNL Search, Social, & Commerce] esistenti:** Se l&#39;inserzionista utilizza già [!DNL Search, Social, & Commerce], [crea e gestisci le campagne  [!DNL ChatGPT Ads]  in Search, Social e Commerce](/help/search-social-commerce/manage/campaigns/campaign-manage.md) anziché in DSP.
 
-* **Settori con restrizioni:** Gli inserzionisti che rientrano in categorie con restrizioni (ad esempio, settore finanziario o sanitario) non possono creare account o campagne pubblicitarie di tipo conversational.
+* **Settori limitati:** gli inserzionisti di tutte le categorie possono creare account di annunci conversazionali. Le categorie limitate, ad esempio servizi finanziari e assistenza sanitaria, richiedono un&#39;ulteriore revisione di [!DNL OpenAI] e vengono approvate caso per caso. La creazione dell’account non garantisce la consegna degli annunci.
 
 Se l&#39;inserzionista selezionato non è idoneo, il motivo è indicato nelle schede [!UICONTROL Accounts] e [!UICONTROL Campaigns]. Puoi comunque passare a un altro inserzionista utilizzando il selettore degli inserzionisti.
 
@@ -49,7 +51,11 @@ Nella scheda [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] sono e
 
 **[!UICONTROL Active campaigns]:** Il numero di campagne attualmente attive nell&#39;account.
 
-**[!UICONTROL Cost]:** La spesa totale dell&#39;account.
+**[!UICONTROL Media Cost]:** La spesa per i contenuti multimediali dell&#39;account.
+
+**[!UICONTROL Total Cost]:** La spesa per i supporti dell&#39;account più [!DNL Adobe] le spese per la tecnologia e le imposte stimate.
+
+**[!UICONTROL Conversions]:** Numero di conversioni segnalate per l&#39;account.
 
 ### Azioni disponibili
 
@@ -85,7 +91,7 @@ Nella pagina [!UICONTROL Account limits] sono elencati tutti i limiti per l&#39;
 
 **[!UICONTROL Status]:** *Attivo*, *In arrivo* o *Completato*.
 
-**[!UICONTROL Spent]:** L&#39;importo speso finora entro il periodo limite.
+**[!UICONTROL Media Cost]:** L&#39;importo speso finora entro il periodo limite.
 
 >[!NOTE]
 >
@@ -105,7 +111,7 @@ Per creare più di due account [!DNL ChatGPT Ads] per un inserzionista, contatta
 
 1. Specificare le [impostazioni account](#account-settings).
 
-1. Selezionare la casella di controllo **[!UICONTROL I agree to the Terms and Conditions]**.
+1. Select la casella di controllo **[!UICONTROL I agree to these terms and conditions.]**.
 
 1. Fare clic su **[!UICONTROL Create account]**.
 
@@ -113,19 +119,19 @@ I nuovi account vengono creati in stato di pausa mentre [!DNL OpenAI] li esamina
 
 ### Modifica un account annuncio conversazionale [!DNL ChatGPT Ads] {#account-edit}
 
-Puoi modificare la ragione sociale e il sito web legali di un account dopo averlo creato.
+Dopo aver creato un account, è possibile modificarne il nome, la ragione sociale, il nome commerciale, il sito Web e il favicon.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Conversational Ads Beta]**.
 
 1. Nella visualizzazione **[!UICONTROL Accounts]**, posizionare il cursore sulla riga dell&#39;account e fare clic su **[!UICONTROL ...]>[!UICONTROL Edit account]**.
 
-1. Modificare **[!UICONTROL Legal Business Name]** e/o **[!UICONTROL Advertiser Website]**. Per ulteriori informazioni sui campi, vedere &quot;[Impostazioni account](#account-settings).&quot;
+1. Modifica le [impostazioni account](#account-settings).
 
 1. Fare clic su **[!UICONTROL Save changes]**.
 
 >[!IMPORTANT]
 >
->Il salvataggio delle modifiche riavvia la revisione di [!DNL OpenAI] per l&#39;account. L’account non distribuirà più annunci fino a quando non verrà nuovamente approvato.
+>La modifica della ragione sociale, del nome commerciale, del sito Web o del favicon legale riavvia la revisione di [!DNL OpenAI] per l&#39;account. L’account non distribuirà più annunci fino a quando non verrà nuovamente approvato.
 
 ### Aggiorna l&#39;elenco degli account {#account-refresh}
 
@@ -141,7 +147,15 @@ Visualizzare di nuovo l&#39;elenco degli account quando altri utenti possono ave
 
 ### [!DNL ChatGPT Ads] impostazioni account annuncio conversazionale {#account-settings}
 
-**[!UICONTROL Legal Business Name]:** La ragione sociale registrata dell&#39;organizzazione.
+**[!UICONTROL Account name]:** Il nome utilizzato per identificare l&#39;account dell&#39;annuncio quando lo gestisci.
+
+**[!UICONTROL Use this as your brand and legal business name]:** Utilizza il nome account sia come nome del marchio che come nome commerciale legale. Questa opzione è selezionata per impostazione predefinita. Deselezionare la casella di controllo per immettere nomi separati.
+
+**[!UICONTROL Legal business name]:** (quando si utilizzano nomi separati) La ragione sociale registrata dell&#39;organizzazione, come indicato nei documenti ufficiali. [!DNL OpenAI] utilizza questo nome per la verifica e la fatturazione.
+
+**[!UICONTROL Brand name]:** (quando si utilizzano nomi separati) Il nome mostrato agli utenti che visualizzano i tuoi annunci in [!DNL ChatGPT].
+
+I nomi di account, società legale e marchi devono includere da 2 a 1000 caratteri e non possono includere `<` o `>`.
 
 **[!UICONTROL Advertiser Website]:** URL del sito Web dell&#39;inserzionista, a partire da `http://` o `https://`.
 
@@ -151,11 +165,15 @@ Visualizzare di nuovo l&#39;elenco degli account quando altri utenti possono ave
 
 **[!UICONTROL Timezone]:** (sola lettura) Il fuso orario configurato dal team dell&#39;account Adobe per l&#39;account [!DNL ChatGPT Ads]. Può essere diverso dal fuso orario utilizzato per l’account DSP, visibile altrove in DSP. **Nota:** indipendentemente da questo valore, tutte le fatture di utilizzo rappresenteranno il *fuso orario di fatturazione* utilizzato per l&#39;account DSP.
 
-**[!UICONTROL Favicon]:** File di immagine da utilizzare come favicon del sito Web per l&#39;account.<!-- How is this used within this context? --> Il browser visualizza il favicon in varie posizioni, ad esempio la barra degli indirizzi, la scheda o i segnalibri. Il file deve essere in formato JPG, PNG o WEBP e un minimo di 256x256 pixel.
+**[!UICONTROL Favicon]:** L&#39;immagine visualizzata con il nome del marchio negli annunci. Il file deve essere in formato JPG, PNG o WEBP e un minimo di 256x256 pixel.
 
-Per caricare un&#39;icona, fare clic su **[!UICONTROL Upload favicon]**, quindi individuare e selezionare un file nel dispositivo o nella rete.
+Per caricare un&#39;icona, fare clic su **[!UICONTROL Upload favicon]** (nuovi account) o **[!UICONTROL Replace favicon]** (account esistenti), quindi individuare e selezionare un file nel dispositivo o nella rete.
 
-**[!UICONTROL I agree to the Terms and Conditions]:** Casella di controllo per indicare che si accettano tutte le condizioni legali. Selezionare la casella di controllo per creare un account o aggiornare le impostazioni dell&#39;account.
+**[!UICONTROL Enable Tracking]:** se abilitare il tracciamento per impostazione predefinita per le nuove campagne. L&#39;impostazione è disattivata per impostazione predefinita. Le nuove campagne iniziano con questa impostazione.
+
+La misurazione della conversione basata su pixel richiede un [pixel di tracciamento](conversion-pixel-create.md) e un [evento di conversione](conversion-event-create.md) separati.
+
+**[!UICONTROL I agree to these terms and conditions.]:** (solo nuovi account) Casella di controllo per indicare che si accettano i termini legali. Select la casella di controllo per creare un account.
 
 >[!MORELIKETHIS]
 >

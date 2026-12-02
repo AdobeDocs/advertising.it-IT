@@ -13,14 +13,18 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '114'
+source-wordcount: '149'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Funzioni disponibili per la gestione delle metriche di conversione
 
-Dalla visualizzazione [!UICONTROL Goals] > [!UICONTROL Conversions], è possibile effettuare le seguenti operazioni:
+La visualizzazione [!UICONTROL Goals] > [!UICONTROL Conversions] contiene schede separate per [!UICONTROL Other Networks] e [!UICONTROL ChatGPT Ads].
+
+## Scheda [!UICONTROL Other Networks]
+
+Da questa scheda, puoi effettuare le seguenti operazioni:
 
 * [Generare un tag di tracciamento delle conversioni di Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -37,3 +41,11 @@ Dalla visualizzazione [!UICONTROL Goals] > [!UICONTROL Conversions], è possibil
 * [Crea azioni di conversione per [!DNL Google Ads] conversioni avanzate per lead](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) da monitorare per singoli account [!DNL Google Ads].
 
 * [Carica dati di conversione offline di prime parti](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) da mappare alle [!DNL Google Ads] conversioni avanzate esistenti per lead e [[!DNL Microsoft Advertising] conversioni avanzate](https://help.ads.microsoft.com/#apex/ads/en/60178).
+
+## Scheda [!UICONTROL ChatGPT Ads]
+
+Da questa scheda è possibile eseguire le operazioni seguenti per un account [!DNL ChatGPT Ads] selezionato:
+
+* [Creare un pixel e copiarne il codice](conversion-pixel-chatgpt-create.md).
+
+* [Crea eventi di conversione](conversion-event-chatgpt-create.md) da associare alle campagne.
