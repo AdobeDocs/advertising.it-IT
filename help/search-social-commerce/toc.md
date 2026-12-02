@@ -257,7 +257,7 @@ ht-degree: 2%
     + [Generare e implementare un tag di tracciamento delle conversioni di Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [Gestire le metriche di conversione di un inserzionista](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
     + [Crea un  [!DNL ChatGPT Ads]  pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
-    + [Crea un evento di conversione  [!DNL ChatGPT Ads] ](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
+    + [Crea un evento di conversione  [!DNL ChatGPT Ads] &#x200B;](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + Conversioni avanzate {#enhanced-conversions}
       + [Crea un&#39;azione di conversione per una conversione  [!DNL Google Ads]  avanzata per i lead](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -326,7 +326,7 @@ ht-degree: 2%
       + Account di rete dell’annuncio {#ad-network-accounts}
         + [Informazioni sugli account di rete degli annunci](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-about.md)
         + [Gestire gli account di rete degli annunci](/help/search-social-commerce/legacy-ui/campaign-management/accounts/ad-network-account-manage.md)
-        + [Aggiorna il codice di tracciamento AMO ID per un account  [!DNL Google Ads] ](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
+        + [Aggiorna il codice di tracciamento AMO ID per un account  [!DNL Google Ads] &#x200B;](/help/search-social-commerce/legacy-ui/campaign-management/accounts/update-amo-id-google.md)
       + [Gestisci account centro esercenti](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
     + [Implementa [!DNL Naver] account di solo tracciamento](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
     + Gestione delle campagne {#management}
@@ -611,14 +611,14 @@ ht-degree: 2%
     + [Gestione delle credenziali per gli account di Ad Network Manager](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)
     + [Sincronizza  [!DNL Adobe]  tipi di pubblico](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
     + Configurazione delle origini dati {#data-sources}
-      + [Informazioni sulla sincronizzazione delle metriche di conversione  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
-      + [Prerequisiti per la configurazione di un&#39;origine dati  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
+      + [Informazioni sulla sincronizzazione delle metriche di conversione  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
+      + [Prerequisiti per la configurazione di un&#39;origine dati  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
       + [Configura una visualizzazione  [!DNL Google Analytics]  come origine dati](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-configure.md)
-      + [Modifica origine dati  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
+      + [Modifica origine dati  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
       + [Sospendere la sincronizzazione di un&#39;origine dati](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-pause.md)
-      + [Autentica nuovamente un&#39;origine dati  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
+      + [Autentica nuovamente un&#39;origine dati  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
       + [[!DNL Google Analytics] impostazioni origine dati](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-settings.md)
-      + [Appendice - Metriche disponibili [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-ga-metrics.md)
+      + [Appendice - Metriche disponibili [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-ga-metrics.md)
     + Gestione delle metriche di conversione di un inserzionista{#conversion-metrics}
       + [Informazioni sulla gestione delle metriche di conversione di un inserzionista](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-about.md)
       + [Visualizzare le metriche di conversione tracciate per un inserzionista](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-view-tracked.md)
