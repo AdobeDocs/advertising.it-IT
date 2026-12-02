@@ -1,5 +1,5 @@
 ---
-title: Gestire le esclusioni di pubblico per campagne e gruppi di annunci
+title: Gestisci esclusioni di pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]
 description: Scopri le esclusioni di pubblico di Google Ads e Microsoft Advertising, tra cui come eliminare le esclusioni di Google Ads.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# Gestire le esclusioni di pubblico per campagne e gruppi di annunci
+# Gestisci esclusioni di pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]
 
 Solo *[!DNL Google Ads]e [!DNL Microsoft Advertising] account*
+
+>[!NOTE]
+>
+>Le procedure in questa pagina non si applicano a [!DNL ChatGPT Ads]. Per escludere tipi di pubblico personalizzati da una campagna [!DNL ChatGPT Ads], selezionarli nell&#39;impostazione &quot;[!UICONTROL Exclude audience]&quot; nelle [impostazioni campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) anziché nella visualizzazione [!UICONTROL Exclusions].
 
 Un&#39;esclusione di pubblico impedisce che gli annunci in una campagna o in un gruppo di annunci vengano mostrati agli utenti di un [pubblico](audience-manage.md) specifico.
 
@@ -93,9 +97,9 @@ Puoi eliminare una o più esclusioni di pubblico [!DNL Google Ads]. L&#39;elimin
 
 1. (Facoltativo) Filtra l’elenco per includere specifiche esclusioni di pubblico.
 
-1. Selezionare la casella di controllo accanto a ogni esclusione di [!DNL Google Ads] da eliminare. Non includere nella selezione le esclusioni da un altro network pubblicitario.
+1. Select la casella di controllo accanto a ogni esclusione di [!DNL Google Ads] da eliminare. Non includere nella selezione le esclusioni da un altro network pubblicitario.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Delete]**.
 
@@ -105,11 +109,11 @@ Puoi eliminare una o più esclusioni di pubblico [!DNL Google Ads]. L&#39;elimin
 
 Copiare le informazioni visibili nelle righe selezionate, in base ai filtri applicati e alle colonne visibili nella vista. Le informazioni vengono salvate come valori separati da tabulazioni (TSV).
 
-1. Selezionare la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
+1. Select la casella di controllo accanto a ogni riga di cui si desidera copiare i dati.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
 >* [Gestione tipi di pubblico](audience-manage.md)
->* [Gestione dei target del pubblico per campagne e gruppi di annunci](audience-targets-manage.md)
+>* [Gestisci destinazioni pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]](audience-targets-manage.md)

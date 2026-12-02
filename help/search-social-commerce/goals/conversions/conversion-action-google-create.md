@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '515'
 ht-degree: 0%
 ---
 # (Nuova interfaccia) Crea un&#39;azione di conversione per una conversione avanzata di [!DNL Google Ads] per i lead
@@ -34,13 +34,15 @@ Supporto non disponibile per gli account [!DNL Microsoft Advertising].
 
 1. Nel menu principale, fare clic su **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Fare clic sulla scheda **[!UICONTROL Other Networks]**.
+
 1. Sopra la tabella dati, fare clic su **[!UICONTROL Set up Conversion]**.
 
 1. Specificare le [impostazioni dell&#39;azione di conversione](#conversion-action-settings-google).
 
-   1. Selezionare [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
+   1. Select [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
 
-   1. Selezionare l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
+   1. Select l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
 
    1. Fare clic su **[!UICONTROL Next]**.
 
@@ -70,7 +72,7 @@ Supporto non disponibile per gli account [!DNL Microsoft Advertising].
 
 **[!UICONTROL Select Account]:** L&#39;account [!DNL Google Ads] applicabile.
 
-**[!UICONTROL Type of conversions]:** Il tipo di conversione da tenere traccia: Seleziona *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
+**[!UICONTROL Type of conversions]:** Tipo di conversione da tenere traccia: Select *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
 
 ### Sezione Impostazioni di conversione
 
@@ -90,9 +92,9 @@ Supporto non disponibile per gli account [!DNL Microsoft Advertising].
 
 **[!UICONTROL Count]:** [Quante conversioni conteggiare per clic o interazione](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]* o *[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*.
 
-**[!UICONTROL Click-Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL Click-Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
-**[!UICONTROL View-Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL View-Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
 **[!UICONTROL Attribution Model]:** [Il modello di attribuzione che determina il credito ottenuto da ogni interazione annuncio](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138): *[!UICONTROL Data driven]* o *[!UICONTROL Last click]*.
 
