@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 939c2d3f0d6f9230313d7f68423a05bb39512c08
 workflow-type: tm+mt
-source-wordcount: '928'
+source-wordcount: '2121'
 ht-degree: 0%
 ---
 # Gestire i tipi di pubblico
@@ -52,25 +52,21 @@ Utilizza il menu **[!UICONTROL Network]** per scegliere quali tipi di pubblico v
 
 * **[!UICONTROL View Audiences]:** Visualizzare i dati sul pubblico.
 
-* **[!UICONTROL Edit Audience Library]:** Crea tipi di pubblico, seleziona le righe e elimina i tipi di pubblico supportati.
+* **[!UICONTROL Edit Audience Library]:** Crea e modifica i tipi di pubblico supportati, seleziona le righe ed elimina i tipi di pubblico supportati.
 
 ### Azioni disponibili
 
 * [Crea un pubblico personalizzato  [!DNL ChatGPT Ads]  da un elenco di clienti](#audience-chatgpt-create)
 
-<!--
-Restricted to internal beta users:
+* [Creare un pubblico di corrispondenza cliente da un elenco di dati cliente](#audience-customer-list-create)
 
-* [Create a customer match audience from a customer data list](#audience-customer-list-create)
+* [Crea un pubblico  [!DNL Google Ads] da [!DNL Adobe] tipi di pubblico](#audience-adobe-create)
 
-* [Create a Google Ads audience from Adobe audiences](#audience-adobe-create)
+* [Creare un pubblico di remarketing dinamico per Microsoft Advertising](#audience-dynamic-create)
 
-* [Create a Microsoft Advertising dynamic remarketing audience](#audience-dynamic-create)
+* [Aggiornare un pubblico di corrispondenza cliente utilizzando un elenco di dati cliente](#audience-customer-list-edit)
 
-* [Update a customer match audience using a customer data list](#audience-customer-list-edit)
-
-* [Edit a dynamic remarketing audience](#audience-dynamic-edit)
--->
+* [Modificare un pubblico di remarketing dinamico](#audience-dynamic-edit)
 
 * [Eliminare un pubblico di remarketing dinamico](#audience-delete)
 
@@ -152,181 +148,185 @@ L’elaborazione potrebbe richiedere del tempo. Nella visualizzazione [!UICONTRO
 
 Dopo l&#39;elaborazione, selezionare il pubblico in **[!UICONTROL Include audience]** o **[!UICONTROL Exclude audience]** nelle [impostazioni campagna](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). Il pubblico deve appartenere allo stesso account della campagna e soddisfare i requisiti di idoneità per l’inclusione o l’esclusione.
 
-<!--
-Restricted to internal beta users: audience creation and library editing.
+## Creare un pubblico di corrispondenza cliente da un elenco di dati cliente {#audience-customer-list-create}
 
-## Create a customer match audience from a customer data list {#audience-customer-list-create}
+Account *[!DNL Google Ads]e [!DNL Microsoft Advertising] idonei solo per la corrispondenza cliente*
 
-*[!DNL Google Ads] and [!DNL Microsoft Advertising] accounts that are eligible for customer match only*
+Per [!DNL Microsoft Advertising], il file può includere indirizzi di posta elettronica. Per [!DNL Google Ads], il file può includere indirizzi di posta elettronica, indirizzi postali, numeri di telefono, ID utente o ID dispositivo mobile.
 
-For [!DNL Microsoft Advertising], the file can include email addresses. For [!DNL Google Ads], the file can include email addresses, mailing addresses, telephone numbers, user IDs, or mobile device IDs.
+1. Prepara un file CSV fino a 10 MB con i dati del cliente nel formato richiesto.
 
-Creating and editing library audiences requires the [!UICONTROL Edit Audience Library] permission in addition to internal beta access.
+   È necessario eseguire l’hashing di nomi e cognomi, indirizzi e-mail e numeri di telefono utilizzando SHA-256. Segui i requisiti di formattazione della rete di annunci per il tipo di identificatore selezionato. Consulta le [linee guida per la formattazione di Google Ads](https://support.google.com/google-ads/answer/7476159) o le [istruzioni di Microsoft Advertising per la preparazione degli elenchi di corrispondenze dei clienti](https://help.ads.microsoft.com/#apex/ads/en/56921).
 
-1. Prepare a CSV file with the customer data in the required format.
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
 
-   First and last names, email addresses, and telephone numbers must be hashed using SHA-256. Follow the network's formatting requirements for the selected identifier type. See the [Google Ads formatting guidelines](https://support.google.com/google-ads/answer/7476159) or the [Microsoft Advertising instructions for preparing customer match lists](https://help.ads.microsoft.com/#apex/ads/en/56921).
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. Fare clic su **[!UICONTROL Create Audience]**.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+1. In **[!UICONTROL Basic Settings]**, selezionare la rete di annunci e l&#39;account.
 
-1. Click **[!UICONTROL Create Audience]**.
+1. In **[!UICONTROL Data Source]**, selezionare l&#39;opzione dell&#39;elenco clienti.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
-
-1. In **[!UICONTROL Data Source]**, select the customer-list option.
-
-1. Enter the **[!UICONTROL Audience Name]** and select the **[!UICONTROL Data Upload Type]**:
+1. Immettere **[!UICONTROL Audience Name]** e selezionare **[!UICONTROL Data Upload Type]**:
 
    * ([!DNL Microsoft Advertising]) **[!UICONTROL Emails]**.
 
-   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]**, or **[!UICONTROL Mobile Device IDs]**.
+   * ([!DNL Google Ads]) **[!UICONTROL Emails, Phones, and/or Mailing Addresses]**, **[!UICONTROL User IDs]** o **[!UICONTROL Mobile Device IDs]**.
 
-     User ID lists are available only to eligible [!DNL Google Ads] advertisers in the U.S. who are opted in for user ID segments.
+     Utilizzare gli elenchi degli ID utente solo quando l&#39;account [!DNL Google Ads] è idoneo e ha prestato il consenso per i segmenti degli ID utente.
 
-1. (Mobile device ID lists only) Select the **[!UICONTROL OS Type]** and enter the **[!UICONTROL App ID]**.
+1. (Solo ID dispositivo mobile) Select **[!UICONTROL OS Type]** e immetti **[!UICONTROL App ID]**.
 
-   For an Android app, use its package name in [!DNL Google Play], such as `com.example.game` from `https://play.google.com/store/apps/details?id=com.example.game`. For an iOS app, use its application ID from the [!DNL App Store], such as `id284882215`. Your development team can provide the ID.
+   Per un&#39;app Android, utilizzare il nome del pacchetto in [!DNL Google Play], ad esempio `com.example.game` da `https://play.google.com/store/apps/details?id=com.example.game`. Per un&#39;app iOS, usa il suo ID applicazione da [!DNL App Store], ad esempio `id284882215`. Il tuo team di sviluppo può fornire l’ID.
 
-1. In **[!UICONTROL Select File]**, select the CSV file from your device or network.
+1. In **[!UICONTROL Select File]**, selezionare il file CSV dal dispositivo o dalla rete.
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. Select la casella di controllo per indicare che si è d&#39;accordo con le politiche sulla privacy di [!DNL Adobe] e della rete di annunci.
 
-1. ([!DNL Google Ads]; optional) If you do business in the European Economic Area (EEA) or United Kingdom (UK) and have collected all required user consents, select the consent check box to send the consent status as **[!UICONTROL GRANTED]** for advertising and ad personalization.
+1. ([!DNL Google Ads]; facoltativo) Se svolgi attività commerciali nello Spazio economico europeo (SEE) o nel Regno Unito (UK) e hai raccolto tutti i consensi utente richiesti, seleziona la casella di controllo consenso per inviare lo stato del consenso come **[!UICONTROL GRANTED]** per la pubblicità e la personalizzazione degli annunci.
 
-   If you leave the check box unselected, the consent status is sent as **[!UICONTROL UNSPECIFIED]**. [!DNL Google Ads] ignores data for EEA and UK users with an unspecified consent status, which can cause data discrepancies and performance issues.
+   Se lasci la casella di controllo deselezionata, lo stato del consenso viene inviato come **[!UICONTROL UNSPECIFIED]**. [!DNL Google Ads] ignora i dati per gli utenti del SEE e del Regno Unito con uno stato di consenso non specificato, che può causare discrepanze di dati e problemi di prestazioni.
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+1. Fare clic su **[!UICONTROL Upload File]** e attendere il completamento del caricamento.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. Configurare le impostazioni del pubblico rimanente, incluso **[!UICONTROL Membership Days]** se disponibile.
 
-   Membership days specify how long a user's cookie stays in the audience. Use the length of time for which you expect the ad to remain relevant. Customer lists don't expire unless you enter a value.
+   I giorni di appartenenza specificano per quanto tempo gli utenti<!-- cookies --> rimangono nel pubblico. Segui i limiti mostrati nel modulo per l’account e il tipo di pubblico selezionati.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Fare clic su **[!UICONTROL Review and Save]**.
 
-1. Review the settings. To change a setting, click **[!UICONTROL Edit]** in the applicable section.
+1. Controlla le impostazioni. Per modificare un&#39;impostazione, fare clic su **[!UICONTROL Edit]** nella sezione applicabile.
 
-1. Click **[!UICONTROL Create]**.
+1. Fare clic su **[!UICONTROL Create]**.
 
-The ad network may take up to 24 hours to process the file. See the [Google Ads documentation on customer match and its limitations](https://support.google.com/displayvideo/answer/9539301).
+L’elaborazione del file da parte della rete di annunci potrebbe richiedere fino a 24 ore. Consulta la [documentazione di Google Ads sulla corrispondenza del cliente e le sue limitazioni](https://support.google.com/displayvideo/answer/9539301).
 
-## Create Google Ads customer match audiences from Adobe audiences {#audience-adobe-create}
+## Crea [!DNL Google Ads] tipi di pubblico di corrispondenza cliente da [!DNL Adobe] tipi di pubblico {#audience-adobe-create}
 
-*Advertisers with an Adobe Advertising-Adobe Audience Manager or Adobe Advertising-Adobe Analytics integration only*
+*Inserzionisti solo con integrazione Adobe Advertising-Adobe Audience Manager o Adobe Advertising-Adobe Analytics*
 
-Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. Each new audience has the same name as the original [!DNL Adobe] audience.
+Viene creato un pubblico [!DNL Google Ads] separato per ogni segmento [!DNL Adobe] selezionato. Ogni nuovo pubblico ha lo stesso nome del pubblico [!DNL Adobe] originale. Non puoi modificare questi tipi di pubblico nella libreria.
 
-1. Complete the prerequisites:
+1. Completa i prerequisiti:
 
-   1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
+   1. Chiedere a un amministratore [!DNL Adobe] o a un account manager di abilitare i tipi di pubblico di corrispondenza dei clienti per l&#39;inserzionista.
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=it){target="_blank"} version 2.0 or higher.
+   1. Implementare il [servizio Adobe Experience Platform Identity](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=it){target="_blank"} versione 2.0 o successiva.
 
-   1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
+   1. Distribuisci il seguente tag il più in alto possibile sulle pagine web dell’inserzionista da cui monitorare il pubblico:
 
       `<script src="//pixel.everesttech.net/rlsa/<Advertising_Cloud_UserID>" type="text/javascript"> </script>`
 
-      Replace `Advertising_Cloud_UserID` with the advertiser's unique numeric user ID.
+      Sostituisci `Advertising_Cloud_UserID` con l&#39;ID utente numerico univoco dell&#39;inserzionista.
 
-   1. Have an authorized user [configure synchronization with the advertiser's organization account in Adobe CX Enterprise](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md).
+   1. Chiedi a un utente autorizzato [di configurare la sincronizzazione con l&#39;account organizzazione dell&#39;inserzionista in Adobe CX Enterprise](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md).
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]** e quindi fare clic su **[!UICONTROL Create Audience]**.
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Google Ads] and the account.
+1. In **[!UICONTROL Basic Settings]**, selezionare [!DNL Google Ads] e l&#39;account.
 
-1. In **[!UICONTROL Data Source]**, select the Adobe audience option.
+1. In **[!UICONTROL Data Source]**, selezionare l&#39;opzione di pubblico [!DNL Adobe].
 
-1. In **[!UICONTROL Adobe Audience]**, select one or more available segments. You can search the list.
+   Se nel modulo viene richiesto di contattare l’Adobe Account Manager, la funzione non è abilitata per l’inserzionista. Non puoi continuare finché non viene abilitato.
 
-   Segments already used for another [!DNL Google Ads] audience aren't available. If you select multiple segments, a separate audience is created for each segment.
+1. In **[!UICONTROL Adobe Audience]**, selezionare uno o più segmenti disponibili. Puoi cercare nell’elenco.
 
-1. Select the available customer list user ID option in **[!UICONTROL Audience Type]**.
+1. Select l&#39;opzione ID utente dell&#39;elenco clienti disponibile in **[!UICONTROL Audience Type]**.
 
-1. Select the check box to indicate that you agree with the [!DNL Adobe] and ad network privacy policies.
+1. Select la casella di controllo per indicare che si è d&#39;accordo con le politiche sulla privacy di [!DNL Adobe] e della rete di annunci.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available.
+1. Configurare le impostazioni del pubblico rimanente, incluso **[!UICONTROL Membership Days]** se disponibile.
 
-   Remarketing lists have a maximum duration of 540 days. Customer lists don't have a maximum duration; enter 10000 to indicate that the cookie never expires.
+   Segui i limiti mostrati nel modulo per l’account e il tipo di pubblico selezionati.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. Fare clic su **[!UICONTROL Review and Save]**, rivedere le impostazioni e quindi fare clic su **[!UICONTROL Create]**.
 
-Search, Social, & Commerce automatically pushes a [!DNL Google] tracking URL back to each source segment so that [!DNL Google] can track the audience. [!DNL Google] may take up to 24 hours to process the audience.
+Search, Social e Commerce inviano automaticamente un URL di tracciamento [!DNL Google] a ciascun segmento di origine in modo che [!DNL Google] possa tracciare il pubblico. [!DNL Google] potrebbe richiedere fino a 24 ore per elaborare il pubblico.
 
 >[!TIP]
 >
->For real-time segmentation, use Audience Manager-created audiences. [!DNL Analytics] segments synced to Adobe CX Enterprise may have smaller populations because they're synced daily. Users who qualify for a segment may not be included until the next day.
+>Per la segmentazione in tempo reale, utilizza tipi di pubblico creati da Audience Manager. [!DNL Analytics] segmenti sincronizzati in Adobe CX Enterprise potrebbero avere popolazioni più piccole perché sono sincronizzati ogni giorno. Gli utenti idonei per un segmento non possono essere inclusi fino al giorno successivo.
 
-## Create a Microsoft Advertising dynamic remarketing audience {#audience-dynamic-create}
+## Creare un pubblico di remarketing dinamico per Microsoft Advertising {#audience-dynamic-create}
 
-You can create multiple dynamic remarketing audiences using the same tracking tag.
+Puoi creare più tipi di pubblico di remarketing dinamico utilizzando lo stesso tag di tracciamento.
 
-1. Implement the [Microsoft Advertising universal event tracking (UET) tag with the required product ID and page type parameters](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85) on the relevant webpages. Identify the tag's name.
+1. Implementa il tag [UET (Universal Event Tracking) di Microsoft Advertising con l&#39;ID prodotto e i parametri del tipo di pagina richiesti](https://help.ads.microsoft.com/#apex/ads/en/56910/1/#exp85) nelle pagine Web pertinenti. Identifica il nome del tag.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu, and then click **[!UICONTROL Create Audience]**.
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]** e quindi fare clic su **[!UICONTROL Create Audience]**.
 
-1. In **[!UICONTROL Basic Settings]**, select [!DNL Microsoft Advertising] and the account.
+1. In **[!UICONTROL Basic Settings]**, selezionare [!DNL Microsoft Advertising] e l&#39;account.
 
-1. In **[!UICONTROL Data Source]**, select the dynamic remarketing list option.
+1. In **[!UICONTROL Data Source]**, selezionare l&#39;opzione dell&#39;elenco di remarketing dinamico.
 
-1. Enter the **[!UICONTROL Audience Name]**.
+1. Immettere **[!UICONTROL Audience Name]**.
 
-1. In **[!UICONTROL Tag Name]**, select the UET tag on the webpages whose users comprise the audience.
+1. In **[!UICONTROL Tag Name]**, selezionare il tag UET nelle pagine Web di cui fanno parte gli utenti del pubblico.
 
-1. In **[!UICONTROL Whom to add to your audience]**, select **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]**, or **[!UICONTROL Shopping Cart Abandoners]**.
+1. In **[!UICONTROL Whom to add to your audience]**, selezionare **[!UICONTROL General Visitors]**, **[!UICONTROL Product Searchers]**, **[!UICONTROL Product Viewers]**, **[!UICONTROL Past Buyers]** o **[!UICONTROL Shopping Cart Abandoners]**.
 
-1. Configure any remaining audience settings, including **[!UICONTROL Membership Days]** when available. For dynamic remarketing audiences, membership can range from 1-180 days.
+1. Configurare le impostazioni del pubblico rimanente, incluso **[!UICONTROL Membership Days]** se disponibile. Seguire i limiti indicati nel modulo.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Create]**.
+1. Fare clic su **[!UICONTROL Review and Save]**, rivedere le impostazioni e quindi fare clic su **[!UICONTROL Create]**.
 
-Dynamic remarketing audiences are eligible for targeting once they include at least 300 users.
+I tipi di pubblico di remarketing dinamico sono idonei al targeting una volta che includono almeno 300 utenti.
 
-## Update a customer match audience using a customer data list {#audience-customer-list-edit}
+## Aggiornare un pubblico di corrispondenza cliente utilizzando un elenco di dati cliente {#audience-customer-list-edit}
 
-You can update customer match audiences created from data files, but not [!DNL Google Ads] audiences created from [!DNL Adobe] audiences. You can add or delete members, or replace all existing members. You can't edit multiple library audiences at once.
+Solo *[!DNL Google Ads]e [!DNL Microsoft Advertising] account*
 
-1. Prepare a CSV file in the required format, using the same data type as the original list. For mobile device IDs, use the same app and operating system.
+È possibile aggiornare i tipi di pubblico di corrispondenza clienti creati da file di dati, ma non i tipi di pubblico [!DNL Google Ads] creati da [!DNL Adobe]. È possibile aggiungere o eliminare membri o sostituire tutti i membri esistenti. Non puoi modificare più tipi di pubblico della libreria contemporaneamente né modificare **[!UICONTROL Audience Name]**, **[!UICONTROL Data Source]** o **[!UICONTROL Data Upload Type]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. Prepara un file CSV fino a 10 MB nel formato richiesto, utilizzando lo stesso tipo di dati dell’elenco originale.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+   È necessario eseguire l’hashing di nomi e cognomi, indirizzi e-mail e numeri di telefono utilizzando SHA-256. Segui i requisiti di formattazione della rete di annunci per il tipo di identificatore selezionato. Consulta le [linee guida per la formattazione di Google Ads](https://support.google.com/google-ads/answer/7476159) o le [istruzioni di Microsoft Advertising per la preparazione degli elenchi di corrispondenze dei clienti](https://help.ads.microsoft.com/#apex/ads/en/56921).
 
-1. Select the check box next to one audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
 
-1. In **[!UICONTROL Select Action]**, select:
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
 
-   * **[!UICONTROL Add]:** Add members from the uploaded file who aren't already in the audience.
+1. Select la casella di controllo accanto a un pubblico, quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
 
-   * **[!UICONTROL Delete]:** Remove members in the uploaded file from the audience.
+1. (Solo per ID dispositivo mobile) Select **[!UICONTROL OS Type]** e immetti di nuovo **[!UICONTROL App ID]**, utilizzando la stessa app e lo stesso sistema operativo dell&#39;elenco originale.
 
-   * **[!UICONTROL Replace]:** Replace all existing audience members with the uploaded data.
+1. In **[!UICONTROL Select Action]**, selezionare:
 
-1. In **[!UICONTROL Select File]**, select the CSV file, accept the privacy policies, and configure the applicable consent setting.
+   * **[!UICONTROL Add]:** Aggiungi membri dal file caricato che non sono già nel pubblico.
 
-1. Click **[!UICONTROL Upload File]** and wait for the upload to finish.
+   * **[!UICONTROL Delete]:** Rimuovi dal pubblico i membri nel file caricato.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
+   * **[!UICONTROL Replace]:** Sostituisci tutti i membri del pubblico esistenti con i dati caricati.
 
-The ad network may take a while to process audience updates.
+1. In **[!UICONTROL Select File]**, seleziona il file CSV, accetta le informative sulla privacy e configura l&#39;impostazione di consenso applicabile.
 
-## Edit a dynamic remarketing audience {#audience-dynamic-edit}
+   Ogni volta che aggiorni il pubblico, è necessario caricare un nuovo file e accettare le informative sulla privacy.
 
-You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's name, UET tag, and visitor type. You can't change its membership duration or edit multiple library audiences at once.
+1. Fare clic su **[!UICONTROL Upload File]** e attendere il completamento del caricamento.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Library]** tab.
+1. Fare clic su **[!UICONTROL Review and Save]**, rivedere le impostazioni e quindi fare clic su **[!UICONTROL Update]**.
 
-1. Select **[!UICONTROL All Other Network]** from the **[!UICONTROL Network]** menu.
+L’elaborazione degli aggiornamenti del pubblico da parte della rete di annunci potrebbe richiedere del tempo.
 
-1. Select the check box next to one dynamic remarketing audience, and then click **[!UICONTROL Edit]** in the bulk actions toolbar.
+## Modificare un pubblico di remarketing dinamico {#audience-dynamic-edit}
 
-1. Edit the **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]**, or **[!UICONTROL Whom to add to your audience]**.
+È possibile modificare il nome di un pubblico di remarketing dinamico [!DNL Microsoft Advertising], il tag UET e il tipo di visitatore. Non è possibile modificare più tipi di pubblico della libreria contemporaneamente.
 
-1. Click **[!UICONTROL Review and Save]**, review the settings, and then click **[!UICONTROL Update]**.
--->
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Library]**.
+
+1. Select **[!UICONTROL All Other Network]** dal menu **[!UICONTROL Network]**.
+
+1. Select la casella di controllo accanto a un pubblico di remarketing dinamico e quindi fare clic su **[!UICONTROL Edit]** nella barra degli strumenti Azioni collettive.
+
+1. Modifica **[!UICONTROL Audience Name]**, **[!UICONTROL Tag Name]** o **[!UICONTROL Whom to add to your audience]**.
+
+1. Configura tutte le altre impostazioni modificabili nel modulo.
+
+1. Fare clic su **[!UICONTROL Review and Save]**, rivedere le impostazioni e quindi fare clic su **[!UICONTROL Update]**.
 
 ## Eliminare un pubblico di remarketing dinamico {#audience-delete}
 
