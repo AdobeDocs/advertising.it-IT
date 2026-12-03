@@ -121,7 +121,7 @@ Per una campagna con l&#39;obiettivo [!UICONTROL Conversions], [crea un evento d
 
 * Le campagne con l&#39;obiettivo [!UICONTROL Reach] o [!UICONTROL Clicks] possono facoltativamente tenere traccia di più eventi. Puoi modificare gli eventi selezionati in un secondo momento.
 
-**[!UICONTROL Enable Tracking]:** se abilitare il tracciamento basato sul suffisso della pagina di destinazione per la campagna. Per impostazione predefinita, le nuove campagne utilizzano l&#39;impostazione di tracciamento dell&#39;account [](account-manage.md#account-settings). Puoi modificare l’impostazione di tracciamento per una singola campagna.
+**[!UICONTROL Enable Tracking]:** se abilitare il tracciamento basato sul suffisso della pagina di destinazione per la campagna. Per impostazione predefinita, le nuove campagne utilizzano l&#39;impostazione di tracciamento dell&#39;account [&#128279;](account-manage.md#account-settings). Puoi modificare l’impostazione di tracciamento per una singola campagna.
 
 Quando si abilita il tracciamento, DSP gestisce il parametro di tracciamento `ef_id` nel suffisso della pagina di destinazione inviato a [!DNL OpenAI]. Per gli account con integrazione Adobe Analytics, DSP gestisce anche il parametro AMO ID (`s_kwcid`). Per la misurazione di Adobe Analytics, è possibile confermare le suite di rapporti [!DNL Analytics] a cui vengono inviati i dati dell&#39;account [!DNL ChatGPT Ads] in [impostazioni account](account-manage.md#account-settings).
 
