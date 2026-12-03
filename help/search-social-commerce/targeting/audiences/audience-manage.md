@@ -212,7 +212,7 @@ Viene creato un pubblico [!DNL Google Ads] separato per ogni segmento [!DNL Adob
 
    1. Chiedere a un amministratore [!DNL Adobe] o a un account manager di abilitare i tipi di pubblico di corrispondenza dei clienti per l&#39;inserzionista.
 
-   1. Implementare il [servizio Adobe Experience Platform Identity](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} versione 2.0 o successiva.
+   1. Implementare il [servizio Adobe Experience Platform Identity](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=it){target="_blank"} versione 2.0 o successiva.
 
    1. Distribuisci il seguente tag il più in alto possibile sulle pagine web dell’inserzionista da cui monitorare il pubblico:
 
