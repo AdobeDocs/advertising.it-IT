@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # Gestisci destinazioni pubblico per [!DNL Google Ads] e [!DNL Microsoft Advertising]
@@ -41,15 +41,11 @@ Un target di pubblico associa un pubblico esistente a una campagna o a un gruppo
 
 Nella vista [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] sono elencati i target del pubblico nella vista filtrata per l&#39;inserzionista selezionato.
 
-La visualizzazione dei dati richiede l&#39;autorizzazione [!UICONTROL View Audiences]. Per modificare, modificare lo stato e eliminare le destinazioni è necessaria l&#39;autorizzazione [!UICONTROL Edit Audience Targets].
+La visualizzazione dei dati richiede l&#39;autorizzazione [!UICONTROL View Audiences]. La creazione, la modifica, la modifica dello stato e l&#39;eliminazione delle destinazioni richiedono l&#39;autorizzazione [!UICONTROL Edit Audience Targets].
 
 ### Azioni disponibili
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [Configurare i target del pubblico](#audience-targets-create)
 
 * [Modifica regolazioni e stato dell’offerta di destinazione del pubblico](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [Copia tutti i dati nelle righe selezionate negli Appunti](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## Configurare i target del pubblico {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+La creazione delle destinazioni richiede l&#39;autorizzazione [!UICONTROL Edit Audience Targets].
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. Nel menu principale fare clic su **[!UICONTROL Targeting]>[!UICONTROL Audiences]** e quindi sulla scheda **[!UICONTROL Targets]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. Fare clic su **[!UICONTROL Create Target]**.
 
-1. Click **[!UICONTROL Create Target]**.
+1. In **[!UICONTROL Basic Settings]**, selezionare la rete di annunci e l&#39;account.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select uno o più tipi di pubblico dall’account. Puoi cercare nell’elenco.
 
-1. Select one or more audiences from the account. You can search the list.
+   I tipi di pubblico di [!DNL Google Ads] customer match sono disponibili solo per le campagne di ricerca e shopping.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select: almeno una campagna o un gruppo di annunci di destinazione:
 
-1. Select the campaigns or ad groups to target:
+   * Per selezionare una campagna, fare clic sul cerchio di selezione accanto ad essa nella colonna **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for inclusion.
+   * Per selezionare singoli gruppi di annunci, fai clic sulla freccia accanto a una campagna per visualizzare la colonna **[!UICONTROL Adgroups]**, quindi fai clic sul cerchio di selezione accanto a ciascun gruppo di annunci applicabile.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Per trovare campagne o gruppi di annunci specifici, fai clic sull’icona del filtro nell’intestazione di colonna applicabile e immetti il testo da cercare.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Le selezioni sono visualizzate in **[!UICONTROL Included]** nell&#39;area **[!UICONTROL Selection]**. Puoi selezionare le campagne e i relativi gruppi di annunci in modo indipendente.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. Fare clic su **[!UICONTROL Review and Save]**.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Rivedi le selezioni. Per apportare modifiche, fare clic su **[!UICONTROL Edit]** nella sezione applicabile.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Fare clic su **[!UICONTROL Create]**.
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+Per impostare facoltativamente un adeguamento dell&#39;offerta dopo la creazione delle destinazioni, [modificare le destinazioni](#audience-targets-edit).
 
 ## Modifica regolazioni e stato dell’offerta di destinazione del pubblico {#audience-targets-edit}
 
 Puoi modificare uno o più target di pubblico alla volta. Le modifiche vengono applicate a tutte le destinazioni selezionate.
+
+È inoltre possibile modificare la regolazione dell&#39;offerta di un singolo target direttamente nella tabella di dati facendo clic sul relativo valore nella colonna **[!UICONTROL Bid Adjustment]**.
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Puoi modificare uno o più target di pubblico alla volta. Le modifiche vengono a
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Edit]**.
 
-1. Modificare **[!UICONTROL Bid Modifier]** o **[!UICONTROL Status]** o entrambi. Consulta le [impostazioni di modifica](#audience-targets-edit-settings).
+1. Modifica le [impostazioni di destinazione del pubblico](#audience-targets-edit-settings).
 
    Lascia un campo invariato per mantenere il valore esistente.
 
-1. (Facoltativo) Espandere **[!UICONTROL ADDITIONAL DETAILS]** e immettere **[!UICONTROL Project Name]** e **[!UICONTROL Description]**.
-
 1. Fare clic su **[!UICONTROL Save]**.
-
-È inoltre possibile modificare la regolazione dell&#39;offerta di un singolo target direttamente nella tabella di dati facendo clic sul relativo valore nella colonna **[!UICONTROL Bid Adjustment]**.
 
 ## Modificare lo stato o eliminare i target di pubblico {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Copiare le informazioni visibili nelle righe selezionate, in base ai filtri appl
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Copy]**.
 
-## Impostazioni di modifica di Audience Target {#audience-targets-edit-settings}
+## Impostazioni destinazione pubblico {#audience-targets-edit-settings}
+
+*Destinazioni pubblico esistenti*
 
 **[!UICONTROL Bid Modifier]:** Come modificare la regolazione dell&#39;offerta di pubblico:
 
@@ -162,6 +154,12 @@ Per [!UICONTROL Increase] e [!UICONTROL Decrease], immettere un valore non negat
 Per un valore impostato, 0% non regola l&#39;offerta. Gli altri valori supportati sono compresi tra -90% e 900%. Ad esempio, se l’offerta a livello di parola chiave è 1 USD e la regolazione dell’offerta del pubblico è del 50%, l’offerta per quel pubblico aumenta a 1,50 USD.
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]** per abilitare l&#39;offerta o **[!UICONTROL Paused]** per disabilitare l&#39;offerta per la destinazione.
+
+Quando si modifica una singola destinazione, viene selezionato il relativo stato corrente. Quando si modificano più destinazioni, il campo mostra inizialmente **[!UICONTROL No change]**.
+
+**[!UICONTROL Project Name]:** Nome facoltativo per il processo di modifica, disponibile in **[!UICONTROL ADDITIONAL DETAILS]**. Viene generato automaticamente un nome che puoi modificare.
+
+**[!UICONTROL Description]:** Descrizione facoltativa del processo di modifica, disponibile in **[!UICONTROL ADDITIONAL DETAILS]**.
 
 >[!MORELIKETHIS]
 >
