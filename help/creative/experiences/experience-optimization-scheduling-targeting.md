@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # Personalizza l’ottimizzazione creativa e la pianificazione per un’esperienza con il targeting della struttura decisionale
@@ -62,11 +62,11 @@ Quando la pianificazione creativa è disabilitata, le impostazioni di ottimizzaz
 
 1. Disabilita **[!UICONTROL Schedule]**.
 
-1. Seleziona il tipo di rotazione creativa e configurane le impostazioni:
+1. Select il tipo di rotazione creativa e configurane le impostazioni:
 
    * **[!UICONTROL Weighted]:** Immettere il peso relativo per ogni riga del bundle. Il totale dei pesi deve essere 100. Per distribuire equamente i pesi, fare clic su **[!UICONTROL Apply equal weight]**.
 
-   * **[!UICONTROL Algorithmic]:** Selezionare un&#39;opzione **[!UICONTROL Optimization goals]**. Se scegli un obiettivo personalizzato, seleziona l&#39;[obiettivo personalizzato di Advertising DSP](/help/dsp/optimization/custom-goal.md) esistente in **[!UICONTROL Custom objective]**.
+   * **[!UICONTROL Algorithmic]:** Select un&#39;opzione **[!UICONTROL Optimization goals]**. Se scegli un obiettivo personalizzato, seleziona l&#39;[obiettivo personalizzato di Advertising DSP](/help/dsp/optimization/custom-goal.md) esistente in **[!UICONTROL Custom objective]**.
 
    * **[!UICONTROL Sequence]:** Trascina i bundle nell&#39;ordine desiderato e immetti il numero di impression per ciascuna sequenza. Consenti a **[!UICONTROL Keep in loop]** di ripetere la sequenza o lasciala disabilitata per impostare le impression dell&#39;ultimo bundle su **[!UICONTROL Infinite]**.
 
@@ -90,7 +90,7 @@ Quando la pianificazione creativa è disabilitata, le impostazioni di ottimizzaz
 
 1. Disabilita **[!UICONTROL Schedule]**.
 
-1. Seleziona il tipo di rotazione creativa per le varianti di annunci nei bundle associati:
+1. Select il tipo di rotazione creativa per le varianti di annunci nei bundle associati:
 
    * *[!UICONTROL Weighted]:* Immettere il peso di ciascun bundle come percentuale. Per applicare gli stessi pesi a tutti i bundle associati, fare clic su (![Applica peso uguale](/help/creative/assets/apply-equal-weight.png "Applica peso uguale")). La somma dei pesi di tutti i bundle selezionati deve essere pari a 100.
 
@@ -120,19 +120,19 @@ Quando si utilizza la pianificazione, è necessario pianificare i bundle per tut
 
 1. Aprire la scheda **[!UICONTROL Creative optimisation]** e abilitare **[!UICONTROL Schedule]**.
 
-1. Selezionare **[!UICONTROL Timezone]** per la pianificazione.
+1. Select **[!UICONTROL Timezone]** per la pianificazione.
 
 1. Per la prima programmazione:
 
-   1. Seleziona la casella di controllo accanto a ciascun bundle da includere nella colonna sinistra.
+   1. Select la casella di controllo accanto a ciascun bundle da includere nella colonna sinistra.
 
    1. Specifica le date e le ore di inizio e fine.
 
-   1. Seleziona il tipo di rotazione creativa e configurane le impostazioni:
+   1. Select il tipo di rotazione creativa e configurane le impostazioni:
 
       * **[!UICONTROL Weighted]:** Immettere il peso relativo per ogni riga del bundle nella pianificazione. Il totale dei pesi deve essere 100. Per distribuire equamente i pesi, fare clic su **[!UICONTROL Apply equal weight]**.
 
-      * **[!UICONTROL Algorithmic]:** Selezionare un&#39;opzione **[!UICONTROL Optimization goals]**. Se scegli un obiettivo personalizzato, seleziona l&#39;[obiettivo personalizzato di Advertising DSP](/help/dsp/optimization/custom-goal.md) esistente in **[!UICONTROL Custom objective]**.
+      * **[!UICONTROL Algorithmic]:** Select un&#39;opzione **[!UICONTROL Optimization goals]**. Se scegli un obiettivo personalizzato, seleziona l&#39;[obiettivo personalizzato di Advertising DSP](/help/dsp/optimization/custom-goal.md) esistente in **[!UICONTROL Custom objective]**.
 
       * **[!UICONTROL Sequence]:** Trascina i bundle nell&#39;ordine desiderato e immetti il numero di impression per ciascuna sequenza. Consenti a **[!UICONTROL Keep in loop]** di ripetere la sequenza o lasciala disabilitata per impostare le impression dell&#39;ultimo bundle su **[!UICONTROL Infinite]**.
 
@@ -166,7 +166,7 @@ Quando si utilizza la pianificazione, è necessario pianificare i bundle per tut
 
    1. Specifica la data e l’ora di inizio, nonché la data e l’ora di fine della pianificazione.
 
-   1. Seleziona il tipo di rotazione creativa:
+   1. Select il tipo di rotazione creativa:
 
       * *[!UICONTROL Weighted]:* Immettere il peso di ciascun bundle come percentuale. Per applicare gli stessi pesi a tutti i bundle nella pianificazione, fare clic su (![Applica peso uguale](/help/creative/assets/apply-equal-weight.png "Applica peso uguale")). La somma dei pesi di tutti i bundle selezionati deve essere pari a 100.
 
@@ -188,7 +188,7 @@ Quando si utilizza la pianificazione, è necessario pianificare i bundle per tut
 
    1. Specifica le date di inizio e fine per la pianificazione.
 
-   1. Seleziona il tipo di rotazione creativa:
+   1. Select il tipo di rotazione creativa:
 
       * *[!UICONTROL Weighted]:* Immettere il peso di ciascun bundle come percentuale. La somma dei pesi di tutti i bundle selezionati deve essere pari a 100.
 
@@ -212,6 +212,7 @@ I seguenti passaggi si applicano a entrambi gli editor.
 
 >[!MORELIKETHIS]
 >
+>* [Salva e assegna annunci generati dai consigli](experience-performance-based-recommendations.md#save-targeted)
 >* [Assegnazione e annullamento dell&#39;assegnazione di bundle creativi a un nodo finale in un&#39;esperienza](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [Personalizza gli URL di tracciamento per i creativi](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [Visualizza il registro delle modifiche per un&#39;esperienza](/help/creative/experiences/experience-view-change-log.md)

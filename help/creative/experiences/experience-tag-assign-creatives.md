@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # Assegnare dei creativi a un tag annuncio per le esperienze senza targeting
@@ -46,7 +46,7 @@ In seguito [potrai personalizzare gli URL di tracciamento](experience-tracking-u
 
 1. Posizionare il cursore sulla riga del tag annuncio applicabile e fare clic su **[!UICONTROL + Add Creatives]**. <!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. Seleziona la casella di controllo accanto a ogni creatività da aggiungere.
+1. Select la casella di controllo accanto a ogni contenuto creativo da aggiungere.
 
    Sono elencati solo i creativi del tipo creativo pertinente per l’esperienza (standard o dinamica).
 
@@ -57,6 +57,7 @@ In seguito [potrai personalizzare gli URL di tracciamento](experience-tracking-u
 1. (Facoltativo) [Personalizza l&#39;ottimizzazione e la pianificazione creativa per i creativi](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [Salva e assegna annunci generati dai consigli](experience-performance-based-recommendations.md#save-nontargeted)
 >* [Creare manualmente un tag annuncio per una dimensione creativa applicabile](experience-tag-create-manually.md)
 >* [Personalizza gli URL di tracciamento per i creativi](experience-tracking-urls-no-targeting.md).
 >* [Personalizza l&#39;ottimizzazione e la pianificazione per i creativi](experience-optimization-scheduling-no-targeting.md)

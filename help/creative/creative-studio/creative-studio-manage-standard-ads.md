@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # Gestisci annunci standard in [!UICONTROL Creative Studio]
 
 La scheda **[!UICONTROL Creatives]** in [!UICONTROL Creative Studio] è la libreria di annunci di visualizzazione standard generati dai modelli. Da qui puoi creare annunci utilizzando [!UICONTROL Ad Variations Generator], modificare gli annunci salvati, generare nuove varianti da un annuncio esistente, visualizzare il registro delle modifiche, duplicare, scaricare ed eliminare.
+
+I flussi di lavoro seguenti utilizzano le richieste di chat per generare contenuti pubblicitari. Per generare invece varianti in base ai consigli sugli elementi annuncio basati sulle prestazioni, che utilizzano un flusso di lavoro diverso, consulta &quot;[Consigli basati sulle prestazioni per annunci standard](/help/creative/experiences/experience-performance-based-recommendations.md).&quot;
 
 ## Creare annunci standard {#create-standard-ads}
 
@@ -88,7 +90,7 @@ Nella libreria di modelli deve esistere almeno un modello di annuncio visualizza
 
 1. (Facoltativo) Utilizza la barra degli strumenti dell’area di lavoro per esaminare gli annunci generati:
 
-   * **[!UICONTROL Brand]:** Seleziona o modifica il profilo marchio applicato alla sessione.
+   * **[!UICONTROL Brand]:** Select o modifica il profilo del brand applicato alla sessione.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Regola il livello di zoom dell&#39;area di lavoro.
    * **[!UICONTROL Fit to screen]:** Reimpostare la visualizzazione in modo da mostrare tutte le dimensioni.
    * **[!UICONTROL Replay animations]:** Riproduci animazioni modello.
@@ -138,7 +140,7 @@ Nella libreria di modelli deve esistere almeno un modello di annuncio visualizza
    * **[!UICONTROL Language]:** (obbligatorio) lingua del contenuto dell&#39;annuncio.
    * **[!UICONTROL Creative Size]:** (sola lettura) dimensioni annuncio.
    * **Tag di clic:** Se il modello definisce i tag di clic, ogni tag di clic viene visualizzato come un campo obbligatorio contrassegnato con il nome del tag. Immetti l’URL di destinazione del click-through per ciascun tag.
-   * **[!UICONTROL Label]:** (facoltativo) etichette per organizzare i creativi. Selezionare le etichette esistenti o immettere un nuovo tag e fare clic su **[!UICONTROL Add tag].**
+   * **[!UICONTROL Label]:** (facoltativo) etichette per organizzare i creativi. Etichette Select esistenti oppure immettere un nuovo tag e fare clic su **[!UICONTROL Add tag].**
 
    Scheda **[!UICONTROL Attributes]**:
 

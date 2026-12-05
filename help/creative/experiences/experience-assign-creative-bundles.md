@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # Assegnare e annullare l’assegnazione di bundle creativi a un nodo finale in un’esperienza
@@ -68,7 +68,7 @@ Durante la [creazione](experience-create-targeting.md#ai-editor) o la [modifica]
 
    * (Nodi con creatività esistente) Posiziona il cursore sulla casella del bundle creativo sotto il nodo di destinazione e fai clic su **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
 
-1. Seleziona la casella di controllo accanto a ciascun bundle da assegnare al nodo di destinazione, quindi deseleziona la casella di controllo accanto a ciascun bundle da annullare l’assegnazione.
+1. Select la casella di controllo accanto a ciascun bundle da assegnare al nodo di destinazione e deseleziona la casella di controllo accanto a ciascun bundle da annullare l’assegnazione.
 
    Sono elencati solo i bundle del tipo di bundle pertinente per l’esperienza (standard o dinamica).
 
@@ -86,6 +86,7 @@ I seguenti passaggi si applicano a entrambi gli editor. Il salvataggio della fin
 
 >[!MORELIKETHIS]
 >
+>* [Salva e assegna annunci generati dai consigli](experience-performance-based-recommendations.md#save-targeted)
 >* [Aggiungere un nodo di destinazione al livello finale](experience-target-node-add-final.md)
 >* [Inserire un nodo di destinazione tra i nodi](experience-target-node-add-inner.md)
 >* [Aggiungere un nodo di destinazione di pari livello tra nodi](experience-target-node-add-sibling.md)

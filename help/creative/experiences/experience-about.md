@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # Informazioni sulle esperienze in Advertising Creative 2.0
@@ -97,9 +97,17 @@ Sono disponibili i seguenti dati sulle prestazioni:
 
 * Per monitorare le prestazioni nelle esperienze, crea un [report creativo personalizzato](/help/creative/reports/report-manage.md).
 
+## Consigli basati sulle prestazioni {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+La colonna **[!UICONTROL Recommendations]** nella visualizzazione **[!UICONTROL Experiences]** apre suggerimenti per la modifica di singoli elementi negli annunci standard. Rivedi le modifiche suggerite e il loro impatto previsto sugli indicatori delle prestazioni chiave, scarica consigli o genera varianti di creativi di display HTML5 flessibili idonei.
+
+I consigli non modificano automaticamente le impostazioni di rotazione degli annunci o dei contenuti creativi. Dopo aver salvato gli annunci generati, assegna le nuove creatività o i bundle all’esperienza. Consulta [Consigli basati sulle prestazioni per annunci standard](experience-performance-based-recommendations.md).
+
 ## Indicatori di avviso
 
-Una colonna &quot;[!UICONTROL Alerts]&quot; indica quando un&#39;esperienza, o qualsiasi elemento creativo secondario al suo interno, presenta un problema. Un&#39;icona [!UICONTROL Pulse Panel] a destra della barra degli strumenti indica se sono disponibili avvisi per l&#39;esperienza, compresi eventuali creativi figlio. Per ulteriori informazioni, vedere &quot;[Visualizza avvisi](/help/creative/reports/alerts-view.md)&quot;.
+Una colonna [!UICONTROL Alerts] indica quando un&#39;esperienza, o qualsiasi creatività secondaria al suo interno, presenta un problema. Un&#39;icona [!UICONTROL Pulse Panel] a destra della barra degli strumenti indica se sono disponibili avvisi per l&#39;esperienza, compresi eventuali creativi figlio. Per ulteriori informazioni, vedere &quot;[Visualizza avvisi](/help/creative/reports/alerts-view.md)&quot;.
 
 ## Stati dell’esperienza {#experience-statuses}
 
