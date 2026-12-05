@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1683592f2645be8911a142b5696ad481393023c3
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '999'
+source-wordcount: '1074'
 ht-degree: 0%
 ---
 # Informazioni su [!UICONTROL Creative Studio] in [!DNL Advertising Creative]
@@ -27,7 +27,7 @@ ht-degree: 0%
 
 **[!UICONTROL Templates]** - Mostra tutti i modelli di annunci video e di visualizzazione disponibili per il tuo account, con filtro per origine (Tutti, Modelli di sistema, Modelli utente), stato e formato di annunci. Puoi visualizzare in anteprima, inserire i preferiti, etichettare, scaricare ed eliminare i modelli, oppure avviare una sessione di generazione di annunci direttamente da un modello di annunci display esistente. Consulta &quot;[Gestire i modelli in Creative Studio](creative-studio-manage-templates.md).&quot;
 
-**[!UICONTROL Assets]** - Memorizza immagini, video e file audio utilizzati nei modelli e disponibili per l&#39;associazione ai messaggi di chat durante le sessioni di generazione di annunci. Puoi cercare, filtrare, caricare, scaricare ed eliminare le risorse. Vedi [Gestione delle risorse in Creative Studio](creative-studio-manage-assets.md).
+**[!UICONTROL Assets]** - Memorizza immagini, video e file audio utilizzati nei modelli e disponibili per l&#39;associazione ai messaggi di chat durante le sessioni di generazione di annunci. Puoi cercare, filtrare, caricare, scaricare ed eliminare le risorse. Consulta &quot;[Gestire le risorse in Creative Studio](creative-studio-manage-assets.md).&quot;
 
 ## Funzionalità principali
 
@@ -35,17 +35,19 @@ ht-degree: 0%
 
   * **Genera da testo utilizzando IA:** [Genera modelli di annunci di visualizzazione da un prompt di testo](creative-studio-manage-templates.md#template-generate-from-text), includendo facoltativamente un profilo marchio e un&#39;immagine. Rivedi più risultati, quindi apri un modello nell’editor per personalizzare e salvare una nuova copia.
 
-  * **Genera da un&#39;immagine utilizzando AI:** [Converti un&#39;immagine di un annuncio di visualizzazione statico esistente in un modello modificabile](creative-studio-manage-templates.md#template-generate-from-image). Seleziona un annuncio di immagine da una libreria Creative, rivedi il modello generato e richiedi le modifiche utilizzando il linguaggio naturale. Apri l’editor modelli per apportare modifiche manuali e salvare il modello.
+  * **Genera da un&#39;immagine utilizzando AI:** [Converti un&#39;immagine di un annuncio di visualizzazione statico esistente in un modello modificabile](creative-studio-manage-templates.md#template-generate-from-image). Select un annuncio di immagine da una libreria Creative, rivedi il modello generato e richiedi le modifiche utilizzando il linguaggio naturale. Apri l’editor modelli per apportare modifiche manuali e salvare il modello.
 
-  * **Crea modelli di annunci video e di visualizzazione:** Crea e gestisci sia modelli di annunci video che modelli di annunci video. Quando crei un modello, scegli **[!UICONTROL Display Ad Template]** o **[!UICONTROL Video Ad Template]** per farlo corrispondere al formato della campagna.
+  * **Crea modelli di annunci video e di visualizzazione:** Crea e gestisci sia modelli di annunci video che modelli di annunci video. Quando crei un modello, scegli [!UICONTROL Display Ad Template] o [!UICONTROL Video Ad Template] per farlo corrispondere al formato della campagna.
 
-  * **Importa modelli HTML5:** Importa modelli di annunci HTML5 esistenti caricandoli come file ZIP. La finestra di dialogo **[!UICONTROL Import Templates]** consente di assegnare un nome di inserzionista e modello prima dell&#39;importazione.
+  * **Importa modelli HTML5:** Importa modelli di annunci HTML5 esistenti caricandoli come file ZIP. La finestra di dialogo [!UICONTROL Import Templates] consente di assegnare un nome di inserzionista e modello prima dell&#39;importazione.
 
   * **Organizza modelli:** Contrassegna i modelli come preferiti, applica etichette e filtra per stato, formato o origine per mantenere organizzata la libreria di modelli.
 
 * **Crea annunci:**
 
-  * **Genera contenuti pubblicitari standard utilizzando IA:** Utilizza **[!UICONTROL Ad Variations Generator]** per generare concetti e varianti di annunci tramite un&#39;interfaccia chat in linguaggio naturale. L’assistente AI può generare titoli, sottotitoli, CTA, copia del corpo e varianti di immagine di sfondo e può creare nuovi modelli di dimensioni nella stessa sessione. Possono essere attivi fino a 10 concetti per sessione.
+  * **Genera contenuti pubblicitari standard utilizzando IA:** Utilizza [!UICONTROL Ad Variations Generator] per generare concetti e varianti di annunci tramite un&#39;interfaccia chat in linguaggio naturale. L’assistente AI può generare titoli, sottotitoli, CTA, copia del corpo e varianti di immagine di sfondo e può creare nuovi modelli di dimensioni nella stessa sessione. Possono essere attivi fino a 10 concetti per sessione.
+
+  * **Agisci in base ai consigli basati sulle prestazioni:** Per le esperienze con consigli sulle prestazioni, apri [!UICONTROL Ad Variations Generator] per [creare varianti di elementi di visualizzazione HTML5 flessibili idonei in base alle modifiche suggerite agli elementi annuncio](/help/creative/experiences/experience-performance-based-recommendations.md). Questo flusso di lavoro prevede passaggi diversi rispetto alla generazione di annunci in formato libero.
 
   * **Crea creativi dinamici utilizzando i feed:** Per le campagne pubblicitarie dinamiche, connetti un catalogo di prodotti o contenuti per generare annunci su larga scala, quindi utilizza l&#39;agente di intelligenza artificiale per filtrare, visualizzare in anteprima e combinazioni di annunci generati da cataloghi con controllo di qualità.
 
@@ -63,7 +65,8 @@ ht-degree: 0%
 
 | Flusso di lavoro | Quando utilizzare |
 | --- | --- |
-| [Genera annunci standard da un modello](creative-studio-manage-standard-ads.md) | Selezionare un modello di visualizzazione o video e utilizzare [!UICONTROL Ad Variations Generator] per creare varianti di contenuto generato da IA. Consigliato quando un modello esiste già e desideri generare contenuti basati sull’intelligenza artificiale. |
+| [Genera annunci standard da un modello](creative-studio-manage-standard-ads.md) | Select è un modello di visualizzazione o video e utilizza [!UICONTROL Ad Variations Generator] per creare varianti di contenuto generato da IA. Consigliato quando un modello esiste già e desideri generare contenuti basati sull’intelligenza artificiale. |
+| [Genera annunci standard da consigli basati sulle prestazioni](/help/creative/experiences/experience-performance-based-recommendations.md) | In [!UICONTROL Experiences], esaminare i suggerimenti della colonna [!UICONTROL Recommendations] e quindi generare varianti di creative di visualizzazione HTML5 flessibili idonee. Consigliato quando desideri intervenire sulle modifiche suggerite agli elementi annuncio in base ai dati sulle prestazioni. |
 | [Gestisci creatività dinamica](creative-studio-manage-dynamic-ads.md) | Connetti un catalogo di prodotti o contenuti a un modello, mappa i campi del catalogo con gli elementi del modello, quindi utilizza l’agente di intelligenza artificiale per visualizzare in anteprima e verificare tutte le combinazioni di annunci generate. Ideale per campagne su larga scala basate su catalogo. |
 | [Genera un modello da testo](creative-studio-manage-templates.md#template-generate-from-text) | Descrivi un modello di annuncio visualizzato, se necessario seleziona un profilo marchio e un’immagine, quindi scegli tra i risultati generati dall’intelligenza artificiale. Consigliato quando desideri un nuovo modello senza una struttura di annuncio esistente. |
 | [Genera un modello da un&#39;immagine](creative-studio-manage-templates.md#template-generate-from-image) | (Funzione di Beta) Conversione di un&#39;immagine pubblicitaria statica esistente da una libreria Creative in un modello modificabile, richiesta di modifiche utilizzando il linguaggio naturale e modifica e salva il modello. Consigliato quando desideri utilizzare un annuncio immagine esistente come progettazione iniziale. |

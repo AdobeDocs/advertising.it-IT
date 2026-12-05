@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # Generazione di varianti di creatività HTML5 flessibili
 
 Utilizzare [!UICONTROL Ad Variations Generator] per creare nuove varianti di una creatività HTML5 flessibile esistente. L’assistente AI genera e perfeziona titoli, CTA, immagini, colori e altro ancora e può creare nuove varianti di dimensioni in una singola sessione. Salva le varianti risultanti come nuovi annunci standard nella libreria creativa.
+
+Questo flusso di lavoro genera varianti dalle richieste di chat. Per agire invece sui consigli degli elementi annuncio basati sulle prestazioni, che utilizzano un flusso di lavoro diverso, vedi [Consigli basati sulle prestazioni per annunci standard](/help/creative/experiences/experience-performance-based-recommendations.md)*.
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ L’azione viene disabilitata quando il contenuto creativo non dispone del rifer
 
 1. (Facoltativo) Utilizza la barra degli strumenti dell’area di lavoro per esaminare gli annunci generati:
 
-   * **[!UICONTROL Brand]:** Seleziona o modifica il profilo marchio applicato alla sessione.
+   * **[!UICONTROL Brand]:** Select o modifica il profilo del brand applicato alla sessione.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Regola il livello di zoom dell&#39;area di lavoro.
    * **[!UICONTROL Fit to screen]:** Reimpostare la visualizzazione in modo da mostrare tutte le dimensioni.
    * **[!UICONTROL Replay animations]:** Riproduci animazioni modello.
