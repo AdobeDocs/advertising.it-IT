@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -32,16 +32,6 @@ I dettagli richiesti per le destinazioni dei rapporti non e-mail variano a secon
 >[!NOTE]
 >
 > Puoi anche inviare i rapporti personalizzati ai destinatari e-mail, che non richiedono una destinazione di rapporto salvata. Nelle impostazioni del rapporto puoi specificare i destinatari e-mail anziché le destinazioni salvate.
-
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:** Nome per identificare la destinazione.
-
-**[!UICONTROL S3 Bucket URL]:** Percorso completo della cartella nel bucket [!DNL Amazon Simple Storage Service] (S3) in cui viene caricato il report. Esempio: `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** ID della chiave di accesso al bucket ([!DNL Amazon S3]) (fornito da [!DNL Amazon]).
-
-**[!UICONTROL Secret Access Key]:** Chiave di accesso segreta al bucket ([!DNL Amazon S3]) (fornita da [!DNL Amazon]).
 
 ## [!UICONTROL FTP]
 
@@ -57,7 +47,7 @@ I dettagli richiesti per le destinazioni dei rapporti non e-mail variano a secon
 
 **[!UICONTROL Path (Optional)]:** Il percorso del server in cui vengono caricati i file.
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]:** Nome per identificare la destinazione.
 
@@ -71,7 +61,17 @@ I dettagli richiesti per le destinazioni dei rapporti non e-mail variano a secon
 
 **[!UICONTROL Path (Optional)]:** Il percorso del server in cui vengono caricati i file.
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:** Nome per identificare la destinazione.
+
+**[!UICONTROL S3 Bucket URL]:** Percorso completo della cartella nel bucket [!DNL Amazon Simple Storage Service] (S3) in cui viene caricato il report. Esempio: `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** ID della chiave di accesso al bucket ([!DNL Amazon S3]) (fornito da [!DNL Amazon]).
+
+**[!UICONTROL Secret Access Key]:** Chiave di accesso segreta al bucket ([!DNL Amazon S3]) (fornita da [!DNL Amazon]).
+
+## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]:** Nome per identificare la destinazione.
 
