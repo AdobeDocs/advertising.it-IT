@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ Nei tuoi obiettivi puoi includere uno qualsiasi dei seguenti elementi:
 
 * [Metriche tracciate dagli inserzionisti dai file del feed di conversione](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (Inserzionisti con [!DNL Adobe Analytics for Advertising]) [Metriche di conversione e coinvolgimento del sito sincronizzate da Adobe Analytics](/help/integrations/analytics/overview.md).
+* (Inserzionisti con [!DNL Adobe Analytics for Advertising]) [Metriche di conversione e coinvolgimento del sito sincronizzate da Adobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md).
 
   In Search, Social e Commerce, le seguenti [metriche di coinvolgimento sito](/help/integrations/analytics/analytics-data-in-advertising.md) vengono automaticamente incluse negli algoritmi di offerta portfolio: `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` e `bounces`.
 
@@ -91,7 +91,7 @@ Facoltativamente, puoi [caricare gli obiettivi per i portfolio dell&#39;account 
 
 * [Applicare raccomandazioni sul peso a un obiettivo](objective-apply-weight-recommendations.md)
 
-* [Esporta una configurazione obiettivo in un foglio di lavoro  [!DNL Microsoft Excel] &#x200B;](objective-export.md)
+* [Esporta una configurazione obiettivo in un foglio di lavoro  [!DNL Microsoft Excel] ](objective-export.md)
 
 * [Scarica i dati sulle prestazioni per gli obiettivi](objective-download-performance-data.md)
 
