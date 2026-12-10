@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # Domande frequenti sui rapporti personalizzati
+
+## [!DNL Google Sheets] destinazioni connesse a [!DNL Google Data Studio]
+
+### DSP si connette direttamente a [!DNL Google Data Studio]?
+
+No. DSP distribuisce dati di report personalizzati a [!DNL Google Sheets] utilizzando una destinazione [!DNL Google Sheets]. È possibile connettere il foglio di calcolo a [!DNL Google Data Studio] utilizzando il connettore nativo [!DNL Google Sheets]. Vedi &quot;[Utilizzare dati report personalizzati in Google Data Studio](report-google-data-studio.md).&quot;
+
+### Un nuovo rapporto DSP aggiorna immediatamente la dashboard?
+
+La consegna dei report DSP e l&#39;aggiornamento dei dati [!DNL Google Data Studio] sono separati. Controllare i dati più recenti nel foglio di calcolo e le impostazioni di aggiornamento dell&#39;origine dati in [!DNL Google Data Studio].
+
+### Posso arricchire i dati del rapporto con dati provenienti da altre origini?
+
+Sì. Utilizza un foglio di lavoro dedicato per la consegna DSP e mantieni i dati e le formule di arricchimento in fogli di lavoro separati. Non configurare rapporti diversi per scrivere nello stesso foglio di lavoro di consegna.
 
 ## Rapporti sulla conversione
 

@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Measurement
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: e5b13eece252d5f0a86d86e0449dd13483c3665f
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1745'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # Informazioni sui rapporti personalizzati
@@ -45,6 +45,7 @@ Puoi generare i rapporti una volta o pianificarli su base giornaliera, settimana
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * SSL FTP <!-- (in beta) -->
+* [!DNL Google Sheets]
 * SFTP
 
 >[!NOTE]
@@ -94,7 +95,7 @@ Puoi generare i rapporti una volta o pianificarli su base giornaliera, settimana
 
   * **[!UICONTROL Geo]**: utilizzare questo modello precompilato per visualizzare le metriche chiave per dimensioni geografiche.
 
-  * **[!UICONTROL Household Conversions]:** Utilizzare questo report per visualizzare le conversioni view-through a livello di famiglia in base all&#39;indirizzo IP anziché a livello di dispositivo/cookie. Utilizza le informazioni per misurare e ottimizzare le prestazioni della campagna. Per ulteriori informazioni, consulta &quot;[Domande frequenti sui report personalizzati](/help/dsp/reports/faq-reports.md)&quot;. I dati non sono disponibili per i posizionamenti mirati agli ID universali.
+  * **[!UICONTROL Household Conversions]:** Utilizzare questo report per visualizzare le conversioni view-through a livello di famiglia in base all&#39;indirizzo IP anziché a livello di dispositivo/cookie. Utilizza le informazioni per misurare e ottimizzare le prestazioni della campagna. Per ulteriori informazioni, consulta &quot;[Domande frequenti sui report personalizzati](/help/dsp/reports/faq-reports.md)&quot;. I dati non sono disponibili per i posizionamenti mirati agli ID universali. [!DNL Google Sheets] destinazioni non sono supportate per questo tipo di report.
 
   * **[!UICONTROL Household Reach & Frequency]:** Utilizzare questo report per visualizzare impression, portata e frequenza per una singola dimensione in più formati di annunci a livello di famiglia in base all&#39;indirizzo IP, anziché a livello di dispositivo/cookie. Utilizza le informazioni per ottimizzare il mix di contenuti multimediali, migliorare le prestazioni e identificare opportunità di portata incrementale. Per ulteriori informazioni, consulta &quot;[Domande frequenti sui report personalizzati](/help/dsp/reports/faq-reports.md)&quot;. I dati non sono disponibili per i posizionamenti mirati agli ID universali.
 
@@ -167,3 +168,4 @@ Puoi creare nuovi rapporti personalizzati, modificare quelli esistenti o duplica
 >* [Tipi di report sulle prestazioni nelle visualizzazioni di gestione delle campagne](/help/dsp/campaign-management/reports/campaign-reports-about.md)
 >* [Colonne report disponibili](/help/dsp/reports/report-columns.md)
 >* [Informazioni sulle destinazioni dei report](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [Utilizzare dati report personalizzati in Google Data Studio](/help/dsp/reports/report-google-data-studio.md)
