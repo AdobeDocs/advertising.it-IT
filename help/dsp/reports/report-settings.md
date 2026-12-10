@@ -200,7 +200,7 @@ Vedi anche &quot;[Modalità di calcolo delle regole di attribuzione per Adobe Ad
 
 * *[!UICONTROL FTP]:* Per inviare il report completato a uno o più percorsi FTP, che è necessario selezionare nel campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL FTP SSL](attualmente in Beta):* Per inviare il report completato a uno o più percorsi SSL FTP, che è necessario selezionare nel campo **[!UICONTROL Destination Name]**.
+* *[!UICONTROL FTP SSL] (attualmente in Beta):* Per inviare il report completato a uno o più percorsi SSL FTP, che è necessario selezionare nel campo **[!UICONTROL Destination Name]**.
 
 * *[!UICONTROL Google Sheets]:* Per consegnare i dati del report a un foglio di calcolo e foglio di lavoro specificati in [!DNL Google Sheets]. Questa opzione non è supportata per i report [!UICONTROL Household Conversions]. Vedi le [[!UICONTROL Google Sheets] impostazioni di consegna](#google-sheets-delivery) di seguito.
 
