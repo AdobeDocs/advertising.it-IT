@@ -12,11 +12,9 @@ role_v2:
     internal-label: User
 source-git-commit: a6ab21a588f5b069ea0783dee711f52d906a46f9
 workflow-type: tm+mt
-source-wordcount: 1085
+source-wordcount: '1085'
 ht-degree: 0%
-
 ---
-
 # Gestisci i profili del brand in [!DNL Advertising Creative]
 
 *funzionalità Beta*
@@ -37,13 +35,13 @@ Per alcuni ruoli utente sono disponibili le azioni seguenti.
 
 * Per ogni profilo marchio:
 
-   * [Modificare un profilo marchio](#edit-a-brand-profile)
+  * [Modificare un profilo marchio](#edit-a-brand-profile)
 
-   * [Duplicare un profilo marchio](#duplicate-a-brand-profile)
+  * [Duplicare un profilo marchio](#duplicate-a-brand-profile)
 
-   * [Modificare l’immagine in miniatura per un profilo marchio](#change-thumbnail-brand-profile)
+  * [Modificare l’immagine in miniatura per un profilo marchio](#change-thumbnail-brand-profile)
 
-   * [Eliminare un profilo marchio](#delete-a-brand-profile)
+  * [Eliminare un profilo marchio](#delete-a-brand-profile)
 
 ## Creare un profilo marchio {#create-a-brand-profile}
 
@@ -53,7 +51,7 @@ Per alcuni ruoli utente sono disponibili le azioni seguenti.
 
 1. Fare clic su **[!UICONTROL + Add brand]**.
 
-1. Selezionare l&#39;inserzionista applicabile, immettere un **[!UICONTROL Brand name]** univoco e fare clic su **[!UICONTROL Add brand]**.
+1. Select l&#39;inserzionista applicabile, immettere un **[!UICONTROL Brand name]** univoco e fare clic su **[!UICONTROL Add brand]**.
 
    Viene visualizzata la pagina dei dettagli del brand con la scheda **[!UICONTROL Overview]** attiva.
 
