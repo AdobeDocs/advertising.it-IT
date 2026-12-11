@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # Implementa [!DNL Microsoft Advertising] conversioni avanzate per conversioni offline
@@ -34,7 +34,7 @@ Solo *[!DNL Microsoft Advertising]account*
 
 In Search, Social e Commerce puoi effettuare le seguenti operazioni:
 
-* Visualizza le conversioni avanzate esistenti per le conversioni offline.
+* [Visualizza le conversioni avanzate esistenti per le conversioni offline](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) in [!UICONTROL Goals] > [!UICONTROL Conversions] nella scheda [!UICONTROL Other Networks].
 
   Search, Social e Commerce sincronizzano le conversioni avanzate esistenti ogni giorno alle 05:00 nel fuso orario dell’inserzionista.
 
@@ -48,7 +48,7 @@ Per utilizzare questa funzione, completa i passaggi seguenti.
 
 1. [Configura un obiettivo di conversione avanzato entro [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178).
 
-1. Se necessario, carica dati di prime parti, inclusi indirizzi e-mail con hash o numeri di telefono, per attribuire la conversione a un account specificato. Puoi completare questo passaggio da [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) o da [!DNL Microsoft Advertising].
+1. Se necessario, carica dati di prime parti, inclusi indirizzi e-mail con hash o numeri di telefono, per attribuire la conversione a un account specificato. Puoi completare questo passaggio da [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) o da [!DNL Microsoft Advertising].
 
    * In Search, Social e Commerce è possibile scaricare un modello in formato [!DNL Microsoft Excel], immettere i dati di conversione e salvare il file localmente, quindi caricare il file modificato.
 
@@ -58,4 +58,4 @@ Per utilizzare questa funzione, completa i passaggi seguenti.
 
 >[!MORELIKETHIS]
 >
->* [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

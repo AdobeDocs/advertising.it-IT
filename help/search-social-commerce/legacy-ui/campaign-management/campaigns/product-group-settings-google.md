@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '274'
 ht-degree: 0%
@@ -64,4 +64,4 @@ Questo modello sostituisce i modelli di livello superiore e viene utilizzato sol
 >* [Informazioni sull&#39;acquisto di gruppi di prodotti](product-group-about.md)
 >* [Gestione dei gruppi di prodotti](product-group-manage.md)
 >* [Filtri prodotti campagna acquisti](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
->* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)

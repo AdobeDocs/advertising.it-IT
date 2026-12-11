@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Opzioni di tracciamento delle conversioni per Search, Social e Commerce
 
 Search, Social e Commerce possono utilizzare i dati di conversione tracciati nei seguenti modi:
 
-* **Conversioni tracciate da Adobe Advertising:** L&#39;inserzionista inserisce un tag di tracciamento delle conversioni di Adobe Advertising in ogni pagina di conversione. Il tag invia i dati di conversione a un server di tracciamento. Puoi utilizzare il pixel legacy di terze parti o il più recente pixel di prime parti. Vedi &quot;[Confronto di ciascun metodo di tracciamento delle conversioni](#conversion-tracking-comparison).&quot;
+* **Conversioni tracciate da Adobe Advertising:** L&#39;inserzionista inserisce un tag di tracciamento delle conversioni di Adobe Advertising in ogni pagina di conversione. Il tag invia i dati di conversione a un server di tracciamento. Puoi utilizzare il pixel legacy di terze parti o il più recente pixel di prime parti. Vedere &quot;[Confronto di ogni metodo di rilevamento delle conversioni](#conversion-tracking-comparison)&quot; e &quot;[Generare e implementare un tag di rilevamento delle conversioni di Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).&quot;
 
 * **Conversioni Adobe Analytics:** l&#39;inserzionista utilizza il tracciamento di Adobe Analytics per tutte le conversioni. Questa opzione richiede un’integrazione Adobe Advertising-Adobe Analytics. Per ulteriori informazioni, vedere &quot;[Tracciamento conversione Adobe Analytics](conversion-tracking-analytics.md)&quot;.
 

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # Organizzazione dell’interfaccia utente
@@ -119,7 +119,7 @@ La nuova interfaccia utente presenta un nuovo menu principale a sinistra, che or
 
   * **[!UICONTROL Extensions]** Elenca e gestisci le estensioni di callout, le estensioni sitelink e le associazioni tra le estensioni degli annunci e le entità account.
 
-  * **[!UICONTROL Products]** Apre visualizzazioni di sola lettura degli account e dei prodotti del centro commerciale esistenti. Per aggiungere un account del centro commerciale, utilizzare la visualizzazione legacy [!UICONTROL Campaigns] > [!UICONTROL Products]. Tornare all&#39;interfaccia utente legacy facendo clic sul pulsante [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Products]** Visualizza dati prodotto. Nella scheda [!UICONTROL Accounts], [crea e gestisci account centro commerciale](/help/search-social-commerce/library/merchant-account-manage.md).
 
 <!--
  What's happening to these?

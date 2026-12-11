@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -30,7 +30,7 @@ Puoi inviare una query assistita da IA in tutta la documentazione di [!DNL DSP] 
 
 ## Ricerca di informazioni tramite un’interfaccia di chat assistita da IA
 
-Consulta &quot;[Cerca la documentazione del prodotto utilizzando un&#39;interfaccia chat assistita da IA](/help/dsp/agent-chat.md).&quot;
+Consulta &quot;[Cerca la documentazione del prodotto utilizzando un&#39;interfaccia chat assistita da IA](/help/dsp/ai-assistant/documentation-search.md).&quot;
 
 ## Apri una guida utente completa
 

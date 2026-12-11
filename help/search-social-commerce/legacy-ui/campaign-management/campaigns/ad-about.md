@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '918'
 ht-degree: 0%
@@ -55,7 +55,7 @@ Puoi creare e gestire i tipi di annunci supportati per i gruppi di annunci all�
 
   Puoi controllare quali prodotti vengono visualizzati con gli annunci di acquisto di [!DNL Microsoft Advertising] impostando gruppi di prodotti separati per il gruppo di annunci, dalla vista [!UICONTROL Campaigns] > [!UICONTROL Campaigns] > [!UICONTROL Product Groups].
 
-  Per ulteriori informazioni sul flusso di lavoro per annunci di prodotti/acquisti, consulta &quot;[Implementare [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md).&quot;  Per ulteriori informazioni sugli annunci dei prodotti, consulta la [documentazione di Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
+  Per ulteriori informazioni sul flusso di lavoro per annunci di prodotti/acquisti, consulta &quot;[Implementare [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md).&quot;  Per ulteriori informazioni sugli annunci dei prodotti, consulta la [documentazione di Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
 
 * Annunci di ricerca reattivi per [!DNL Google Ads] e [!DNL Microsoft Advertising] campagne nella rete di ricerca. La rete di annunci assembla dinamicamente annunci di ricerca responsive basati su testo da un set di titoli e descrizioni di annunci, favorendo combinazioni con prestazioni ottimali. L’annuncio include fino a tre titoli, due descrizioni e un URL personalizzabile dall’URL di base e dai campi opzionali percorso1 e percorso2. Facoltativamente, puoi fissare i titoli e le descrizioni degli annunci a posizioni specifiche.
 

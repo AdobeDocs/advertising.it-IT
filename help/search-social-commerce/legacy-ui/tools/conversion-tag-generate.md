@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Crea un tag di conversione separato per ogni set di metriche di cui desideri ten
 
 >[!NOTE]
 >
->Ogni metrica nel nuovo tag di conversione viene elencata automaticamente in [!UICONTROL Admin] > [!UICONTROL Conversions], anche se non è implementata o se le pagine Web in cui si trova non hanno ricevuto alcun clic. Questo comportamento è diverso da quello delle metriche nei tag creati manualmente o altrove, che non sono elencati in [!UICONTROL Admin] > [!UICONTROL Conversions] finché una delle pagine Web in cui si trova non ha ricevuto un clic. In tutti i casi, tuttavia, ogni metrica viene inizialmente esclusa dagli obiettivi del portfolio, dai rapporti e dalle visualizzazioni fino a quando non li rendi esplicitamente disponibili. Prima di aggiungere le metriche agli obiettivi del portfolio, considera innanzitutto di renderle disponibili e di aggiungerle ai rapporti per verificare quando ricevono i clic.
+>Ogni metrica nel nuovo tag di conversione viene elencata automaticamente in [!UICONTROL Goals] > [!UICONTROL Conversions], anche se non è implementata o se le pagine Web in cui si trova non hanno ricevuto alcun clic. Questo comportamento è diverso da quello delle metriche nei tag creati manualmente o altrove, che non sono elencati in [!UICONTROL Admin] > [!UICONTROL Conversions] finché una delle pagine Web in cui si trova non ha ricevuto un clic. In tutti i casi, tuttavia, ogni metrica viene inizialmente esclusa dagli obiettivi del portfolio, dai rapporti e dalle visualizzazioni fino a quando non li rendi esplicitamente disponibili. Prima di aggiungere le metriche agli obiettivi del portfolio, considera innanzitutto di renderle disponibili e di aggiungerle ai rapporti per verificare quando ricevono i clic.
 
 ### Impostazioni dei tag di conversione Adobe Advertising {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ Per configurare i tag di tracciamento della conversione per Search, Social e Com
 
    1. Nella sezione Configurazione evento:
 
-      1. Selezionare i valori seguenti:
+      1. Select i seguenti valori:
 
          **Estensione:** `Core`
 

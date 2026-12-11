@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 0%
@@ -34,7 +34,7 @@ Puoi caricare i dati di conversione offline di prime parti, inclusi indirizzi e-
 
 1. Nel menu principale fare clic su **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** e quindi sulla scheda **[!UICONTROL Upload]**.
 
-1. Seleziona la rete di annunci e quindi l’account.
+1. Select la rete di annunci e quindi l’account.
 
 1. (Facoltativo) Per scaricare un modello con tutti i [campi dati obbligatori](#enhanced-conversions-leads-data) in formato [!DNL Microsoft Excel], fare clic su **[!UICONTROL View Template]**, quindi scaricare il file in base alla normale procedura del browser.
 
@@ -78,7 +78,7 @@ Per ulteriori istruzioni sulla formattazione e sull&#39;hashing dei dati, vedere
 
 >[!MORELIKETHIS]
 >
->* [Implementa [!DNL Google Ads] conversioni avanzate per lead](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implementa [!DNL Microsoft Advertising] conversioni offline avanzate](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Implementa [!DNL Google Ads] conversioni avanzate per lead](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementa [!DNL Microsoft Advertising] conversioni offline avanzate](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Crea un&#39;azione di conversione per  [!DNL Google Ads] conversione avanzata per lead](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Carica metriche di conversione tracciate da ricerca, social e Commerce in [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 22%
@@ -35,8 +35,8 @@ Vedere anche la Guida di [!DNL Google Ads] &quot;[Gestire una campagna acquisti 
 
 >[!MORELIKETHIS]
 >
->* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implementa [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implementa [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [Informazioni sull&#39;acquisto di gruppi di prodotti](product-group-about.md)
 >* [Gestione dei gruppi di prodotti](product-group-manage.md)
 >* [[!DNL Google Ads] impostazioni gruppo di prodotti](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-settings-google.md)

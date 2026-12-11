@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # Implementa [!DNL Google Ads] conversioni avanzate per i lead
@@ -36,7 +36,7 @@ Solo *[!DNL Google Ads]account*
 
 In Search, Social e Commerce puoi effettuare le seguenti operazioni:
 
-* Visualizza le conversioni avanzate esistenti per i lead.<!-- Where is this? -->
+* [Visualizza le conversioni avanzate esistenti per i lead](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) in [!UICONTROL Goals] > [!UICONTROL Conversions] nella scheda [!UICONTROL Other Networks].
 
   Search, Social e Commerce sincronizzano le conversioni avanzate esistenti per i lead ogni giorno alle 05:00 nel fuso orario dell&#39;inserzionista.
 
@@ -52,19 +52,19 @@ Per utilizzare questa funzione, completa i passaggi seguenti. I passaggi per cre
 
    1. Apri le impostazioni di conversione dell’account.
 
-   1. Selezionare l&#39;opzione per le conversioni avanzate per i lead e accettare i termini di servizio.
+   1. Select offre l’opzione per conversioni avanzate per i lead e accetta i termini di servizio.
 
-   1. Selezionare se utilizzare un tag [!DNL Google] o [!DNL Google Tag Manager] per creare il tag di conversione.
+   1. Select indica se utilizzare un tag [!DNL Google] o [!DNL Google Tag Manager] per creare il tag di conversione.
 
 1. Configura e implementa un tag per tenere traccia dell’azione di conversione.
 
    Per istruzioni, vedere la Guida di [!DNL Google Ads] per creare tag per conversioni avanzate per lead [che utilizzano un  [!DNL Google] tag](https://support.google.com/google-ads/answer/11021502) o [che utilizzano [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292).
 
-1. Crea un&#39;azione di conversione per la conversione avanzata per i lead in [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md) o [Google Ads](https://support.google.com/google-ads/answer/12216226).
+1. Crea un&#39;azione di conversione per la conversione avanzata per i lead in [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) o [Google Ads](https://support.google.com/google-ads/answer/12216226).
 
-   Se crei l&#39;azione di conversione in Search, Social e Commerce, specifica il **Tipo di conversione** come *Importa conversione* o *Importa.*
+   Se crei l&#39;azione di conversione in Search, Social e Commerce, seleziona **[!UICONTROL Create Conversion]** come **[!UICONTROL Setup Method]** e **[!UICONTROL Import conversion]** come **[!UICONTROL Type of conversions]**. È possibile creare azioni di conversione per singoli account [!DNL Google Ads], non a livello di account manager.
 
-1. Se necessario, carica dati di prime parti, inclusi indirizzi e-mail con hash o numeri di telefono, per attribuire la conversione a un account specificato. Puoi completare questo passaggio da [Search, Social e Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) o utilizzando [!DNL Google Data Manager].
+1. Se necessario, carica dati di prime parti, inclusi indirizzi e-mail con hash o numeri di telefono, per attribuire la conversione a un account specificato. Puoi completare questo passaggio da [Search, Social e Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) o utilizzando [!DNL Google Data Manager].
 
    * In Search, Social e Commerce è possibile scaricare un modello in formato [!DNL Microsoft Excel], immettere i dati di conversione e salvare il file localmente, quindi caricare il file modificato. Il modello include colonne per indicare se è stato fornito il consenso dell&#39;utente per il caricamento di dati in [!DNL Google] a scopo pubblicitario e di personalizzazione degli annunci.
 
@@ -74,5 +74,5 @@ Per utilizzare questa funzione, completa i passaggi seguenti. I passaggi per cre
 
 >[!MORELIKETHIS]
 >
->* [Crea un&#39;azione di conversione per  [!DNL Google Ads] conversione avanzata per lead](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Crea un&#39;azione di conversione per  [!DNL Google Ads] conversione avanzata per lead](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
