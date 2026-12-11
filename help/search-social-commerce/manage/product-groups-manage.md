@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -28,7 +28,7 @@ Solo *[!DNL Google Ads]e [!DNL Microsoft Advertising] campagne acquisti*
 
 È possibile creare e gestire gruppi di prodotti nella visualizzazione [!UICONTROL Manage] > [!UICONTROL Product Groups].
 
-Puoi visualizzare i dati sui gruppi di prodotti in [&#x200B; il [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md).
+Puoi visualizzare i dati sui gruppi di prodotti in [ il [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md).
 
 ## Cosa sono i gruppi di prodotti?
 
@@ -38,7 +38,7 @@ Puoi configurare i gruppi di prodotti a livello di gruppo di annunci per determi
 
 Se lo stesso prodotto è incluso in più campagne, il network pubblicitario utilizza innanzitutto la priorità della campagna per determinare quale campagna (e l’offerta associata) è idonea per l’asta degli annunci. Se tutte le campagne hanno la stessa priorità, la campagna con l’offerta più elevata è idonea.
 
-Per ulteriori informazioni sulle [!DNL Google] campagne e annunci di acquisto, consulta &quot;[Implementare [!DNL Google Ads] campagne di acquisto](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)&quot; e la [documentazione di Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Per ulteriori informazioni sulle [!DNL Microsoft] campagne di acquisto, consulta &quot;[Implementare [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)&quot; e la [[!DNL Microsoft Advertising] documentazione](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+Per ulteriori informazioni sulle [!DNL Google] campagne e annunci di acquisto, consulta &quot;[Implementare [!DNL Google Ads] campagne di acquisto](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)&quot; e la [documentazione di Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Per ulteriori informazioni sulle [!DNL Microsoft] campagne di acquisto, consulta &quot;[Implementare [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)&quot; e la [[!DNL Microsoft Advertising] documentazione](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ Prima di poter creare gruppi di prodotti con attributi specifici, è necessario 
 
 >[!TIP]
 >
->Per creare più componenti account contemporaneamente, utilizza [bulksheet campagna](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md).
+>Per creare più componenti account contemporaneamente, utilizza [bulksheet campagna](/help/search-social-commerce/set-up/bulksheets/about.md).
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
 1. Nella barra degli strumenti sopra la tabella dati, fare clic su **[!UICONTROL Create Product Group]**.
 
-1. Selezionare la rete di annunci, l&#39;account, la campagna e il gruppo di annunci, quindi fare clic su **[!UICONTROL Continue]**.
+1. Select la rete di annunci, l&#39;account, la campagna e il gruppo di annunci, quindi fare clic su **[!UICONTROL Continue]**.
 
 1. Specifica le [impostazioni del gruppo di prodotti Google Ads](#google-ads-product-group-settings) o [impostazioni del gruppo di prodotti Microsoft Advertising](#microsoft-advertising-product-group-settings).
 
@@ -189,11 +189,11 @@ Puoi eliminare qualsiasi gruppo di prodotti, ad eccezione di un gruppo &quot;Tut
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Selezionare la casella di controllo accanto a ogni gruppo di prodotti a cui assegnare un singolo vincolo.
+1. Select la casella di controllo accanto a ogni gruppo di prodotti a cui assegnare un singolo vincolo.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selezionate il vincolo.
+1. Select il vincolo.
 
 1. Fare clic su **[!UICONTROL Assign Now]**.
 
@@ -201,7 +201,7 @@ Puoi eliminare qualsiasi gruppo di prodotti, ad eccezione di un gruppo &quot;Tut
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Selezionare la casella di controllo accanto a ciascun gruppo di prodotti da cui si desidera annullare l&#39;assegnazione dei vincoli.
+1. Select: la casella di controllo accanto a ogni gruppo di prodotti da cui si annulleranno l&#39;assegnazione dei vincoli.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -215,9 +215,9 @@ Puoi eliminare qualsiasi gruppo di prodotti, ad eccezione di un gruppo &quot;Tut
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Selezionare la casella di controllo accanto a ogni gruppo di prodotti a cui assegnare un valore di etichetta.
+1. Select la casella di controllo accanto a ogni gruppo di prodotti a cui assegnare un valore di etichetta.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -247,13 +247,13 @@ Se si rimuove un valore di classificazione, viene rimossa l’associazione con i
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Selezionare la casella di controllo accanto a ogni gruppo di prodotti da cui si rimuoverà un valore di etichetta.
+1. Select la casella di controllo accanto a ogni gruppo di prodotti da cui si rimuoverà un valore di etichetta.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
-1. Seleziona la casella di controllo accanto a ciascun valore di classificazione da rimuovere dalle entità selezionate.
+1. Select la casella di controllo accanto a ogni valore di classificazione da rimuovere dalle entità selezionate.
 
    Per selezionare tutti i valori assegnati, scegliere **[!UICONTROL Select All]**. Per deselezionare tutti i valori assegnati, scegliere **[!UICONTROL Deselect All]**.
 
@@ -351,6 +351,6 @@ Questo modello sostituisce i modelli di livello superiore e viene utilizzato sol
 
 >[!MORELIKETHIS]
 >
->* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implementa [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implementa [!DNL Google Ads] campagne acquisti](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implementa [!DNL Microsoft Advertising] campagne acquisti](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [I [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

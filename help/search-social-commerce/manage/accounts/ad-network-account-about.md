@@ -9,7 +9,7 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -50,4 +50,4 @@ Non puoi impostare nuovi account [!DNL Naver] in Search, Social e Commerce. Per 
 >* [Gestire gli account di rete degli annunci per il caricamento dei dati](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md)
 >* [Gestisci [!DNL Naver] account solo per il tracciamento](/help/search-social-commerce/manage/accounts/template-account-manage.md)
 >* [Implementa [!DNL Naver] account di sola verifica](/help/search-social-commerce/legacy-ui/campaign-management/naver-tracking-only-account-implement.md)
->* [Gestione account centro esercenti](/help/search-social-commerce/legacy-ui/campaign-management/accounts/merchant-account-manage.md)
+>* [Gestione account centro esercenti](/help/search-social-commerce/library/merchant-account-manage.md)

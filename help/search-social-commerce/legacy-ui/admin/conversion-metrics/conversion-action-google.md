@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '879'
 ht-degree: 0%
@@ -42,9 +42,9 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 1. Specificare le [impostazioni dell&#39;azione di conversione](#conversion-action-settings-google).
 
-   1. Selezionare [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
+   1. Select [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
 
-   1. Selezionare l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
+   1. Select l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
 
    1. Fare clic su **[!UICONTROL Next]**.
 
@@ -74,7 +74,7 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 **[!UICONTROL Select Account]:** L&#39;account [!DNL Google Ads] applicabile.
 
-**[!UICONTROL Type of conversions]:** Il tipo di conversione da tenere traccia: Seleziona *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
+**[!UICONTROL Type of conversions]:** Tipo di conversione da tenere traccia: Select *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
 
 #### Sezione Impostazioni di conversione
 
@@ -94,9 +94,9 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 **[!UICONTROL Count]:** [Quante conversioni conteggiare per clic o interazione](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]* o *[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*.
 
-**[!UICONTROL Click-Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL Click-Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
-**[!UICONTROL View-Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL View-Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
 **[!UICONTROL Attribution Model]:** [Il modello di attribuzione che determina il credito ottenuto da ogni interazione annuncio](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138): *[!UICONTROL Data driven]* o *[!UICONTROL Last click]*.
 
@@ -108,7 +108,7 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 1. Specificare le [impostazioni dell&#39;azione di conversione](#conversion-action-settings-google-legacy).
 
-   1. Selezionare l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
+   1. Select l&#39;account, quindi selezionare il tipo di conversione: *[!UICONTROL Import conversion]*.
 
    1. Fare clic su **[!UICONTROL Next]**.
 
@@ -130,7 +130,7 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 **[!UICONTROL Select an Account]:** L&#39;account [!DNL Google Ads] applicabile.
 
-**[!UICONTROL Type of Conversion]:** Il tipo di conversione da tenere traccia: Seleziona *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
+**[!UICONTROL Type of Conversion]:** Tipo di conversione da tenere traccia: Select *[!UICONTROL Import conversion]*. Tutti gli altri tipi vengono utilizzati per creare tag di tracciamento delle conversioni (non azioni di conversione) per altri tipi di conversioni.
 
 **[!UICONTROL Conversion Name]:** Nome univoco per l&#39;azione di conversione.
 
@@ -148,13 +148,13 @@ Dopo aver creato l’azione di conversione e aver implementato un tag di traccia
 
 **[!UICONTROL Count]:** [Quante conversioni conteggiare per clic o interazione](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]* o *[!UICONTROL One (Recommended for leads, sign-ups and other conversions because only the first interaction is valuable)]*.
 
-**[!UICONTROL Click Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL Click Through Conversion Window]:** il numero massimo di giorni dopo un&#39;interazione dell&#39;annuncio per i quali vengono registrate le conversioni. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
-**[!UICONTROL View Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Selezionare un numero o selezionare **[!UICONTROL Custom]** e immettere un numero.
+**[!UICONTROL View Through Conversion Window]:** il numero massimo di giorni dopo i quali un utente visualizza i tuoi annunci e per i quali vengono registrate le conversioni view-through. Per le campagne di ricerca, visualizzazione e acquisto, la finestra può essere di 1-90 giorni. Select un numero oppure selezionare **[!UICONTROL Custom]** e immettere un numero.
 
 **[!UICONTROL Attribution Model]:** [Quanto credito riceve ogni interazione pubblicitaria](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138): *[!UICONTROL Data driven]* o *[!UICONTROL Last click]*.
 
 >[!MORELIKETHIS]
 >
 >* [Carica dati di conversione offline per conversioni avanzate](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [Implementa [!DNL Google Ads] conversioni avanzate per lead](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementa [!DNL Google Ads] conversioni avanzate per lead](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
