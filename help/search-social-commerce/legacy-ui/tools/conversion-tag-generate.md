@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Crea un tag di conversione separato per ogni set di metriche di cui desideri ten
 
 >[!NOTE]
 >
->Ogni metrica nel nuovo tag di conversione viene elencata automaticamente in [!UICONTROL Admin] > [!UICONTROL Conversions], anche se non è implementata o se le pagine Web in cui si trova non hanno ricevuto alcun clic. Questo comportamento è diverso da quello delle metriche nei tag creati manualmente o altrove, che non sono elencati in [!UICONTROL Admin] > [!UICONTROL Conversions] finché una delle pagine Web in cui si trova non ha ricevuto un clic. In tutti i casi, tuttavia, ogni metrica viene inizialmente esclusa dagli obiettivi del portfolio, dai rapporti e dalle visualizzazioni fino a quando non li rendi esplicitamente disponibili. Prima di aggiungere le metriche agli obiettivi del portfolio, considera innanzitutto di renderle disponibili e di aggiungerle ai rapporti per verificare quando ricevono i clic.
+>Ogni metrica nel nuovo tag di conversione viene elencata automaticamente in [!UICONTROL Goals] > [!UICONTROL Conversions], anche se non è implementata o se le pagine Web in cui si trova non hanno ricevuto alcun clic. Questo comportamento è diverso da quello delle metriche nei tag creati manualmente o altrove, che non sono elencati in [!UICONTROL Admin] > [!UICONTROL Conversions] finché una delle pagine Web in cui si trova non ha ricevuto un clic. In tutti i casi, tuttavia, ogni metrica viene inizialmente esclusa dagli obiettivi del portfolio, dai rapporti e dalle visualizzazioni fino a quando non li rendi esplicitamente disponibili. Prima di aggiungere le metriche agli obiettivi del portfolio, considera innanzitutto di renderle disponibili e di aggiungerle ai rapporti per verificare quando ricevono i clic.
 
 ### Impostazioni dei tag di conversione Adobe Advertising {#conversion-tag-settings}
 
@@ -136,13 +136,13 @@ Consulta &quot;[Domande frequenti sui tag di conversione e tracciamento delle vi
 
 Puoi impostare il tracciamento delle conversioni per Ricerca, Social e Commerce utilizzando i tag in Adobe Experience Platform. I tag sono disponibili per i clienti di Adobe CX Enterprise come funzionalità inclusa a valore aggiunto.
 
-Per configurare i tag di tracciamento della conversione per Search, Social e Commerce dall’interfaccia utente di Experience Platform o da quella di Experience Platform Data Collection, sono necessarie le seguenti attività. Per informazioni e istruzioni complete sulla configurazione dei tag, consulta la Guida ai tag di Experience Platform, a partire da &quot;[Panoramica sui tag](https://experienceleague.adobe.com/it/docs/experience-platform/tags/home)&quot; e &quot;[Guida rapida](https://experienceleague.adobe.com/it/docs/experience-platform/tags/get-started/quick-start)&quot;.
+Per configurare i tag di tracciamento della conversione per Search, Social e Commerce dall’interfaccia utente di Experience Platform o da quella di Experience Platform Data Collection, sono necessarie le seguenti attività. Per informazioni e istruzioni complete sulla configurazione dei tag, consulta la Guida ai tag di Experience Platform, a partire da &quot;[Panoramica sui tag](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot; e &quot;[Guida rapida](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)&quot;.
 
 >[!PREREQUISITES]
 >
 >Per installare l&#39;estensione tag richiesta, chiedi all&#39;amministratore dell&#39;organizzazione di accedere alle funzioni di raccolta dati nell&#39;interfaccia utente, inclusa l&#39;autorizzazione `manage_properties`.
 
-1. Dall&#39;[interfaccia utente di Data Collection](https://experience.adobe.com/#/data-collection/), installa l&#39;estensione [Adobe Advertising](https://experienceleague.adobe.com/it/docs/experience-platform/tags/ui/extensions/overview):
+1. Dall&#39;[interfaccia utente di Data Collection](https://experience.adobe.com/#/data-collection/), installa l&#39;estensione [Adobe Advertising](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview):
 
    1. Dalla proprietà applicabile, apri il catalogo delle estensioni e seleziona **Adobe Advertising**.
 
@@ -158,7 +158,7 @@ Per configurare i tag di tracciamento della conversione per Search, Social e Com
 
    1. Nella sezione Configurazione evento:
 
-      1. Selezionare i valori seguenti:
+      1. Select i seguenti valori:
 
          **Estensione:** `Core`
 
@@ -190,7 +190,7 @@ Per configurare i tag di tracciamento della conversione per Search, Social e Com
 
          **Nome proprietà di conversione:** Nome della proprietà di conversione, ad esempio `form_completes`.
 
-         **Valore:** Il valore numerico della proprietà di conversione (ad esempio `1` per tenere traccia di form_completes) oppure scegliere un [elemento dati](https://experienceleague.adobe.com/it/docs/experience-platform/tags/ui/data-elements) esistente.
+         **Valore:** Il valore numerico della proprietà di conversione (ad esempio `1` per tenere traccia di form_completes) oppure scegliere un [elemento dati](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements) esistente.
 
       1. Fai clic su **Mantieni modifiche**.
 

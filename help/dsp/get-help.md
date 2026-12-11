@@ -18,7 +18,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '179'
 ht-degree: 0%
@@ -29,7 +29,7 @@ Puoi inviare una query assistita da IA in tutta la documentazione di [!DNL Creat
 
 ## Ricerca di informazioni tramite un’interfaccia di chat assistita da IA
 
-Consulta &quot;[Cerca la documentazione del prodotto utilizzando un&#39;interfaccia chat assistita da IA](/help/dsp/agent-chat.md).&quot;
+Consulta &quot;[Cerca la documentazione del prodotto utilizzando un&#39;interfaccia chat assistita da IA](/help/dsp/ai-assistant/documentation-search.md).&quot;
 
 ## Apri una guida utente completa
 
@@ -38,14 +38,14 @@ Per aprire una guida utente completa che illustra come utilizzare tutte le funzi
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=it).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
 ## Contatta [!DNL Adobe]
 
 Per problemi relativi a prodotti o account, effettuare le seguenti operazioni:
 
-* (Inserzionisti con contratti self-service) Apri un ticket per la tua organizzazione all&#39;indirizzo [https://experienceleague.adobe.com/home?lang=it#support](https://experienceleague.adobe.com/home?lang=it&support-tab=home#support).
+* (Inserzionisti con contratti self-service) Apri un ticket per la tua organizzazione all&#39;indirizzo [https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support).
 
   Per il prodotto, selezionare &quot;[!UICONTROL Advertising - DSP]&quot;.
 

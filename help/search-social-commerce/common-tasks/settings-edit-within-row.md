@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '179'
 ht-degree: 0%
 ---
 # Modificare le impostazioni direttamente all&#39;interno di una riga
@@ -30,23 +30,20 @@ ht-degree: 0%
 
 1. Modifica il valore:
 
-   * (Opzioni in un elenco) Selezionare una nuova opzione dall&#39;elenco.
+   * (Opzioni in un elenco) Select una nuova opzione dall’elenco.
 
    * (Valori in formato libero) Modificare i valori, quindi fare clic su **Applica**.
 
-
 ## (Interfaccia precedente) Modifica le impostazioni all’interno di una riga
+
+Vedi anche &quot;[Creare e modificare i dati della campagna in blocco utilizzando Copia e Incolla](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md).&quot;
 
 1. Fare clic all&#39;interno della cella per attivarla.
 
 1. Modifica il valore:
 
-   * (Opzioni in un elenco) Selezionare una nuova opzione dall&#39;elenco.
+   * (Opzioni in un elenco) Select una nuova opzione dall’elenco.
 
    * (Date) Immettere una nuova data oppure fare clic su ![Calendario](/help/search-social-commerce/assets/calendar.png "Calendario") per aprire il calendario e [selezionare una nuova data](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md).
 
    * (Valori in formato libero) Immettere un nuovo valore, quindi fare clic su ![Salva](/help/search-social-commerce/assets/select.png "Salva") o premere il tasto **Invio**.
-
-   >[!MORELIKETHIS]
-   >
-   >* [Creare e modificare i dati della campagna in blocco utilizzando Copia e Incolla](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)
