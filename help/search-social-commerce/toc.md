@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
 source-wordcount: '2449'
 ht-degree: 2%
@@ -564,7 +564,7 @@ ht-degree: 2%
           + [Impostazioni feed report foglio di calcolo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [Accesso FTP ai rapporti](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
       + [Calcolo delle regole di attribuzione](/help/search-social-commerce/reports/attribution-rules.md)
-      + [Domande frequenti sui rapporti personalizzati](/help/search-social-commerce/legacy-ui/reports/faqs-report.md)
+      + [Domande frequenti sui rapporti personalizzati](/help/search-social-commerce/reports/faqs-report.md)
     + Notifiche {#notifications}
       + [Informazioni sulle notifiche](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [Visualizzare le notifiche](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

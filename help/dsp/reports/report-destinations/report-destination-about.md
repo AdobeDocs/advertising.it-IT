@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # Informazioni sulle destinazioni dei rapporti
@@ -31,8 +31,9 @@ ht-degree: 3%
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL (in versione beta)
+* [!DNL Google Sheets]: la destinazione salvata contiene le credenziali dell&#39;account del servizio. Ogni report specifica separatamente il foglio di calcolo e il foglio di lavoro di destinazione e la maschera del report accetta un target attivo. Per utilizzare i dati consegnati nei dashboard di [!DNL Google Data Studio], vedere &quot;[Utilizzare dati report personalizzati in Google Data Studio](/help/dsp/reports/report-google-data-studio.md).&quot;
+* SFTP
 
 >[!NOTE]
 >

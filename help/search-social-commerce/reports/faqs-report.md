@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # Domande frequenti sui rapporti personalizzati
@@ -73,7 +73,7 @@ Quando la riga include dati per campagne di ricerca abilitate per il contenuto, 
 +++
 
 +++A causa di cambiamenti stagionali o di mercato, i miei rapporti mostrano dati atipici. Questo influisce sulle offerte una volta che le condizioni cambiano?
-La funzionalità di ottimizzazione crea quotidianamente i propri modelli di ricavo per ogni unità di offerta per garantire che identifichi e risponda immediatamente alle tendenze, e i modelli incorporano dati storici a lungo termine per aiutare a prevedere le prestazioni stagionali. L&#39;impostazione di mezza durata del modello di ricavo del portfolio<!-- add link to glossary? --> determina anche la ponderazione dei dati recenti sui ricavi. La best practice prevede di ridurre l’emivita durante un periodo di prestazioni atipiche, ma di aumentarla dopo l’adeguamento del modello di ricavo. Se hai domande sulla necessità di regolare l’emivita, contatta il team del tuo account Adobe.
+La funzionalità di ottimizzazione crea quotidianamente i propri modelli di ricavo per ogni unità di offerta per garantire che identifichi e risponda immediatamente alle tendenze, e i modelli incorporano dati storici a lungo termine per aiutare a prevedere le prestazioni stagionali. L&#39;impostazione del modello di [emivita](/help/search-social-commerce/glossary.md#q-r) del portfolio determina anche la ponderazione dei dati dei ricavi recenti. La best practice prevede di ridurre l’emivita durante un periodo di prestazioni atipiche, ma di aumentarla dopo l’adeguamento del modello di ricavo. Se hai domande sulla necessità di regolare l’emivita, contatta il team del tuo account Adobe.
 
 Se non desideri che i dati del periodo influiscano sulle offerte future, puoi scegliere di escludere tali date dal modello. Contatta il team del tuo account Adobe per escludere le date.
 +++
@@ -140,7 +140,7 @@ Per impostazione predefinita, tutti i dati monetari nei rapporti vengono visuali
 Di seguito sono riportati i motivi comuni della mancanza di dati di clic.
 
 | Causa | Rilevamento/analisi | Risoluzione |
-|---|---|---|
+| --- | --- | --- |
 | Il processo che recupera i dati di clic dall’account dell’annuncio non è riuscito. | Non esiste un modo sistematico per rilevare questo problema, ma puoi notare che una campagna non mostra informazioni sui costi o sui clic, anche se l’account dell’annuncio ha speso denaro. | Contatta il team dell&#39;account Adobe.<br><br>Se i dati mancano da più di 24 ore, escludi tali date dalle previsioni di costo fino al recupero dei dati. Il team del tuo account Adobe può escludere le date. |
 | Un problema di fatturazione tra l’inserzionista e la rete di annunci impedisce all’account dell’annuncio di spendere. | Non esiste un modo sistematico per rilevare questo problema, ma potresti notare che una campagna non mostra alcun costo o informazioni sui clic. | Se sai che un account dell’annuncio non è stato in grado di spendere a causa di un problema di fatturazione, escludi tali date dalle previsioni di costo. Il team del tuo account Adobe può escludere le date. |
 
@@ -188,7 +188,7 @@ Il rapporto potrebbe non includere le metriche di conversione per le quali si so
 
 *Soluzione o soluzione alternativa possibile:*
 
-1. Verifica che nei rapporti o nelle visualizzazioni dati siano incluse le colonne corrette. Se non sono disponibili le colonne corrette da aggiungere, tu o il tuo Adobe Account Team dovete [rendere le metriche di conversione disponibili per i report](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verifica che nei rapporti o nelle visualizzazioni dati siano incluse le colonne corrette. Se non sono disponibili le colonne corrette da aggiungere, tu o il tuo Adobe Account Team dovete [rendere le metriche di conversione disponibili per i report](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Verifica che i tag di tracciamento della conversione corretti siano implementati in tutte le pagine web applicabili. Se necessario, chiedi al tuo account team Adobe di creare una transazione di prova per ogni tag di tracciamento delle conversioni applicabile e di acquisire i dettagli della transazione, ad esempio `transactionid` e i dettagli dal cookie (ad esempio `trackingid`, `clickid` e così via).
 
@@ -216,7 +216,7 @@ Il rapporto potrebbe non includere le metriche di conversione per le quali si so
 
 *Soluzione o soluzione alternativa possibile:*
 
-1. Verifica che nei rapporti o nelle visualizzazioni dati siano incluse le colonne corrette. Se non sono disponibili le colonne corrette da aggiungere, tu o il tuo Adobe Account Team dovete [rendere le metriche di conversione disponibili per i report](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Verifica che nei rapporti o nelle visualizzazioni dati siano incluse le colonne corrette. Se non sono disponibili le colonne corrette da aggiungere, tu o il tuo Adobe Account Team dovete [rendere le metriche di conversione disponibili per i report](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Esegui [!UICONTROL Portfolio Report]. Se è vuoto, eseguire [!UICONTROL Campaign Report] e [!UICONTROL Search Engine Report] per verificare se i ricavi sono visualizzati in tali rapporti. In caso contrario, le campagne potrebbero non essere assegnate al portfolio appropriato.
 
@@ -313,7 +313,7 @@ Consulta le possibili cause e soluzioni per le implementazioni pixel di cui sopr
 +++
 
 +++I dati sui ricavi sono diversi dai dati in Adobe Analytics
-Vedi [https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=it](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=it).<!-- change link URL to relative link -->
+Vedi &quot;[Varianze di dati previste tra [!DNL Analytics] e Adobe Advertising](/help/integrations/analytics/data-variances.md).&quot;
 +++
 
 ## Rapporti specifici
@@ -347,17 +347,17 @@ Quando si generano entrambi i rapporti per portfolio, i dati sono diversi se si 
 +++L’output del rapporto include una combinazione di intervalli di date.
 È possibile che vengano visualizzati intervalli di date diversi se il feed aggrega dati utilizzando un livello di aggregazione dati diverso da &quot;[!UICONTROL Daily]&quot;.
 
-Per risolvere il problema, aggiorna il feed del foglio di calcolo per includere i dati aggregati giornalmente. Questa attività include l&#39;aggiornamento del modello di report, la generazione di un report utilizzando il modello, la creazione di un modello [!DNL Microsoft Excel] personalizzato utilizzando il report e l&#39;aggiornamento delle impostazioni del feed per includere il nuovo modello di Excel. Per ulteriori informazioni, vedere &quot;[Modifica impostazioni feed report foglio di calcolo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md).&quot;
+Per risolvere il problema, aggiorna il feed del foglio di calcolo per includere i dati aggregati giornalmente. Questa attività include l&#39;aggiornamento del modello di report, la generazione di un report utilizzando il modello, la creazione di un modello [!DNL Microsoft Excel] personalizzato utilizzando il report e l&#39;aggiornamento delle impostazioni del feed per includere il nuovo modello di Excel. Per ulteriori informazioni, vedere &quot;[Gestire i feed dei report del foglio di calcolo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md).&quot;
 +++
 
 +++Un feed di foglio di calcolo genera un errore interno.
 Questo errore può verificarsi se si modificano le colonne nel modello di report ma non si aggiorna il modello [!DNL Microsoft Excel] di conseguenza.
 
-Per risolvere il problema, aggiorna il feed del foglio di calcolo in modo da includere le nuove colonne. Questa attività include l&#39;aggiornamento del modello di report, la generazione di un report utilizzando il modello, la creazione di un modello [!DNL Excel] personalizzato utilizzando il report e l&#39;aggiornamento delle impostazioni del feed per includere il nuovo modello di Excel. Per ulteriori informazioni, vedere &quot;[Modifica impostazioni feed report foglio di calcolo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md).&quot;
+Per risolvere il problema, aggiorna il feed del foglio di calcolo in modo da includere le nuove colonne. Questa attività include l&#39;aggiornamento del modello di report, la generazione di un report utilizzando il modello, la creazione di un modello [!DNL Excel] personalizzato utilizzando il report e l&#39;aggiornamento delle impostazioni del feed per includere il nuovo modello di Excel. Per ulteriori informazioni, vedere &quot;[Gestire i feed dei report del foglio di calcolo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md).&quot;
 +++
 
 +++Quando si tenta di aprire un feed di foglio di calcolo in [!DNL Excel], [!DNL Excel] segnala un errore di tipo &quot;contenuto illeggibile&quot; e i dati vengono rimossi dal contenuto recuperato.
 Se il modello [!DNL Microsoft Excel] non ordina i dati in base alla data di inizio in ordine crescente, il feed del foglio di calcolo potrebbe includere righe vuote. In particolare, [!DNL Excel] segnala l&#39;errore &quot;Excel ha trovato contenuto illeggibile in &#39;&lt;*nome report*>.xlsx.&#39; Ripristinare il contenuto della cartella di lavoro? Se si considera attendibile l&#39;origine della cartella di lavoro, fare clic su sì.&quot; Se si fa clic su &quot;Sì&quot;, viene visualizzato il seguente messaggio: &quot;Record rimossi: informazioni sulle celle dalla parte /xl/worksheets/sheet1.xml&quot; e il feed del foglio di calcolo include righe vuote.
 
-Per risolvere il problema, modificare il modello [!DNL Excel] associato al feed in modo da ordinare i dati in base a [!DNL Start date in Ascending (Oldest to Newest) order], quindi caricare il modello aggiornato tramite le impostazioni del feed del foglio di calcolo. Per ulteriori informazioni, vedere &quot;[Modifica feed report foglio di calcolo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md).&quot;
+Per risolvere il problema, modificare il modello [!DNL Excel] associato al feed in modo da ordinare i dati in base a [!DNL Start date in Ascending (Oldest to Newest) order], quindi caricare il modello aggiornato tramite le impostazioni del feed del foglio di calcolo. Per ulteriori informazioni, vedere &quot;[Gestire i feed dei report del foglio di calcolo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md).&quot;
 +++
