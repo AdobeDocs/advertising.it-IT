@@ -35,7 +35,7 @@ Puoi impostare le campagne di acquisto utilizzando [modelli di feed inventario](
 
 1. Configura il tuo account [!DNL Google Merchant Center] e compilalo con i dati di prodotto.
 
-1. [Consenti a Search, Social e Commerce di scaricare dati dall&#39;account [!DNL Google Merchant Center] ](/help/search-social-commerce/library/merchant-account-manage.md#create-merchant-account).
+1. [Consenti a Search, Social e Commerce di scaricare dati dall&#39;account [!DNL Google Merchant Center] &#x200B;](/help/search-social-commerce/library/merchant-account-manage.md#create-merchant-account).
 
 1. [Crea una campagna](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-create) con **[!UICONTROL Campaign Type]** impostato su **[!UICONTROL Shopping Network]** nella scheda [!UICONTROL Basic Settings].
 
