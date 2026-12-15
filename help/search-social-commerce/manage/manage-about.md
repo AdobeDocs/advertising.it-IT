@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # Informazioni sulla gestione di campagne e portfolio
@@ -49,7 +49,7 @@ Per gli account connessi tramite un’API, Search, Social e Commerce recuperano 
 
 Se necessario, è possibile [richiedere una sincronizzazione manuale](/help/search-social-commerce/manage/accounts/api-accounts/sync-api-accounts.md). Se un account smette di sincronizzarsi, rivederne [l&#39;autenticazione e lo stato di accesso](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#authentication-status).
 
-Gli account di caricamento dati e gli account di solo tracciamento non vengono sincronizzati con la rete di annunci. Segui il flusso di lavoro per il tipo di account [&#128279;](/help/search-social-commerce/manage/accounts/ad-network-account-about.md) per fornire dati sulla campagna e sulle prestazioni.
+Gli account di caricamento dati e gli account di solo tracciamento non vengono sincronizzati con la rete di annunci. Segui il flusso di lavoro per il tipo di account [](/help/search-social-commerce/manage/accounts/ad-network-account-about.md) per fornire dati sulla campagna e sulle prestazioni.
 
 ## Configurare il tracciamento e l’ottimizzazione
 
@@ -60,6 +60,8 @@ In [!UICONTROL Goals] > [!UICONTROL Conversions], puoi [rivedere le metriche di 
 Per abilitare l&#39;ottimizzazione del portfolio, [crea un portfolio](/help/search-social-commerce/manage/portfolios/portfolio-create.md), assegna una campagna obiettiva e idonea e configurane le impostazioni di spesa e ottimizzazione. Un portfolio attivo raccoglie e modella i dati sulle prestazioni. Quando i dati e le impostazioni sono pronti, [imposta lo stato del portfolio su ottimizzato](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) per iniziare l&#39;ottimizzazione. Le azioni eseguite dipendono dal tipo di portfolio e dalle [strategie di offerta della campagna](/help/search-social-commerce/manage/portfolios/portfolio-about.md#optimization-by-bid-strategy).
 
 Per informazioni dettagliate sulla sequenza di installazione, vedere &quot;[Configurare account e campagne di ad network](/help/search-social-commerce/getting-started/campaign-implementation-overview.md).&quot;
+
+Per la configurazione e l&#39;avvio del portfolio, vedere &quot;[Panoramica sull&#39;avvio e la gestione dei portfolio](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)&quot;.
 
 ## Monitorare le prestazioni di campagne e portfolio {#monitor-performance}
 
@@ -76,6 +78,8 @@ Il team dell&#39;account, l&#39;agenzia o l&#39;inserzionista è responsabile de
 * Utilizza [simulazioni](/help/search-social-commerce/plan/simulations/simulation-about.md), se disponibili, per valutare gli effetti previsti di diversi livelli di spesa.
 
 * Esamina le differenze tra le conversioni riportate e i dati di origine. Consulta le linee guida per i dati di conversione [!DNL Google Ads] e [!DNL Microsoft Advertising] nei collegamenti correlati.
+
+Per informazioni sul monitoraggio e l&#39;adeguamento specifici del portfolio, vedere &quot;[Monitoraggio e gestione delle prestazioni del portfolio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)&quot;.
 
 ## Regolare campagne e portfolio
 

@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # Gestire le campagne
@@ -110,7 +110,7 @@ Puoi modificare le impostazioni per le singole campagne. Puoi anche modificare a
 
    * Tenere premuto il cursore sul nome dell&#39;entità e fare clic su **[!UICONTROL ...]>[!UICONTROL Edit]**.
 
-   * Seleziona la casella di controllo accanto alla campagna. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Edit]**.
+   * Select la casella di controllo accanto alla campagna. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Edit]**.
 
 1. Modifica [Annunci Baidu](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md), [Annunci ChatGPT](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), [Annunci Google](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md), [Annunci LY](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md), <!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), --> [Impostazioni campagna Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md) o [Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md).
 
@@ -166,11 +166,11 @@ Non tutti i tipi di campagne e le reti pubblicitarie sono idonei per l&#39;ottim
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna da assegnare a un singolo portfolio.
+1. Select: la casella di controllo accanto a ciascuna campagna da assegnare a un singolo portfolio.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]**.
 
-1. Seleziona il portfolio.
+1. Select il portfolio.
 
 1. Fare clic su **[!UICONTROL Assign Now]**.
 
@@ -178,7 +178,7 @@ Non tutti i tipi di campagne e le reti pubblicitarie sono idonei per l&#39;ottim
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna per la quale desideri creare il nuovo portfolio.
+1. Select: la casella di controllo accanto a ciascuna campagna per la quale desideri creare il nuovo portfolio.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL New Portfolio]**.
 
@@ -196,11 +196,11 @@ Quando rimuovi una campagna da un portfolio, Search, Social e Commerce non posso
 
 L’azione viene registrata nella cronologia delle modifiche del portfolio.
 
-Per ulteriori informazioni sull’ottimizzazione, consulta la Guida all’ottimizzazione, disponibile in Search, Social e Commerce.
+Per ulteriori informazioni sull&#39;ottimizzazione, vedere &quot;[Informazioni sui portfolio](/help/search-social-commerce/manage/portfolios/portfolio-about.md).&quot;
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Portfolios]**.
 
-1. Seleziona la casella di controllo accanto al portfolio.
+1. Select la casella di controllo accanto al portfolio.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Edit]**.
 
@@ -230,11 +230,11 @@ Puoi assegnare un singolo vincolo a una o più campagne.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna a cui assegnare un singolo vincolo.
+1. Select la casella di controllo accanto a ogni campagna a cui assegnare un singolo vincolo.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selezionate il vincolo.
+1. Select il vincolo.
 
 1. Fare clic su **[!UICONTROL Assign Now]**.
 
@@ -242,13 +242,13 @@ Puoi assegnare un singolo vincolo a una o più campagne.
 
 1. In **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, selezionare la visualizzazione del componente account.
 
-1. Selezionare la casella di controllo accanto a ogni riga pertinente.
+1. Select la casella di controllo accanto a ogni riga pertinente.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti sopra la tabella dati fare clic su **[!UICONTROL More]** e quindi su **[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Selezionare il vincolo applicabile.
+1. Select il vincolo applicabile.
 
 1. (Facoltativo) Immettere ulteriori dettagli:
 
@@ -262,7 +262,7 @@ Puoi assegnare un singolo vincolo a una o più campagne.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna da cui annullare l’assegnazione dei vincoli.
+1. Select: la casella di controllo accanto a ciascuna campagna da cui annullerai l’assegnazione dei vincoli.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -276,9 +276,9 @@ Puoi assegnare un singolo vincolo a una o più campagne.
 
 1. In **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, selezionare la visualizzazione del componente account.
 
-1. Selezionare la casella di controllo accanto a ogni componente da cui si desidera rimuovere il vincolo.
+1. Select la casella di controllo accanto a ogni componente da cui si desidera rimuovere il vincolo.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti sopra la tabella dati fare clic su **[!UICONTROL More]** e quindi su **[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -294,11 +294,11 @@ Puoi assegnare un singolo vincolo di destinazione a una o più campagne.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna a cui assegnare un singolo vincolo di destinazione.
+1. Select la casella di controllo accanto a ogni campagna a cui assegnare un singolo vincolo di destinazione.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**.
 
-1. Selezionate il vincolo.
+1. Select il vincolo.
 
 1. Fare clic su **[!UICONTROL Assign Now]**.
 
@@ -306,7 +306,7 @@ Puoi assegnare un singolo vincolo di destinazione a una o più campagne.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna da cui annullerai l’assegnazione di un vincolo di destinazione.
+1. Select: la casella di controllo accanto a ciascuna campagna da cui verrà annullata l’assegnazione di un vincolo di destinazione.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **-[!UICONTROL Unassign]** > **[!UICONTROL Target Constraint]**.
 
@@ -322,9 +322,9 @@ Puoi assegnare un singolo vincolo di destinazione a una o più campagne.
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna a cui assegnare un valore di etichetta.
+1. Select: seleziona la casella di controllo accanto a ciascuna campagna a cui assegnare un valore di etichetta.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti delle azioni in blocco, fare clic su **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -354,13 +354,13 @@ Se si rimuove un valore di classificazione, viene rimossa l’associazione con i
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto a ciascuna campagna da cui rimuoverai un valore di etichetta.
+1. Select la casella di controllo accanto a ogni campagna da cui rimuoverai un valore di etichetta.
 
-   Per suggerimenti sulla selezione di più righe, vedere &quot;[Selezionare più righe](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Per suggerimenti sulla selezione di più righe, vedere &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
-1. Seleziona la casella di controllo accanto a ciascun valore di classificazione da rimuovere dalle entità selezionate.
+1. Select la casella di controllo accanto a ogni valore di classificazione da rimuovere dalle entità selezionate.
 
    Per selezionare tutti i valori assegnati, scegliere **[!UICONTROL Select All]**. Per deselezionare tutti i valori assegnati, scegliere **[!UICONTROL Deselect All]**.
 
@@ -444,7 +444,7 @@ Puoi anche [sincronizzare i dati per tutte le campagne all&#39;interno di un acc
 
 1. Nel menu principale, fare clic su **[!UICONTROL Manage]** > **[!UICONTROL Campaigns]**.
 
-1. Seleziona la casella di controllo accanto al nome di ogni campagna da sincronizzare.
+1. Select la casella di controllo accanto al nome di ogni campagna da sincronizzare.
 
 1. Nella barra degli strumenti Azioni in blocco fare clic su **[!UICONTROL ... More Actions]** > **[!UICONTROL Sync]**.
 

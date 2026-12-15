@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # Informazioni sulle simulazioni
@@ -136,7 +136,7 @@ La tabella di dati mostra l&#39;avanzamento di ogni simulazione, [!UICONTROL Tar
 
 Monitora i rapporti di simulazione nelle seguenti situazioni:
 
-* Prima di avviare un portfolio per stimarne le prestazioni con le impostazioni di portfolio corrispondenti, utilizza almeno due settimane di dati. Se i risultati della simulazione indicano prestazioni inferiori a quelle previste in base ai dati storici per le campagne incluse, esamina e risolvi i problemi prima di lanciare il portfolio.
+* Prima di avviare un portfolio, [stabilisci una linea di base delle prestazioni](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) per stimare le prestazioni che puoi aspettarti con le impostazioni di portfolio corrispondenti. Utilizza almeno due settimane di dati. Se i risultati della simulazione indicano prestazioni inferiori a quelle previste in base ai dati storici per le campagne incluse, esamina e risolvi i problemi prima di lanciare il portfolio.
 
 * Dopo qualsiasi modifica importante apportata a un portfolio, ad esempio l’aggiunta di una campagna o la modifica dell’obiettivo. Se apporti modifiche alla data di inizio della modellazione del portfolio, al peso di una metrica di conversione o al valore di clic di un obiettivo, attendi fino alle 17:00 PST del giorno successivo per eseguire la simulazione, quando sono disponibili modelli aggiornati di costi e ricavi.
 

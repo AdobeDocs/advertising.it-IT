@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ Di seguito è riportato il flusso di lavoro generale per l’implementazione e l
       >
       >Search, Social e Commerce tengono comunque traccia dei dati e li segnalano per le campagne che non sono assegnate a portfolio, ma che non forniscono l’ottimizzazione.
 
-   1. Una volta disponibili dati sufficienti per creare una linea di base, il team può [cambiare lo stato del portfolio in ottimizzato](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), consentendo a Search, Social e Commerce di ottimizzare offerte, budget e/o obiettivi di strategia di offerta per il portfolio, in base al tipo di portfolio e alle strategie di offerta della campagna.
+   1. Quando sono disponibili dati sufficienti per [stabilire una previsione](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), il team può [modificare lo stato del portfolio in ottimizzato](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), consentendo a Search, Social e Commerce di ottimizzare offerte, budget e/o obiettivi di strategia di offerta per il portfolio, in base al tipo di portfolio e alle strategie di offerta della campagna.
 
    Consulta &quot;[Informazioni sui portfolio](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot; per informazioni sul supporto dell&#39;ottimizzazione e sugli stati dei portfolio.
 

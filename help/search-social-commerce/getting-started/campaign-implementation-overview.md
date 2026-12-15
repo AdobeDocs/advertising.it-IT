@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # Configurare account e campagne di ad network
@@ -61,7 +61,7 @@ Questo elenco di controllo fornisce i dettagli dell&#39;account e della campagna
 
 1. **Configura e convalida il tracciamento prima dell&#39;avvio.**
 
-   Seleziona il [metodo di tracciamento conversione](/help/search-social-commerce/tracking/conversion-tracking-about.md) che corrisponde alla tua implementazione. Se necessario, [genera e applica URL di tracciamento dei clic](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) e [genera tag di tracciamento delle conversioni](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
+   Select il [metodo di monitoraggio delle conversioni](/help/search-social-commerce/tracking/conversion-tracking-about.md) corrispondente all&#39;implementazione. Se necessario, [genera e applica URL di tracciamento dei clic](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) e [genera tag di tracciamento delle conversioni](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
 
    Configura le [integrazioni](/help/integrations/home.md) o i [feed di conversione](/help/search-social-commerce/tracking/tracking-about.md) richiesti e verifica che le conversioni possano essere attribuite come previsto. Per le campagne di solo tracciamento, applica gli URL di tracciamento generati nell’editor della rete di annunci.
 
@@ -81,7 +81,7 @@ Questo elenco di controllo fornisce i dettagli dell&#39;account e della campagna
 
    Verifica che i dati su costo, clic e conversione siano disponibili per ogni campagna. Confrontare i dati di conversione con l&#39;origine appropriata, inclusi [!DNL Google Ads] e [!DNL Microsoft Advertising], se applicabile. Quando confronti i rapporti, utilizza intervalli di date e impostazioni di attribuzione coerenti.
 
-   Per un nuovo portfolio, [attivalo](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) per raccogliere e modellare i dati. Convalida i dati e le impostazioni del portfolio prima di abilitare l’ottimizzazione.
+   Per un nuovo portfolio, [attivalo](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) per raccogliere e modellare i dati. Convalida i dati e le impostazioni del portfolio prima di abilitare l’ottimizzazione. Consulta &quot;[Stabilire una linea di base per le prestazioni del portfolio](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md).&quot;
 
 1. **(Facoltativo) Ottimizzazione portfolio Launch.**
 

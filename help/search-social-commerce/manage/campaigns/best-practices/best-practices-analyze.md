@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # Analizzare i rapporti per perfezionare le parole chiave e le impostazioni della campagna
@@ -31,7 +31,7 @@ I rapporti avanzati consentono di prendere decisioni strategiche sulle parole ch
 
 * Sii prudente nell’escludere i siti web dalle campagne, in quanto i contenuti e le modifiche al mercato possono modificare rapidamente il valore del traffico di un sito.
 
-Per ulteriori informazioni sulla regolazione delle parole chiave e delle impostazioni della campagna, vedere &quot;Regolazione delle strategie del portfolio&quot; nella sezione Portfolio della Guida all&#39;ottimizzazione, disponibile all&#39;interno di Search, Social e Commerce.<!-- verify convention for referencing Optimization Guide here -->
+Per ulteriori informazioni sulla regolazione delle parole chiave e delle impostazioni della campagna, vedi &quot;[Monitoraggio e gestione delle prestazioni del portfolio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities).&quot;
 
 >[!TIP]
 >

@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # Domande frequenti sui rapporti personalizzati
@@ -75,7 +75,7 @@ Quando la riga include dati per campagne di ricerca abilitate per il contenuto, 
 +++A causa di cambiamenti stagionali o di mercato, i miei rapporti mostrano dati atipici. Questo influisce sulle offerte una volta che le condizioni cambiano?
 La funzionalità di ottimizzazione crea quotidianamente i propri modelli di ricavo per ogni unità di offerta per garantire che identifichi e risponda immediatamente alle tendenze, e i modelli incorporano dati storici a lungo termine per aiutare a prevedere le prestazioni stagionali. L&#39;impostazione del modello di [emivita](/help/search-social-commerce/glossary.md#q-r) del portfolio determina anche la ponderazione dei dati dei ricavi recenti. La best practice prevede di ridurre l’emivita durante un periodo di prestazioni atipiche, ma di aumentarla dopo l’adeguamento del modello di ricavo. Se hai domande sulla necessità di regolare l’emivita, contatta il team del tuo account Adobe.
 
-Se non desideri che i dati del periodo influiscano sulle offerte future, puoi scegliere di escludere tali date dal modello. Contatta il team del tuo account Adobe per escludere le date.
+Se non vuoi che i dati del periodo influiscano sulle offerte future, puoi [escludere tali date dai modelli](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates).
 +++
 
 +++È possibile creare un report su una metrica di proprietà account specifica, ad esempio [!UICONTROL Device] o [!UICONTROL Objective Name]?
