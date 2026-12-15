@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: e8b0ea68e69738457b4cd7b7384209ff92216736
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '762'
 ht-degree: 0%
 ---
 # Implementa [!DNL Google Ads] campagne con prestazione massima
@@ -52,3 +52,27 @@ Puoi impostare le campagne con prestazione massima singolarmente dalla vista [!U
 1. Fare clic su **[!UICONTROL Review and Save]**, rivedere le impostazioni e quindi fare clic su **[!UICONTROL Create]**.
 
 1. (Facoltativo) Aggiungi la campagna a un portfolio ibrido per l’ottimizzazione.
+
+## Best practice
+
+* Organizza ogni gruppo di risorse in base a un tema comune, ad esempio una categoria di prodotti o un tipo di servizio. Puoi combinare le risorse dello stesso gruppo per creare un annuncio, quindi assicurati che funzionino insieme. Fornisci una varietà di risorse di testo, immagini e video di alta qualità per supportare più formati e inventari di annunci. Consulta la guida di [!DNL Google Ads] &quot;[Come funzionano i gruppi di risorse](https://support.google.com/google-ads/answer/10724748?hl=en).&quot;
+
+* Esegui nuove campagne per almeno sei settimane per dare a [!DNL Google Ads] il tempo di apprendimento automatico per raccogliere dati e ottimizzare le prestazioni prima di valutare i risultati. Evita frequenti modifiche ai budget, alle strategie di offerta o allo stato della campagna durante questo periodo di apprendimento iniziale. Consulta la [!DNL Google Ads] guida &quot;[Suggerimenti per l&#39;ottimizzazione per la campagna Prestazioni massime per tutti i tipi di business](https://support.google.com/google-ads/answer/11385582?hl=en).&quot;
+
+## Interazione con le campagne di ricerca
+
+Le campagne di ricerca basate su parole chiave sono completate da un massimo di prestazioni. [!DNL Google Ads] determina quale annuncio idoneo viene distribuito quando più campagne nello stesso account possono corrispondere a una ricerca:
+
+* Una parola chiave di corrispondenza esatta idonea, identica al termine di ricerca, ha priorità rispetto alle campagne con prestazione massima. Non si tratta di una preferenza generica per parole chiave di ricerca di ogni tipo di corrispondenza.
+
+* Frase identica e parole chiave di corrispondenza ampia e i temi di ricerca con prestazioni massime hanno il livello di priorità successivo. Per i candidati che non sono identici al termine di ricerca, [!DNL Google Ads] considera la rilevanza. Quando i candidati hanno la stessa priorità, viene data priorità all’annuncio con la classificazione più alta.
+
+* Per le ricerche idonee sia per la corrispondenza dei termini di ricerca [!DNL AI Max] che per il livello massimo di prestazioni, [!DNL Google Ads] utilizza la classificazione dell&#39;annuncio per selezionare l&#39;annuncio da distribuire.
+
+Queste preferenze dipendono dall’idoneità. Limitazioni di budget, targeting, volume di ricerca ridotto, annunci o pagine di destinazione non approvati possono impedire la riuscita di una campagna di ricerca. Inoltre, le preferenze non si applicano ai formati degli annunci di acquisto.
+
+Per dettagli ed eccezioni, consulta la guida [!DNL Google Ads] &quot;[Informazioni sulla definizione di priorità per gruppi di annunci e gruppi di risorse in un account Google Ads](https://support.google.com/google-ads/answer/2756257?hl=en)&quot; e &quot;[Domande frequenti su IA Max per campagne Search](https://support.google.com/google-ads/answer/15913066?hl=en).&quot;
+
+## Prestazioni massime per gli obiettivi di viaggio in [!DNL Google Ads]
+
+[!DNL Google Ads] offre anche prestazioni massime per gli obiettivi di viaggio per aiutare gli hotel a effettuare prenotazioni attraverso i suoi canali pubblicitari. Queste campagne utilizzano gruppi di risorse specifici della proprietà e possono suggerire immagini, titoli, descrizioni e URL dai dati dell’hotel. È possibile creare elenchi di proprietà in [!DNL Google Ads] o collegare un account [!DNL Hotel Center] esistente e utilizzare rapporti specifici per le proprietà per valutare le prestazioni di ogni hotel. Configurare le campagne per gli obiettivi di viaggio direttamente in [!DNL Google Ads]. Per informazioni sulla configurazione e sul reporting specifici per le proprietà, vedere la [!DNL Google Ads] Guida &quot;[Informazioni sulle prestazioni massime per gli obiettivi di viaggio](https://support.google.com/google-ads/answer/12200336?hl=en)&quot; e &quot;[Informazioni sull&#39;onboarding degli obiettivi di viaggio](https://support.google.com/google-ads/answer/12415140?hl=en)&quot;.
