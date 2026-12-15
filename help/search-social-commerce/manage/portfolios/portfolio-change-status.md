@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -52,7 +52,7 @@ Tutte le modifiche allo stato del portfolio vengono registrate nella cronologia 
      >[!NOTE]
      >
      >* Puoi cambiare lo stato in ottimizzato solo se il portfolio è già attivo e contiene almeno una campagna attiva con almeno un annuncio e una parola chiave/posizionamento attivi.
-     >* Prima di cambiare lo stato in ottimizzato, devi implementare i tag di tracciamento della conversione nelle pagine web dell’inserzionista. Inoltre, la best practice prevede l’esecuzione di un’analisi di base.
+     >* Prima di cambiare lo stato in ottimizzato, devi implementare i tag di tracciamento della conversione nelle pagine web dell’inserzionista. Inoltre, la best practice prevede di [eseguire un&#39;analisi di base](portfolio-establish-baseline.md).
      >* Quando avvii un nuovo portfolio, assicurati che la data di inizio sia oggi o successiva.
      >* Evita di cambiare il portfolio nella prima settimana dopo l’ottimizzazione, anche se le prestazioni sono volatili.
      >* Quando Search, Social e Commerce iniziano a ottimizzare un portfolio, consentono di gestire tutto il budget futuro della campagna e (se applicabile) la modifica dell’offerta (se applicabile). Search, Social e Commerce sovrascriveranno tutte le modifiche apportate dall&#39;interno della rete di annunci.
@@ -74,7 +74,7 @@ Puoi eliminare solo i portfolio inattivi. Se il portfolio è ottimizzato o attiv
 
    * Per eliminare uno o più portfolio inattivi:
 
-     1. Selezionare la casella di controllo accanto a ogni portfolio inattivo che si desidera eliminare.
+     1. Select la casella di controllo accanto a ogni portfolio inattivo che si desidera eliminare.
 
      1. Nella barra degli strumenti Azioni in blocco, fare clic su ![Elimina](/help/search-social-commerce/assets/delete-new.png "Elimina").
 

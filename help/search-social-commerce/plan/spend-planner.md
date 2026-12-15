@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ I rapporti sui consigli di spesa includono i seguenti dati:
 
 * Due grafici ad anello che mostrano la spesa e i ricavi previsti o la distribuzione dei clic per portfolio per 1\) gli obiettivi di spesa correnti e 2\) gli obiettivi di spesa proposti.
 
-* Un grafico a barre per ciascuno dei portfolio, che mostra la distribuzione consigliata della spesa giornaliera (costo) e dei ricavi previsti oppure la distribuzione dei clic quando si mantiene l&#39;obiettivo di spesa giornaliera totale corrente per tutti i portfolio selezionati o per un obiettivo di spesa totale proposto. Facoltativamente, puoi applicare i target di spesa consigliati ai portfolio selezionati, che influiscono sulle offerte nel successivo ciclo di esecuzione delle offerte.
+* Un grafico a barre per ciascuno dei portfolio, che mostra la distribuzione consigliata della spesa giornaliera (costo) e dei ricavi previsti oppure la distribuzione dei clic quando si mantiene l&#39;obiettivo di spesa giornaliera totale corrente per tutti i portfolio selezionati o per un obiettivo di spesa totale proposto. Facoltativamente, puoi applicare gli obiettivi di spesa consigliati ai portfolio selezionati, che influiscono sulle offerte nel [ciclo di esecuzione dell&#39;offerta successiva](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md).
 
 ## Azioni disponibili
 
@@ -59,13 +59,13 @@ I rapporti sui consigli di spesa includono i seguenti dati:
 
    1. Fare clic su **[!UICONTROL Select Objective]**.
 
-   1. Selezionare l&#39;obiettivo del portfolio.
+   1. Select l&#39;obiettivo del portfolio.
 
-   1. Selezionare la valuta.
+   1. Select la valuta.
 
-   1. (Facoltativo) Seleziona una strategia di spesa del portfolio per filtrare ulteriormente l’elenco dei portfolio.
+   1. (Facoltativo) Select una strategia di spesa del portfolio per filtrare ulteriormente l’elenco dei portfolio.
 
-   1. Selezionare la casella di controllo accanto a ogni portfolio da includere.
+   1. Select la casella di controllo accanto a ciascun portfolio da includere.
 
       Sono elencati solo i portfolio ottimizzati e attivi con i parametri selezionati.
 
@@ -87,13 +87,13 @@ I rapporti sui consigli di spesa includono i seguenti dati:
 
 1. Visualizza i dati utilizzando i budget correnti combinati per i portfolio selezionati:
 
-   1. Selezionare l&#39;obiettivo del portfolio.
+   1. Select l&#39;obiettivo del portfolio.
 
-   1. Selezionare la valuta.
+   1. Select la valuta.
 
-   1. (Facoltativo) Seleziona una strategia di spesa del portfolio per filtrare ulteriormente l’elenco dei portfolio.
+   1. (Facoltativo) Select una strategia di spesa del portfolio per filtrare ulteriormente l’elenco dei portfolio.
 
-   1. Selezionare la casella di controllo accanto a ogni portfolio da includere. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a [!UICONTROL Portfolios].
+   1. Select la casella di controllo accanto a ciascun portfolio da includere. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a [!UICONTROL Portfolios].
 
       Sono elencati solo i portfolio ottimizzati e attivi con i parametri selezionati.
 
@@ -116,7 +116,7 @@ I rapporti sui consigli di spesa includono i seguenti dati:
 
 1. [Genera un report di consigli di spesa](#spend-recommendations-generate) per uno o più portfolio con budget giornalieri.
 
-1. Seleziona la casella di controllo accanto a ciascun portfolio per il quale desideri applicare l’obiettivo di spesa consigliato. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a **[!UICONTROL Select All Recommendations]**.
+1. Select: la casella di controllo accanto a ciascun portfolio per il quale desideri applicare l’obiettivo di spesa consigliato. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a **[!UICONTROL Select All Recommendations]**.
 
 1. Fare clic su **[!UICONTROL Apply Selected Recommendations]**.
 
@@ -133,7 +133,7 @@ I rapporti sui consigli di spesa includono i seguenti dati:
 
 1. [Genera un report di consigli di spesa](#spend-recommendations-generate-legacy) per uno o più portfolio con budget giornalieri.
 
-1. Seleziona la casella di controllo accanto a ciascun portfolio per il quale desideri applicare l’obiettivo di spesa consigliato. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a **[!UICONTROL Select All Recommendations]**.
+1. Select: la casella di controllo accanto a ciascun portfolio per il quale desideri applicare l’obiettivo di spesa consigliato. Per selezionare tutti i portfolio, selezionare la casella di controllo accanto a **[!UICONTROL Select All Recommendations]**.
 
 1. Fare clic su **[!UICONTROL Apply Selected Recommendations]**.
 
