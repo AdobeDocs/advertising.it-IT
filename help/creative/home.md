@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # Novità di [!DNL Creative] 2.0
@@ -35,6 +35,7 @@ Le seguenti funzioni sono nuove o modificate di recente.
 
 | Data | Funzionalità | Descrizione | Per Ulteriori Informazioni |
 | ---- | ------- | ----------- | -------------------- |
+| 19 novembre 2026 | Consigli basati sulle prestazioni per gli annunci standard | (funzionalità Beta) Rivedi i suggerimenti basati sulle prestazioni per gli annunci standard dalla colonna [!UICONTROL Recommendations] in [!UICONTROL Experiences]. Scarica i consigli o utilizza [!UICONTROL Ad Variations Generator] per creare varianti di creative di visualizzazione HTML5 flessibili idonee, quindi salva e assegna i nuovi annunci all&#39;esperienza.<br><br>Per utilizzare questa funzione, contatta il team del tuo account Adobe. | Consulta &quot;[Consigli basati sulle prestazioni per annunci standard](/help/creative/experiences/experience-performance-based-recommendations.md).&quot; |
 | 6 novembre 2026 | Nuova interfaccia utente [!DNL Creative Library] | Ora puoi importare tag di annunci per uno o più creativi ospitati su server di annunci di terze parti utilizzando un foglio di traffico. L’interfaccia utente legacy supporta ancora l’immissione di un tag annuncio per un singolo contenuto creativo di terze parti. | Consulta &quot;[Informazioni sulle librerie creative](/help/creative/creative-libraries/creative-libraries-about.md)&quot; e &quot;[Aggiungere creative standard a una libreria creativa](/help/creative/creative-libraries/creative-add-standard.md).&quot; |
 | 4 novembre 2026 | [!DNL Creative Studio] | (Non più in versione beta) Utilizza l’intelligenza artificiale per generare modelli di annunci display da un’immagine pubblicitaria statica esistente o da un prompt di testo. | Consulta &quot;[Gestire i modelli di annunci in [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md).&quot; |
 | 28 ottobre 2026 | Editor dell’albero delle decisioni basato sull’intelligenza artificiale | (Funzione Beta) Ora puoi creare e modificare le esperienze con il targeting della struttura decisionale utilizzando un editor basato sull’intelligenza artificiale. Descrivi la struttura di targeting o le modifiche desiderate in una conversazione in linguaggio naturale e rivedi l’albero decisionale risultante. Puoi anche modificare direttamente l’area di lavoro per gestire i nodi di destinazione, assegnare bundle creativi e configurare URL di ottimizzazione creativa, pianificazione e tracciamento. L’editor basato sull’intelligenza artificiale viene aperto per impostazione predefinita; l’editor manuale rimane disponibile. | Consulta &quot;[Il layout dell&#39;albero delle decisioni](/help/creative/experiences/experience-decision-tree.md)&quot;, &quot;[Creare un&#39;esperienza con targeting](/help/creative/experiences/experience-create-targeting.md)&quot; e &quot;[Modificare un&#39;esperienza con targeting](/help/creative/experiences/experience-edit-targeting.md).&quot; |
