@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # Consigli basati sulle prestazioni per gli annunci standard
@@ -36,7 +36,7 @@ I consigli aiutano a decidere quale contenuto pubblicitario modificare. Non modi
 
 ## Disponibilità {#availability}
 
-La funzionalità **[!UICONTROL Recommendations]** deve essere abilitata per il tuo account. La colonna **[!UICONTROL Recommendations]** è disponibile sia nelle viste a schede che in quelle a tabella di **[!UICONTROL Experiences]** per gli utenti con accesso alla funzione, indipendentemente dal fatto che **[!UICONTROL Metrics]** sia abilitato o meno.
+Contatta il team del tuo account Adobe per dare il consenso alla funzione **[!UICONTROL Recommendations]**.
 
 La generazione di annunci basata su consigli è disponibile per le creatività flessibili dei display HTML5. Per un’esperienza con il targeting dell’albero decisionale, il bundle selezionato deve contenere almeno una creatività flessibile. Per un’esperienza senza targeting della struttura decisionale, la creatività selezionata deve essere flessibile.
 
